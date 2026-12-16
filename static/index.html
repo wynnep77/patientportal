@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emerald PMS — Patient Management System</title>
+<link rel="stylesheet" href="static/styles.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><rect width='24' height='24' rx='5' fill='%230e7c66'/><path d='M12 5v14M5 12h14' stroke='white' stroke-width='2.6' stroke-linecap='round'/></svg>">
+</head>
+<body>
+
+<div id="login-view" class="login-wrap hidden">
+  <div class="login-card">
+    <div class="login-logo" aria-hidden="true">
+      <svg viewBox="0 0 24 24" width="34" height="34"><rect width="24" height="24" rx="6" fill="#0e7c66"/><path d="M12 5.5v13M5.5 12h13" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/></svg>
+    </div>
+    <h1>Emerald PMS</h1>
+    <p class="muted">Patient Management System</p>
+    <form id="login-form" autocomplete="off">
+      <label>Username
+        <input name="username" required autocomplete="username">
+      </label>
+      <label>Password
+        <input name="password" type="password" required autocomplete="current-password">
+      </label>
+      <div id="login-error" class="form-error hidden"></div>
+      <button type="submit" class="btn primary block">Sign in</button>
+    </form>
+    <div class="demo-users">
+      <span class="muted small">Demo accounts</span>
+      <div class="demo-row">
+        <button type="button" class="btn ghost small" data-user="admin" data-pass="admin123">Admin</button>
+        <button type="button" class="btn ghost small" data-user="drchen" data-pass="clin123">Clinician</button>
+        <button type="button" class="btn ghost small" data-user="recep" data-pass="rec123">Reception</button>
+        <a class="btn ghost small" href="portal?demo=1" title="Open the patient portal as a sample patient">Patient</a>
+      </div>
+    </div>
+    <div class="login-portal">
+      <a href="portal">Patient? Request a service via the patient portal →</a>
+    </div>
+  </div>
+</div>
+
+<div id="app-view" class="app hidden">
+  <aside class="sidebar">
+    <div class="brand">
+      <svg viewBox="0 0 24 24" width="26" height="26"><rect width="24" height="24" rx="6" fill="#0e7c66"/><path d="M12 5.5v13M5.5 12h13" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/></svg>
+      <div><strong>Emerald PMS</strong><small id="brand-sub">Patient Management</small></div>
+    </div>
+    <nav id="nav">
+      <a href="#" data-route="dashboard" class="active">Dashboard</a>
+      <a href="#" data-route="patients">Patients</a>
+      <a href="#" data-route="appointments">Appointments</a>
+      <a href="#" data-route="requests">Requests <span id="requests-badge" class="badge red hidden"></span></a>
+      <a href="#" data-route="imports">Imports</a>
+      <a href="#" data-route="quarantine">Quarantine <span id="quarantine-badge" class="badge red hidden"></span></a>
+      <a href="#" data-route="audit" data-admin="1">Audit log</a>
+      <a href="#" data-route="users" data-admin="1">Users</a>
+      <a href="#" data-route="settings" data-admin="1">Settings</a>
+    </nav>
+    <div class="sidebar-footer">
+      <div id="user-card" class="user-card"></div>
+      <button id="logout-btn" class="btn ghost small block">Sign out</button>
+    </div>
+  </aside>
+  <main class="main">
+    <div id="deid-banner" class="deid-banner hidden">
+      De-identified mode is ON — patient names, MRNs, dates and contacts are masked server-side.
+    </div>
+    <div id="view" class="view"></div>
+  </main>
+</div>
+
+<div id="drawer-overlay" class="overlay hidden"></div>
+<aside id="drawer" class="drawer hidden" aria-label="Patient details"></aside>
+
+<div id="modal-overlay" class="overlay hidden">
+  <div id="modal" class="modal" role="dialog" aria-modal="true"></div>
+</div>
+
+<button id="chat-fab" class="chat-fab hidden" title="Care Assist — scheduling &amp; lab help" aria-label="Open chat assistant">
+  <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+</button>
+<div id="chat-panel" class="chat-panel hidden" aria-label="Chat assistant">
+  <div class="chat-head">
+    <div><strong>Care Assist</strong><small>scheduling &amp; test results</small></div>
+    <button id="chat-close" class="icon-btn" aria-label="Close chat">&times;</button>
+  </div>
+  <div id="chat-messages" class="chat-messages"></div>
+  <div id="chat-chips" class="chat-chips">
+    <button type="button">Upcoming appointments</button>
+    <button type="button">Book an appointment</button>
+    <button type="button">Explain latest lab results</button>
+    <button type="button">Find a patient</button>
+  </div>
+  <form id="chat-form" class="chat-form" autocomplete="off">
+    <input id="chat-input" placeholder="Ask about scheduling or lab results…">
+    <button class="btn primary" type="submit">Send</button>
+  </form>
+</div>
+
+<div id="toasts" class="toasts" aria-live="polite"></div>
+
+<script src="static/app.js"></script>
+</body>
+</html>

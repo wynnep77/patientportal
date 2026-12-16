@@ -1,0 +1,601 @@
+external_id,patient,encounter_type,status,started_at,ended_at,provider,department,reason,notes
+ADM00001,P000794,emergency,in_progress,2026-12-12T12:00,,Dr Orla Murphy,Acute Medical Unit,COPD with acute exacerbation,Emergency | source: Emergency department | LOS days: -
+ADM00002,P000898,emergency,in_progress,2026-12-10T13:00,,Dr Orla Murphy,Oak Ward,Type 2 diabetes with complications,Emergency | source: Emergency department | LOS days: -
+ADM00003,P000681,emergency,in_progress,2026-12-03T20:00,,Dr Lorcan Nolan,Acute Medical Unit,Chest pain,Emergency | source: Emergency department | LOS days: -
+ADM00004,P001260,inpatient,in_progress,2026-12-08T09:00,,Dr Siobhán O'Doherty,Ash Ward,Breast cancer,Elective | source: Waiting list | LOS days: -
+ADM00005,P001039,emergency,in_progress,2026-12-09T00:00,,Dr Siobhán O'Doherty,St Patrick's Ward,Cerebral infarction (stroke),Emergency | source: Emergency department | LOS days: -
+ADM00006,P000862,emergency,in_progress,2026-12-11T13:00,,Dr Grace Collins,Acute Medical Unit,Heart failure,Emergency | source: Emergency department | LOS days: -
+ADM00007,P000461,emergency,in_progress,2026-12-05T09:00,,Dr Mairéad Daly,Willow Ward,Chest pain,Emergency | source: Emergency department | LOS days: -
+ADM00008,P001194,emergency,in_progress,2026-12-07T19:00,,Dr Gráinne Walsh,St Patrick's Ward,Urinary tract infection,Emergency | source: Emergency department | LOS days: -
+ADM00009,P000218,emergency,in_progress,2026-12-04T07:00,,Dr Colm Ó Ceallaigh,Acute Medical Unit,Urinary tract infection,Emergency | source: Emergency department | LOS days: -
+ADM00010,P000224,emergency,in_progress,2026-12-06T08:00,,Dr Colm Ó Ceallaigh,Ash Ward,Urinary tract infection,Emergency | source: Emergency department | LOS days: -
+ADM00011,P000302,inpatient,in_progress,2026-12-04T04:00,,Dr Gráinne Walsh,Acute Medical Unit,Delivery by caesarean section,Maternity | source: Maternity unit | LOS days: -
+ADM00012,P001403,inpatient,in_progress,2026-12-08T21:00,,Dr Colm Ó Ceallaigh,St Patrick's Ward,Delivery by caesarean section,Maternity | source: Maternity unit | LOS days: -
+ADM00013,P001126,inpatient,in_progress,2026-12-06T13:00,,Dr Léa Lefèvre,St Patrick's Ward,Knee osteoarthritis (elective knee replacement),Elective | source: Waiting list | LOS days: -
+ADM00014,P000704,inpatient,in_progress,2026-12-09T11:00,,Dr Ellen Smith,Acute Medical Unit,Single spontaneous delivery,Maternity | source: Maternity unit | LOS days: -
+ADM00015,P000464,emergency,in_progress,2026-12-06T23:00,,Dr Grace Collins,St Brigid's Ward,Gastroenteritis,Emergency | source: Emergency department | LOS days: -
+ADM00016,P001080,emergency,in_progress,2026-12-05T11:00,,Dr Siobhán O'Doherty,Acute Medical Unit,Urinary tract infection,Emergency | source: Emergency department | LOS days: -
+ADM00017,P000735,emergency,in_progress,2026-12-04T08:00,,Dr Emma Nolan,Acute Medical Unit,Acute myocardial infarction,Emergency | source: Emergency department | LOS days: -
+ADM00018,P001251,emergency,in_progress,2026-12-05T19:00,,Dr Sorcha Murray,Acute Medical Unit,Cellulitis of limb,Emergency | source: Emergency department | LOS days: -
+ADM00019,P001479,emergency,in_progress,2026-12-11T09:00,,Dr Léa Lefèvre,Rowan Ward,Type 2 diabetes with complications,Emergency | source: Emergency department | LOS days: -
+ADM00020,P000635,emergency,in_progress,2026-12-11T04:00,,Dr Emma Nolan,St Patrick's Ward,Pneumonia,Emergency | source: Emergency department | LOS days: -
+ADM00021,P000641,emergency,in_progress,2026-12-03T21:00,,Dr Mairéad Daly,Acute Medical Unit,Type 2 diabetes with complications,Emergency | source: Emergency department | LOS days: -
+ADM00022,P001053,inpatient,in_progress,2026-12-11T00:00,,Dr Brian Gallagher,Acute Medical Unit,Hip osteoarthritis (elective hip replacement),Elective | source: Waiting list | LOS days: -
+ADM00023,P001486,emergency,in_progress,2026-12-08T06:00,,Dr Mairéad Daly,Acute Medical Unit,Gallstones,Emergency | source: Emergency department | LOS days: -
+ADM00024,P000552,inpatient,in_progress,2026-12-09T11:00,,Dr Orla Murphy,Willow Ward,Delivery by caesarean section,Maternity | source: Maternity unit | LOS days: -
+ADM00025,P001364,emergency,in_progress,2026-12-05T22:00,,Dr Mairéad Daly,Rowan Ward,COVID-19,Emergency | source: Emergency department | LOS days: -
+ADM00026,P001374,emergency,in_progress,2026-12-05T17:00,,Dr Brian Gallagher,Acute Medical Unit,Hip osteoarthritis (elective hip replacement),Emergency | source: Emergency department | LOS days: -
+ADM00027,P000536,emergency,in_progress,2026-12-11T15:00,,Dr Lorcan Nolan,Acute Medical Unit,COPD with acute exacerbation,Emergency | source: Emergency department | LOS days: -
+ADM00028,P001331,emergency,in_progress,2026-12-06T14:00,,Dr Gráinne Walsh,Willow Ward,Chest pain,Emergency | source: Emergency department | LOS days: -
+ADM00029,P000781,inpatient,in_progress,2026-12-11T05:00,,Dr Brian Gallagher,Willow Ward,Delivery by caesarean section,Maternity | source: Maternity unit | LOS days: -
+ADM00030,P001146,emergency,in_progress,2026-12-08T22:00,,Dr Orla Murphy,Acute Medical Unit,Chest pain,Emergency | source: Emergency department | LOS days: -
+ADM00031,P001032,emergency,in_progress,2026-12-04T23:00,,Dr Ellen Smith,Acute Medical Unit,Cellulitis of limb,Emergency | source: Emergency department | LOS days: -
+ADM00032,P001262,emergency,in_progress,2026-12-09T00:00,,Dr Sorcha Murray,St Patrick's Ward,Fracture of neck of femur,Emergency | source: Emergency department | LOS days: -
+ADM00033,P000397,emergency,in_progress,2026-12-09T21:00,,Dr Lars Johansson,Acute Medical Unit,Cellulitis of limb,Emergency | source: Emergency department | LOS days: -
+ADM00034,P000052,inpatient,in_progress,2026-12-04T18:00,,Dr Matteo Romano,Willow Ward,Delivery by caesarean section,Maternity | source: Maternity unit | LOS days: -
+ADM00035,P000002,inpatient,in_progress,2026-12-09T00:00,,Dr Léa Lefèvre,Acute Medical Unit,Colon cancer,Elective | source: Waiting list | LOS days: -
+ADM00036,P000954,emergency,in_progress,2026-12-12T07:00,,Dr Colm Ó Ceallaigh,Acute Medical Unit,Acute appendicitis,Emergency | source: Emergency department | LOS days: -
+ADM00037,P000905,inpatient,in_progress,2026-12-04T10:00,,Dr Gráinne Walsh,Willow Ward,Delivery by caesarean section,Maternity | source: Maternity unit | LOS days: -
+ADM00038,P000933,inpatient,in_progress,2026-12-09T11:00,,Dr Sorcha Murray,Acute Medical Unit,Hip osteoarthritis (elective hip replacement),Elective | source: Waiting list | LOS days: -
+ADM00039,P000225,emergency,in_progress,2026-12-10T03:00,,Dr Orla Murphy,Acute Medical Unit,Acute myocardial infarction,Emergency | source: Emergency department | LOS days: -
+ADM00040,P000822,emergency,in_progress,2026-12-12T08:00,,Dr Gráinne Walsh,St Patrick's Ward,Cellulitis of limb,Emergency | source: Emergency department | LOS days: -
+ADM00041,P001295,inpatient,in_progress,2026-12-08T00:00,,Dr Ellen Smith,Hazel Ward,Knee osteoarthritis (elective knee replacement),Elective | source: Waiting list | LOS days: -
+ADM00042,P000403,emergency,in_progress,2026-12-04T13:00,,Dr Brian Gallagher,St Brigid's Ward,Influenza,Emergency | source: Emergency department | LOS days: -
+ADM00043,P000223,inpatient,in_progress,2026-12-09T18:00,,Dr Léa Lefèvre,Willow Ward,Delivery by caesarean section,Maternity | source: Maternity unit | LOS days: -
+ADM00044,P000261,emergency,in_progress,2026-12-12T09:00,,Dr Mairéad Daly,Acute Medical Unit,Heart failure,Emergency | source: Emergency department | LOS days: -
+ADM00045,P000402,inpatient,in_progress,2026-12-06T16:00,,Dr Matteo Romano,St Patrick's Ward,Single spontaneous delivery,Maternity | source: Maternity unit | LOS days: -
+ADM00046,P000947,emergency,in_progress,2026-12-08T17:00,,Dr Mairéad Daly,Ash Ward,Pneumonia,Emergency | source: Emergency department | LOS days: -
+ADM00047,P000499,emergency,in_progress,2026-12-09T15:00,,Dr Grace Collins,Acute Medical Unit,Gastroenteritis,Emergency | source: Emergency department | LOS days: -
+ADM00048,P000708,emergency,in_progress,2026-12-08T23:00,,Dr Emma Nolan,St Brigid's Ward,Type 2 diabetes with complications,Emergency | source: Emergency department | LOS days: -
+ADM00049,P000242,inpatient,in_progress,2026-12-10T00:00,,Dr Bram Jansen,Willow Ward,Delivery by caesarean section,Maternity | source: Maternity unit | LOS days: -
+ADM00050,P000493,inpatient,in_progress,2026-12-06T21:00,,Dr Bram Jansen,Acute Medical Unit,Colon cancer,Elective | source: Waiting list | LOS days: -
+ADM00051,P000843,inpatient,in_progress,2026-12-11T22:00,,Dr Lorcan Nolan,Willow Ward,Delivery by caesarean section,Maternity | source: Maternity unit | LOS days: -
+ADM00052,P000994,emergency,in_progress,2026-12-03T20:00,,Dr Orla Murphy,Acute Medical Unit,Acute myocardial infarction,Emergency | source: Emergency department | LOS days: -
+ADM00053,P001241,emergency,in_progress,2026-12-06T12:00,,Dr Kevin Kavanagh,Acute Medical Unit,Acute myocardial infarction,Emergency | source: Emergency department | LOS days: -
+ADM00054,P000004,inpatient,in_progress,2026-12-11T13:00,,Dr Emma Nolan,Hazel Ward,Gallstones,Elective | source: Waiting list | LOS days: -
+ADM00055,P001315,inpatient,in_progress,2026-12-10T11:00,,Dr Léa Lefèvre,Ash Ward,Delivery by caesarean section,Maternity | source: Maternity unit | LOS days: -
+ADM00056,P000300,emergency,in_progress,2026-12-12T13:00,,Dr Mairéad Daly,Acute Medical Unit,COVID-19,Emergency | source: Emergency department | LOS days: -
+ADM00057,P000837,emergency,in_progress,2026-12-06T12:00,,Dr Lars Johansson,Hazel Ward,Fracture of neck of femur,Emergency | source: Emergency department | LOS days: -
+ADM00058,P001000,emergency,in_progress,2026-12-11T16:00,,Dr Colm Ó Ceallaigh,St Patrick's Ward,Severe depressive episode,Emergency | source: Emergency department | LOS days: -
+ADM00059,P000806,emergency,in_progress,2026-12-08T13:00,,Dr Ellen Smith,Oak Ward,COVID-19,Emergency | source: Emergency department | LOS days: -
+ADM00060,P000358,emergency,in_progress,2026-12-10T15:00,,Dr Brian Gallagher,Acute Medical Unit,Pneumonia,Emergency | source: Emergency department | LOS days: -
+ADM00061,P000671,emergency,in_progress,2026-12-12T04:00,,Dr Mark Ryan,Rowan Ward,Fracture of neck of femur,Emergency | source: Emergency department | LOS days: -
+ADM00062,P000489,emergency,in_progress,2026-12-10T19:00,,Dr Gráinne Walsh,Willow Ward,Chest pain,Emergency | source: Emergency department | LOS days: -
+ADM00063,P000081,emergency,finished,2026-07-19T06:00,2026-07-31T13:00,Dr Lorcan Nolan,Willow Ward,Pneumonia,Emergency | source: Emergency department | LOS days: 12 | discharge: Nursing home
+ADM00064,P000871,emergency,finished,2026-09-19T21:00,2026-09-21T05:00,Dr Orla Murphy,Ash Ward,Acute appendicitis,Emergency | source: Emergency department | LOS days: 1 | discharge: Transfer
+ADM00065,P000691,emergency,finished,2026-07-28T10:00,2026-07-29T13:00,Dr Brian Gallagher,Acute Medical Unit,Chest pain,Emergency | source: Emergency department | LOS days: 1 | discharge: Home
+ADM00066,P000921,emergency,finished,2026-08-24T11:00,2026-08-29T19:00,Dr Léa Lefèvre,Acute Medical Unit,Acute appendicitis,Emergency | source: Emergency department | LOS days: 5 | discharge: Home
+ADM00067,P000954,emergency,finished,2026-09-22T21:00,2026-09-30T01:00,Dr Sorcha Murray,Rowan Ward,Severe depressive episode,Emergency | source: Emergency department | LOS days: 7 | discharge: Home
+ADM00068,P000970,emergency,finished,2026-09-09T04:00,2026-09-13T14:00,Dr Kevin Kavanagh,Willow Ward,Pneumonia,Emergency | source: Emergency department | LOS days: 4 | discharge: Transfer
+ADM00069,P000542,emergency,finished,2026-07-13T23:00,2026-07-19T09:00,Dr Bram Jansen,Acute Medical Unit,Acute appendicitis,Emergency | source: Emergency department | LOS days: 5 | discharge: Home
+ADM00070,P001112,emergency,finished,2026-11-19T17:00,2026-11-25T20:00,Dr David Walsh,Acute Medical Unit,Severe depressive episode,Emergency | source: Emergency department | LOS days: 6 | discharge: Home
+ADM00071,P000650,emergency,finished,2026-10-17T00:00,2026-10-17T01:00,Dr Emma Nolan,St Patrick's Ward,Type 2 diabetes with complications,Emergency | source: Emergency department | LOS days: 0 | discharge: Home
+ADM00072,P001157,emergency,finished,2026-10-28T00:00,2026-10-28T01:00,Dr Gráinne Walsh,St Brigid's Ward,COPD with acute exacerbation,Emergency | source: Emergency department | LOS days: 0 | discharge: Home
+ADM00073,P000850,emergency,finished,2026-07-26T12:00,2026-07-26T17:00,Dr Lorcan Nolan,St Patrick's Ward,Acute appendicitis,Emergency | source: Emergency department | LOS days: 0 | discharge: Home
+ADM00074,P000002,inpatient,finished,2026-10-05T11:00,2026-10-09T18:00,Dr Lorcan Nolan,Acute Medical Unit,Colon cancer,Elective | source: Waiting list | LOS days: 4 | discharge: Home
+ADM00075,P000559,emergency,finished,2026-08-23T10:00,2026-08-25T12:00,Dr Sorcha Murray,Acute Medical Unit,Colon cancer,Emergency | source: Emergency department | LOS days: 2 | discharge: Home
+ADM00076,P000047,inpatient,finished,2026-09-09T05:00,2026-09-11T08:00,Dr Gráinne Walsh,Acute Medical Unit,Knee osteoarthritis (elective knee replacement),Elective | source: Waiting list | LOS days: 2 | discharge: Home
+ADM00077,P001192,emergency,finished,2026-10-19T21:00,2026-10-24T01:00,Dr Matteo Romano,Acute Medical Unit,Cellulitis of limb,Emergency | source: Emergency department | LOS days: 4 | discharge: Home
+ADM00078,P000522,inpatient,finished,2026-09-29T14:00,2026-10-01T20:00,Dr Kevin Kavanagh,Willow Ward,Single spontaneous delivery,Maternity | source: Maternity unit | LOS days: 2 | discharge: Home
+ADM00079,P000161,inpatient,finished,2026-08-19T16:00,2026-08-30T17:00,Dr Kevin Kavanagh,Oak Ward,Delivery by caesarean section,Maternity | source: Maternity unit | LOS days: 11 | discharge: Home
+ADM00080,P001122,emergency,finished,2026-09-26T15:00,2026-09-26T19:00,Dr Brian Gallagher,Acute Medical Unit,COVID-19,Emergency | source: Emergency department | LOS days: 0 | discharge: Home
+ADM00081,P000310,emergency,finished,2026-07-10T07:00,2026-07-27T17:00,Dr Gráinne Walsh,Acute Medical Unit,Pneumonia,Emergency | source: Emergency department | LOS days: 17 | discharge: Home with community care
+ADM00082,P001497,emergency,finished,2026-07-23T00:00,2026-07-24T09:00,Dr Mark Ryan,Hazel Ward,Acute myocardial infarction,Emergency | source: Emergency department | LOS days: 1 | discharge: Home
+ADM00083,P000065,inpatient,finished,2026-07-17T01:00,2026-07-19T10:00,Dr Emma Nolan,Willow Ward,Delivery by caesarean section,Maternity | source: Maternity unit | LOS days: 2 | discharge: Home
+ADM00084,P000512,emergency,finished,2026-08-07T21:00,2026-08-09T05:00,Dr Brian Gallagher,Acute Medical Unit,COVID-19,Emergency | source: Emergency department | LOS days: 1 | discharge: Home
+ADM00085,P001305,inpatient,finished,2026-11-24T20:00,2026-11-27T03:00,Dr Mark Ryan,Willow Ward,Delivery by caesarean section,Maternity | source: Maternity unit | LOS days: 2 | discharge: Home
+ADM00086,P001444,emergency,finished,2026-06-24T09:00,2026-06-27T12:00,Dr Mairéad Daly,Acute Medical Unit,Heart failure,Emergency | source: Emergency department | LOS days: 3 | discharge: Home
+ADM00087,P000722,inpatient,finished,2026-11-23T19:00,2026-11-24T23:00,Dr Emma Nolan,Acute Medical Unit,Knee osteoarthritis (elective knee replacement),Elective | source: Waiting list | LOS days: 1 | discharge: Home
+ADM00088,P000151,emergency,finished,2026-10-08T22:00,2026-10-10T07:00,Dr Orla Murphy,Acute Medical Unit,Gastroenteritis,Emergency | source: Emergency department | LOS days: 1 | discharge: Home
+ADM00089,P001338,inpatient,finished,2026-09-29T06:00,2026-10-02T10:00,Dr Léa Lefèvre,Rowan Ward,Breast cancer,Elective | source: Waiting list | LOS days: 3 | discharge: Home
+ADM00090,P001104,emergency,finished,2026-10-01T16:00,2026-10-04T01:00,Dr Emma Nolan,Acute Medical Unit,Cellulitis of limb,Emergency | source: Emergency department | LOS days: 2 | discharge: Home with community care
+ADM00091,P001042,emergency,finished,2026-10-23T22:00,2026-11-05T01:00,Dr Mark Ryan,Ash Ward,Influenza,Emergency | source: Emergency department | LOS days: 12 | discharge: Home
+ADM00092,P000510,emergency,finished,2026-07-25T10:00,2026-07-28T13:00,Dr Gráinne Walsh,St Brigid's Ward,Acute appendicitis,Emergency | source: Emergency department | LOS days: 3 | discharge: Home with community care
+ADM00093,P000556,emergency,finished,2026-09-19T08:00,2026-09-21T18:00,Dr Gráinne Walsh,Acute Medical Unit,COVID-19,Emergency | source: Emergency department | LOS days: 2 | discharge: Home
+ADM00094,P000811,emergency,finished,2026-07-02T03:00,2026-07-05T06:00,Dr Lars Johansson,Acute Medical Unit,Severe depressive episode,Emergency | source: Emergency department | LOS days: 3 | discharge: Home
+ADM00095,P001399,emergency,finished,2026-07-23T15:00,2026-07-24T17:00,Dr Mark Ryan,Acute Medical Unit,Gallstones,Emergency | source: Emergency department | LOS days: 1 | discharge: Home
+ADM00096,P000480,emergency,finished,2026-10-03T06:00,2026-10-03T11:00,Dr Gráinne Walsh,Rowan Ward,Fracture of neck of femur,Emergency | source: Emergency department | LOS days: 0 | discharge: Home
+ADM00097,P001087,emergency,finished,2026-08-05T16:00,2026-08-09T01:00,Dr Brian Gallagher,Acute Medical Unit,Heart failure,Emergency | source: Emergency department | LOS days: 3 | discharge: Home
+ADM00098,P000270,emergency,finished,2026-07-27T20:00,2026-08-11T02:00,Dr David Walsh,Acute Medical Unit,Severe depressive episode,Emergency | source: Emergency department | LOS days: 14 | discharge: Home
+ADM00099,P000161,inpatient,finished,2026-08-09T17:00,2026-08-10T18:00,Dr Emma Nolan,Acute Medical Unit,Colon cancer,Elective | source: Waiting list | LOS days: 1 | discharge: Home
+ADM00100,P001332,emergency,finished,2026-08-04T05:00,2026-08-05T15:00,Dr Gráinne Walsh,Acute Medical Unit,Acute myocardial infarction,Emergency | source: Emergency department | LOS days: 1 | discharge: Home
+ADM00101,P000531,inpatient,finished,2026-10-04T23:00,2026-10-06T05:00,Dr Gráinne Walsh,Willow Ward,Delivery by caesarean section,Maternity | source: Maternity unit | LOS days: 1 | discharge: Home
+ADM00102,P000288,emergency,finished,2026-07-29T03:00,2026-07-31T05:00,Dr Gráinne Walsh,Acute Medical Unit,Breast cancer,Emergency | source: Emergency department | LOS days: 2 | discharge: Home
+ADM00103,P000863,emergency,finished,2026-07-27T15:00,2026-08-03T18:00,Dr Matteo Romano,Acute Medical Unit,Pneumonia,Emergency | source: Emergency department | LOS days: 7 | discharge: Home with community care
+ADM00104,P000258,emergency,finished,2026-09-05T22:00,2026-09-08T08:00,Dr Kevin Kavanagh,Acute Medical Unit,Knee osteoarthritis (elective knee replacement),Emergency | source: Emergency department | LOS days: 2 | discharge: Home
+ADM00105,P001155,emergency,finished,2026-08-17T08:00,2026-08-23T10:00,Dr Orla Murphy,Acute Medical Unit,COPD with acute exacerbation,Emergency | source: Emergency department | LOS days: 6 | discharge: Home
+ADM00106,P000884,inpatient,finished,2026-10-14T21:00,2026-10-17T02:00,Dr Gráinne Walsh,Acute Medical Unit,Breast cancer,Elective | source: Waiting list | LOS days: 2 | discharge: Home
+ADM00107,P001414,emergency,finished,2026-09-25T15:00,2026-09-28T01:00,Dr Mark Ryan,Acute Medical Unit,Acute appendicitis,Emergency | source: Emergency department | LOS days: 2 | discharge: Home
+ADM00108,P001202,emergency,finished,2026-09-01T19:00,2026-09-05T03:00,Dr Colm Ó Ceallaigh,Hazel Ward,Urinary tract infection,Emergency | source: Emergency department | LOS days: 3 | discharge: Home
+ADM00109,P000011,emergency,finished,2026-11-18T23:00,2026-12-07T01:00,Dr Gráinne Walsh,Acute Medical Unit,COPD with acute exacerbation,Emergency | source: Emergency department | LOS days: 18 | discharge: Home
+ADM00110,P000787,emergency,finished,2026-07-14T07:00,2026-07-30T10:00,Dr Ellen Smith,Willow Ward,Type 2 diabetes with complications,Emergency | source: Emergency department | LOS days: 16 | discharge: Home
+ADM00111,P000575,emergency,finished,2026-11-22T09:00,2026-11-28T16:00,Dr Gráinne Walsh,Acute Medical Unit,Colon cancer,Emergency | source: Emergency department | LOS days: 6 | discharge: Nursing home
+ADM00112,P001223,inpatient,finished,2026-10-25T17:00,2026-11-02T03:00,Dr Lars Johansson,Willow Ward,Delivery by caesarean section,Maternity | source: Maternity unit | LOS days: 7 | discharge: Home
+ADM00113,P000317,emergency,finished,2026-08-10T06:00,2026-08-12T09:00,Dr Lars Johansson,Ash Ward,Acute myocardial infarction,Emergency | source: Emergency department | LOS days: 2 | discharge: Transfer
+ADM00114,P000763,emergency,finished,2026-08-09T00:00,2026-08-10T03:00,Dr David Walsh,Acute Medical Unit,COVID-19,Emergency | source: Emergency department | LOS days: 1 | discharge: Nursing home
+ADM00115,P000713,emergency,finished,2026-10-24T23:00,2026-10-27T02:00,Dr Brian Gallagher,St Brigid's Ward,Type 2 diabetes with complications,Emergency | source: Emergency department | LOS days: 2 | discharge: Home
+ADM00116,P000406,emergency,finished,2026-11-23T07:00,2026-11-28T08:00,Dr Orla Murphy,Acute Medical Unit,Acute appendicitis,Emergency | source: Emergency department | LOS days: 5 | discharge: Home
+ADM00117,P000248,inpatient,finished,2026-11-03T10:00,2026-11-09T13:00,Dr Colm Ó Ceallaigh,Willow Ward,Breast cancer,Elective | source: Waiting list | LOS days: 6 | discharge: Home
+ADM00118,P000231,emergency,finished,2026-08-26T15:00,2026-09-04T23:00,Dr Orla Murphy,St Patrick's Ward,COVID-19,Emergency | source: Emergency department | LOS days: 9 | discharge: Home
+ADM00119,P001058,inpatient,finished,2026-08-28T16:00,2026-08-30T20:00,Dr Emma Nolan,Acute Medical Unit,Hip osteoarthritis (elective hip replacement),Elective | source: Waiting list | LOS days: 2 | discharge: Home
+ADM00120,P000359,emergency,finished,2026-07-02T09:00,2026-07-09T14:00,Dr Lorcan Nolan,Acute Medical Unit,Acute myocardial infarction,Emergency | source: Emergency department | LOS days: 7 | discharge: Home
+ADM00121,P000467,emergency,finished,2026-10-20T19:00,2026-10-25T22:00,Dr Orla Murphy,Hazel Ward,Urinary tract infection,Emergency | source: Emergency department | LOS days: 5 | discharge: Home
+ADM00122,P000526,emergency,finished,2026-11-03T10:00,2026-11-07T20:00,Dr Grace Collins,Ash Ward,Influenza,Emergency | source: Emergency department | LOS days: 4 | discharge: Home
+ADM00123,P001032,emergency,finished,2026-09-14T15:00,2026-09-16T01:00,Dr Brian Gallagher,Acute Medical Unit,Pneumonia,Emergency | source: Emergency department | LOS days: 1 | discharge: Home
+ADM00124,P000314,emergency,finished,2026-06-23T07:00,2026-06-27T13:00,Dr Matteo Romano,St Brigid's Ward,Fracture of neck of femur,Emergency | source: Emergency department | LOS days: 4 | discharge: Home with community care
+ADM00125,P000020,inpatient,finished,2026-07-13T21:00,2026-07-28T23:00,Dr Lars Johansson,Hazel Ward,Single spontaneous delivery,Maternity | source: Maternity unit | LOS days: 15 | discharge: Home
+ADM00126,P001129,inpatient,finished,2026-09-30T18:00,2026-10-02T00:00,Dr Sorcha Murray,St Brigid's Ward,Single spontaneous delivery,Maternity | source: Maternity unit | LOS days: 1 | discharge: Nursing home
+ADM00127,P000968,emergency,finished,2026-10-27T20:00,2026-10-31T04:00,Dr Mairéad Daly,Acute Medical Unit,Acute appendicitis,Emergency | source: Emergency department | LOS days: 3 | discharge: Home
+ADM00128,P001417,emergency,finished,2026-08-03T00:00,2026-08-05T06:00,Dr Sorcha Murray,St Patrick's Ward,Pneumonia,Emergency | source: Emergency department | LOS days: 2 | discharge: Home
+ADM00129,P000444,emergency,finished,2026-06-17T02:00,2026-06-18T10:00,Dr Kevin Kavanagh,Acute Medical Unit,Urinary tract infection,Emergency | source: Emergency department | LOS days: 1 | discharge: Home with community care
+ADM00130,P000703,emergency,finished,2026-08-05T15:00,2026-08-11T19:00,Dr Bram Jansen,Willow Ward,Severe depressive episode,Emergency | source: Emergency department | LOS days: 6 | discharge: Home
+ADM00131,P000514,emergency,finished,2026-10-08T09:00,2026-10-11T15:00,Dr Orla Murphy,Hazel Ward,Chest pain,Emergency | source: Emergency department | LOS days: 3 | discharge: Home
+ADM00132,P000014,inpatient,finished,2026-07-02T00:00,2026-07-11T06:00,Dr Kevin Kavanagh,Hazel Ward,Breast cancer,Elective | source: Waiting list | LOS days: 9 | discharge: Home
+ADM00133,P000176,inpatient,finished,2026-11-09T18:00,2026-11-09T20:00,Dr Lorcan Nolan,Acute Medical Unit,Single spontaneous delivery,Maternity | source: Maternity unit | LOS days: 0 | discharge: Home
+ADM00134,P001027,emergency,finished,2026-07-08T20:00,2026-07-12T00:00,Dr Bram Jansen,Acute Medical Unit,COPD with acute exacerbation,Emergency | source: Emergency department | LOS days: 3 | discharge: Transfer
+ADM00135,P000073,emergency,finished,2026-10-02T12:00,2026-10-15T16:00,Dr Ellen Smith,Oak Ward,Urinary tract infection,Emergency | source: Emergency department | LOS days: 13 | discharge: Home
+ADM00136,P000849,emergency,finished,2026-07-23T12:00,2026-07-24T17:00,Dr Sorcha Murray,Acute Medical Unit,Chest pain,Emergency | source: Emergency department | LOS days: 1 | discharge: Home
+ADM00137,P001255,emergency,finished,2026-09-10T00:00,2026-09-24T02:00,Dr Ellen Smith,Acute Medical Unit,Knee osteoarthritis (elective knee replacement),Emergency | source: Emergency department | LOS days: 14 | discharge: Home with community care
+ADM00138,P000500,emergency,finished,2026-11-17T01:00,2026-11-19T08:00,Dr Orla Murphy,Ash Ward,COVID-19,Emergency | source: Emergency department | LOS days: 2 | discharge: Home
+ADM00139,P001411,inpatient,finished,2026-09-01T17:00,2026-09-16T20:00,Dr Mairéad Daly,Acute Medical Unit,Knee osteoarthritis (elective knee replacement),Elective | source: Waiting list | LOS days: 15 | discharge: Home with community care
+ADM00140,P000550,inpatient,finished,2026-07-28T15:00,2026-08-02T01:00,Dr Mairéad Daly,Willow Ward,Single spontaneous delivery,Maternity | source: Maternity unit | LOS days: 4 | discharge: Home
+ADM00141,P001449,emergency,finished,2026-10-01T19:00,2026-10-05T20:00,Dr Kevin Kavanagh,Acute Medical Unit,Acute myocardial infarction,Emergency | source: Emergency department | LOS days: 4 | discharge: Nursing home
+ADM00142,P000719,emergency,finished,2026-11-19T22:00,2026-11-23T08:00,Dr Bram Jansen,St Brigid's Ward,Chest pain,Emergency | source: Emergency department | LOS days: 3 | discharge: Died
+ADM00143,P001072,inpatient,finished,2026-11-19T05:00,2026-12-01T14:00,Dr Colm Ó Ceallaigh,Oak Ward,Knee osteoarthritis (elective knee replacement),Elective | source: Waiting list | LOS days: 12 | discharge: Home
+ADM00144,P001078,emergency,finished,2026-08-13T06:00,2026-08-19T10:00,Dr David Walsh,Acute Medical Unit,Chest pain,Emergency | source: Emergency department | LOS days: 6 | discharge: Home with community care
+ADM00145,P000886,emergency,finished,2026-08-29T20:00,2026-09-04T01:00,Dr Gráinne Walsh,Rowan Ward,Urinary tract infection,Emergency | source: Emergency department | LOS days: 5 | discharge: Home
+ADM00146,P000759,emergency,finished,2026-11-09T00:00,2026-11-18T05:00,Dr Brian Gallagher,Acute Medical Unit,Cellulitis of limb,Emergency | source: Emergency department | LOS days: 9 | discharge: Home
+ADM00147,P001237,inpatient,finished,2026-11-17T04:00,2026-11-18T12:00,Dr Lars Johansson,Willow Ward,Single spontaneous delivery,Maternity | source: Maternity unit | LOS days: 1 | discharge: Home
+ADM00148,P001085,emergency,finished,2026-11-13T05:00,2026-11-14T10:00,Dr Emma Nolan,Acute Medical Unit,Hip osteoarthritis (elective hip replacement),Emergency | source: Emergency department | LOS days: 1 | discharge: Nursing home
+ADM00149,P001172,inpatient,finished,2026-07-24T06:00,2026-08-08T10:00,Dr Orla Murphy,Acute Medical Unit,Colon cancer,Elective | source: Waiting list | LOS days: 15 | discharge: Home
+ADM00150,P000989,emergency,finished,2026-06-29T18:00,2026-07-04T01:00,Dr Brian Gallagher,Acute Medical Unit,COVID-19,Emergency | source: Emergency department | LOS days: 4 | discharge: Home
+ADM00151,P001242,emergency,finished,2026-06-30T00:00,2026-07-01T08:00,Dr Sorcha Murray,Acute Medical Unit,Urinary tract infection,Emergency | source: Emergency department | LOS days: 1 | discharge: Home
+ADM00152,P000442,emergency,finished,2026-08-05T20:00,2026-08-10T01:00,Dr Lars Johansson,Acute Medical Unit,Gastroenteritis,Emergency | source: Emergency department | LOS days: 4 | discharge: Transfer
+ADM00153,P000785,emergency,finished,2026-06-22T22:00,2026-06-30T07:00,Dr Grace Collins,Acute Medical Unit,Acute myocardial infarction,Emergency | source: Emergency department | LOS days: 7 | discharge: Home
+ADM00154,P000878,inpatient,finished,2026-07-29T18:00,2026-08-02T04:00,Dr Brian Gallagher,Acute Medical Unit,Breast cancer,Elective | source: Waiting list | LOS days: 3 | discharge: Home
+ADM00155,P000227,emergency,finished,2026-08-25T02:00,2026-08-30T06:00,Dr Orla Murphy,Oak Ward,Breast cancer,Emergency | source: Emergency department | LOS days: 5 | discharge: Home
+ADM00156,P000413,emergency,finished,2026-10-14T20:00,2026-10-15T06:00,Dr Grace Collins,St Patrick's Ward,Chest pain,Emergency | source: Emergency department | LOS days: 0 | discharge: Home with community care
+ADM00157,P000666,emergency,finished,2026-08-17T13:00,2026-08-18T14:00,Dr Colm Ó Ceallaigh,Acute Medical Unit,COPD with acute exacerbation,Emergency | source: Emergency department | LOS days: 1 | discharge: Home
+ADM00158,P000657,emergency,finished,2026-06-23T04:00,2026-06-24T06:00,Dr Mark Ryan,Acute Medical Unit,Gallstones,Emergency | source: Emergency department | LOS days: 1 | discharge: Home
+ADM00159,P001057,emergency,finished,2026-06-24T03:00,2026-06-25T08:00,Dr Colm Ó Ceallaigh,Oak Ward,COVID-19,Emergency | source: Emergency department | LOS days: 1 | discharge: Home
+ADM00160,P001096,emergency,finished,2026-09-14T16:00,2026-09-18T23:00,Dr Gráinne Walsh,Willow Ward,Cellulitis of limb,Emergency | source: Emergency department | LOS days: 4 | discharge: Home
+ADM00161,P000471,emergency,finished,2026-06-18T03:00,2026-06-23T04:00,Dr Ellen Smith,Acute Medical Unit,Type 2 diabetes with complications,Emergency | source: Emergency department | LOS days: 5 | discharge: Home
+ADM00162,P001365,emergency,finished,2026-07-02T06:00,2026-07-03T10:00,Dr Mark Ryan,Acute Medical Unit,Cellulitis of limb,Emergency | source: Emergency department | LOS days: 1 | discharge: Home
+ADM00163,P000041,inpatient,finished,2026-10-12T03:00,2026-10-15T04:00,Dr Orla Murphy,Acute Medical Unit,Colon cancer,Elective | source: Waiting list | LOS days: 3 | discharge: Home
+ADM00164,P000641,emergency,finished,2026-07-20T21:00,2026-07-23T01:00,Dr Orla Murphy,Acute Medical Unit,COPD with acute exacerbation,Emergency | source: Emergency department | LOS days: 2 | discharge: Home
+ADM00165,P001366,emergency,finished,2026-10-25T20:00,2026-10-26T21:00,Dr Léa Lefèvre,Acute Medical Unit,Severe depressive episode,Emergency | source: Emergency department | LOS days: 1 | discharge: Home
+ADM00166,P000731,emergency,finished,2026-08-18T10:00,2026-08-26T17:00,Dr Gráinne Walsh,St Patrick's Ward,Gastroenteritis,Emergency | source: Emergency department | LOS days: 8 | discharge: Home
+ADM00167,P000257,emergency,finished,2026-11-08T12:00,2026-11-15T13:00,Dr Lars Johansson,Acute Medical Unit,Severe depressive episode,Emergency | source: Emergency department | LOS days: 7 | discharge: Home
+ADM00168,P000207,emergency,finished,2026-11-26T15:00,2026-11-30T20:00,Dr Brian Gallagher,Acute Medical Unit,COPD with acute exacerbation,Emergency | source: Emergency department | LOS days: 4 | discharge: Home
+ADM00169,P001271,emergency,finished,2026-10-30T19:00,2026-11-01T01:00,Dr Matteo Romano,Acute Medical Unit,Acute appendicitis,Emergency | source: Emergency department | LOS days: 1 | discharge: Home
+ADM00170,P000618,emergency,finished,2026-06-23T08:00,2026-06-30T18:00,Dr Kevin Kavanagh,Acute Medical Unit,Urinary tract infection,Emergency | source: Emergency department | LOS days: 7 | discharge: Home
+ADM00171,P000822,emergency,finished,2026-09-09T03:00,2026-09-09T05:00,Dr Bram Jansen,Hazel Ward,Cellulitis of limb,Emergency | source: Emergency department | LOS days: 0 | discharge: Home
+ADM00172,P001428,emergency,finished,2026-09-09T11:00,2026-09-09T19:00,Dr Mark Ryan,Acute Medical Unit,COPD with acute exacerbation,Emergency | source: Emergency department | LOS days: 0 | discharge: Home
+ADM00173,P001407,emergency,finished,2026-11-28T22:00,2026-12-04T00:00,Dr Mark Ryan,Acute Medical Unit,Cerebral infarction (stroke),Emergency | source: Emergency department | LOS days: 5 | discharge: Home with community care
+ADM00174,P001427,emergency,finished,2026-10-24T04:00,2026-10-28T15:00,Dr David Walsh,Willow Ward,Gallstones,Emergency | source: Emergency department | LOS days: 4 | discharge: Home
+ADM00175,P000093,inpatient,finished,2026-08-25T17:00,2026-08-28T02:00,Dr Léa Lefèvre,Acute Medical Unit,Breast cancer,Elective | source: Waiting list | LOS days: 2 | discharge: Home
+ADM00176,P001085,emergency,finished,2026-07-08T12:00,2026-07-11T19:00,Dr Grace Collins,Acute Medical Unit,Acute myocardial infarction,Emergency | source: Emergency department | LOS days: 3 | discharge: Transfer
+ADM00177,P001370,emergency,finished,2026-11-30T05:00,2026-12-02T07:00,Dr Orla Murphy,St Patrick's Ward,Chest pain,Emergency | source: Emergency department | LOS days: 2 | discharge: Home
+ADM00178,P001497,emergency,finished,2026-09-25T16:00,2026-10-06T00:00,Dr Ellen Smith,Acute Medical Unit,COPD with acute exacerbation,Emergency | source: Emergency department | LOS days: 10 | discharge: Home
+ADM00179,P000912,emergency,finished,2026-07-17T08:00,2026-07-19T11:00,Dr Siobhán O'Doherty,Rowan Ward,Acute myocardial infarction,Emergency | source: Emergency department | LOS days: 2 | discharge: Nursing home
+ADM00180,P000707,emergency,finished,2026-11-17T15:00,2026-12-03T18:00,Dr Grace Collins,Acute Medical Unit,Hip osteoarthritis (elective hip replacement),Emergency | source: Emergency department | LOS days: 16 | discharge: Home with community care
+ADM00181,P000071,emergency,finished,2026-08-03T18:00,2026-08-10T03:00,Dr Léa Lefèvre,Acute Medical Unit,Acute appendicitis,Emergency | source: Emergency department | LOS days: 6 | discharge: Home
+ADM00182,P000841,emergency,finished,2026-10-26T08:00,2026-10-27T14:00,Dr Matteo Romano,Acute Medical Unit,Heart failure,Emergency | source: Emergency department | LOS days: 1 | discharge: Home
+ADM00183,P001165,inpatient,finished,2026-09-01T16:00,2026-09-14T21:00,Dr Orla Murphy,Acute Medical Unit,Knee osteoarthritis (elective knee replacement),Elective | source: Waiting list | LOS days: 13 | discharge: Home with community care
+ADM00184,P000344,emergency,finished,2026-08-24T13:00,2026-08-28T22:00,Dr Lorcan Nolan,Willow Ward,Cerebral infarction (stroke),Emergency | source: Emergency department | LOS days: 4 | discharge: Home
+ADM00185,P000627,emergency,finished,2026-09-25T15:00,2026-09-28T19:00,Dr Léa Lefèvre,Acute Medical Unit,Cellulitis of limb,Emergency | source: Emergency department | LOS days: 3 | discharge: Home with community care
+ADM00186,P000958,emergency,finished,2026-08-15T18:00,2026-08-24T00:00,Dr Emma Nolan,St Patrick's Ward,Cellulitis of limb,Emergency | source: Emergency department | LOS days: 8 | discharge: Died
+ADM00187,P001154,emergency,finished,2026-11-09T12:00,2026-11-19T14:00,Dr Siobhán O'Doherty,St Brigid's Ward,COVID-19,Emergency | source: Emergency department | LOS days: 10 | discharge: Home
+ADM00188,P000140,emergency,finished,2026-11-12T02:00,2026-11-12T12:00,Dr Brian Gallagher,Acute Medical Unit,Fracture of neck of femur,Emergency | source: Emergency department | LOS days: 0 | discharge: Home with community care
+ADM00189,P001172,emergency,finished,2026-10-11T10:00,2026-10-12T14:00,Dr Lars Johansson,Acute Medical Unit,Acute myocardial infarction,Emergency | source: Emergency department | LOS days: 1 | discharge: Home with community care
+ADM00190,P001304,emergency,finished,2026-08-14T00:00,2026-08-19T08:00,Dr Mark Ryan,St Patrick's Ward,Colon cancer,Emergency | source: Emergency department | LOS days: 5 | discharge: Home
+ADM00191,P001380,emergency,finished,2026-11-18T04:00,2026-11-19T12:00,Dr Brian Gallagher,Rowan Ward,Fracture of neck of femur,Emergency | source: Emergency department | LOS days: 1 | discharge: Home
+ADM00192,P001436,emergency,finished,2026-10-16T23:00,2026-10-20T07:00,Dr Siobhán O'Doherty,Acute Medical Unit,Acute myocardial infarction,Emergency | source: Emergency department | LOS days: 3 | discharge: Home
+ADM00193,P000133,emergency,finished,2026-09-01T08:00,2026-09-03T12:00,Dr Mark Ryan,Oak Ward,Fracture of neck of femur,Emergency | source: Emergency department | LOS days: 2 | discharge: Nursing home
+ADM00194,P001352,emergency,finished,2026-09-26T01:00,2026-09-27T10:00,Dr Lorcan Nolan,Ash Ward,Influenza,Emergency | source: Emergency department | LOS days: 1 | discharge: Transfer
+ADM00195,P000002,emergency,finished,2026-11-02T19:00,2026-11-06T05:00,Dr Orla Murphy,Ash Ward,Severe depressive episode,Emergency | source: Emergency department | LOS days: 3 | discharge: Home
+ADM00196,P000709,emergency,finished,2026-07-29T17:00,2026-08-05T02:00,Dr Orla Murphy,Oak Ward,Severe depressive episode,Emergency | source: Emergency department | LOS days: 6 | discharge: Home
+ADM00197,P001086,emergency,finished,2026-07-21T17:00,2026-07-24T00:00,Dr Mark Ryan,Acute Medical Unit,Acute appendicitis,Emergency | source: Emergency department | LOS days: 2 | discharge: Home
+ADM00198,P000334,inpatient,finished,2026-07-14T07:00,2026-07-21T14:00,Dr Brian Gallagher,Acute Medical Unit,Delivery by caesarean section,Maternity | source: Maternity unit | LOS days: 7 | discharge: Died
+ADM00199,P000673,emergency,finished,2026-08-16T22:00,2026-08-23T04:00,Dr Brian Gallagher,Acute Medical Unit,Severe depressive episode,Emergency | source: Emergency department | LOS days: 6 | discharge: Home
+ADM00200,P000078,emergency,finished,2026-08-22T04:00,2026-08-24T12:00,Dr Kevin Kavanagh,Ash Ward,Type 2 diabetes with complications,Emergency | source: Emergency department | LOS days: 2 | discharge: Home
+ADM00201,P001233,emergency,finished,2026-10-27T18:00,2026-10-27T19:00,Dr Mairéad Daly,Acute Medical Unit,Acute myocardial infarction,Emergency | source: Emergency department | LOS days: 0 | discharge: Home
+ADM00202,P000849,emergency,finished,2026-10-10T22:00,2026-10-10T23:00,Dr Léa Lefèvre,Acute Medical Unit,Chest pain,Emergency | source: Emergency department | LOS days: 0 | discharge: Home
+ADM00203,P000106,emergency,finished,2026-11-30T05:00,2026-12-04T14:00,Dr Siobhán O'Doherty,Acute Medical Unit,Pneumonia,Emergency | source: Emergency department | LOS days: 4 | discharge: Home
+ADM00204,P000441,emergency,finished,2026-11-08T11:00,2026-11-10T20:00,Dr Lars Johansson,Acute Medical Unit,Heart failure,Emergency | source: Emergency department | LOS days: 2 | discharge: Home
+ADM00205,P001247,emergency,finished,2026-07-27T01:00,2026-08-10T09:00,Dr Mark Ryan,Acute Medical Unit,COPD with acute exacerbation,Emergency | source: Emergency department | LOS days: 14 | discharge: Home
+ADM00206,P000438,emergency,finished,2026-07-09T20:00,2026-07-10T23:00,Dr Léa Lefèvre,Acute Medical Unit,Pneumonia,Emergency | source: Emergency department | LOS days: 1 | discharge: Home
+ADM00207,P001331,inpatient,finished,2026-06-22T13:00,2026-06-25T19:00,Dr Emma Nolan,Acute Medical Unit,Single spontaneous delivery,Maternity | source: Maternity unit | LOS days: 3 | discharge: Home with community care
+ADM00208,P000412,emergency,finished,2026-06-26T18:00,2026-06-29T21:00,Dr Orla Murphy,Acute Medical Unit,Knee osteoarthritis (elective knee replacement),Emergency | source: Emergency department | LOS days: 3 | discharge: Home
+ADM00209,P000641,emergency,finished,2026-09-01T05:00,2026-09-08T15:00,Dr Lars Johansson,Acute Medical Unit,Cerebral infarction (stroke),Emergency | source: Emergency department | LOS days: 7 | discharge: Home
+ADM00210,P000789,emergency,finished,2026-09-11T10:00,2026-09-17T17:00,Dr Mairéad Daly,Acute Medical Unit,Gastroenteritis,Emergency | source: Emergency department | LOS days: 6 | discharge: Home with community care
+ADM00211,P000871,emergency,finished,2026-09-03T00:00,2026-09-03T10:00,Dr Brian Gallagher,Hazel Ward,Severe depressive episode,Emergency | source: Emergency department | LOS days: 0 | discharge: Home with community care
+ADM00212,P000447,emergency,finished,2026-08-14T21:00,2026-08-18T00:00,Dr Orla Murphy,Acute Medical Unit,COVID-19,Emergency | source: Emergency department | LOS days: 3 | discharge: Home
+ADM00213,P000597,emergency,finished,2026-08-08T11:00,2026-08-09T19:00,Dr Mark Ryan,Acute Medical Unit,Breast cancer,Emergency | source: Emergency department | LOS days: 1 | discharge: Home
+ADM00214,P001331,inpatient,finished,2026-10-30T01:00,2026-10-31T09:00,Dr Grace Collins,Hazel Ward,Delivery by caesarean section,Maternity | source: Maternity unit | LOS days: 1 | discharge: Transfer
+ADM00215,P000813,emergency,finished,2026-08-25T12:00,2026-08-27T22:00,Dr Orla Murphy,Acute Medical Unit,Influenza,Emergency | source: Emergency department | LOS days: 2 | discharge: Home
+ADM00216,P001448,emergency,finished,2026-08-24T18:00,2026-08-27T20:00,Dr Emma Nolan,Acute Medical Unit,Fracture of neck of femur,Emergency | source: Emergency department | LOS days: 3 | discharge: Home
+ADM00217,P001098,emergency,finished,2026-07-24T21:00,2026-08-02T00:00,Dr Lorcan Nolan,Willow Ward,Acute appendicitis,Emergency | source: Emergency department | LOS days: 8 | discharge: Home
+ADM00218,P001251,inpatient,finished,2026-08-03T22:00,2026-08-07T06:00,Dr Mairéad Daly,St Brigid's Ward,Knee osteoarthritis (elective knee replacement),Elective | source: Waiting list | LOS days: 3 | discharge: Home
+ADM00219,P000327,emergency,finished,2026-09-02T01:00,2026-09-18T05:00,Dr Léa Lefèvre,Hazel Ward,COVID-19,Emergency | source: Emergency department | LOS days: 16 | discharge: Home
+ADM00220,P000327,emergency,finished,2026-11-01T11:00,2026-11-05T14:00,Dr Lars Johansson,Acute Medical Unit,Influenza,Emergency | source: Emergency department | LOS days: 4 | discharge: Home
+ADM00221,P001061,emergency,finished,2026-10-20T04:00,2026-10-29T09:00,Dr Mark Ryan,Ash Ward,Influenza,Emergency | source: Emergency department | LOS days: 9 | discharge: Home with community care
+ADM00222,P001198,inpatient,finished,2026-10-06T03:00,2026-10-13T06:00,Dr Mairéad Daly,St Brigid's Ward,Hip osteoarthritis (elective hip replacement),Elective | source: Waiting list | LOS days: 7 | discharge: Home
+ADM00223,P001394,emergency,finished,2026-09-18T13:00,2026-09-22T23:00,Dr Mark Ryan,Acute Medical Unit,Influenza,Emergency | source: Emergency department | LOS days: 4 | discharge: Nursing home
+ADM00224,P000331,emergency,finished,2026-07-30T07:00,2026-08-04T14:00,Dr Grace Collins,Oak Ward,Acute myocardial infarction,Emergency | source: Emergency department | LOS days: 5 | discharge: Home
+ADM00225,P000806,emergency,finished,2026-08-29T21:00,2026-09-07T00:00,Dr Gráinne Walsh,Acute Medical Unit,Acute myocardial infarction,Emergency | source: Emergency department | LOS days: 8 | discharge: Home
+ADM00226,P001037,inpatient,finished,2026-09-28T13:00,2026-09-29T20:00,Dr Kevin Kavanagh,St Brigid's Ward,Colon cancer,Elective | source: Waiting list | LOS days: 1 | discharge: Home with community care
+ADM00227,P000786,emergency,finished,2026-08-04T17:00,2026-08-14T19:00,Dr Orla Murphy,Acute Medical Unit,COPD with acute exacerbation,Emergency | source: Emergency department | LOS days: 10 | discharge: Home
+ADM00228,P000343,emergency,finished,2026-08-06T05:00,2026-08-08T11:00,Dr Lorcan Nolan,Acute Medical Unit,Heart failure,Emergency | source: Emergency department | LOS days: 2 | discharge: Home
+ADM00229,P001477,emergency,finished,2026-11-21T16:00,2026-11-22T18:00,Dr Sorcha Murray,Acute Medical Unit,Cerebral infarction (stroke),Emergency | source: Emergency department | LOS days: 1 | discharge: Home with community care
+ADM00230,P000844,emergency,finished,2026-09-19T07:00,2026-09-20T13:00,Dr Brian Gallagher,Rowan Ward,Influenza,Emergency | source: Emergency department | LOS days: 1 | discharge: Home
+ADM00231,P000749,emergency,finished,2026-10-06T04:00,2026-10-09T05:00,Dr Brian Gallagher,Oak Ward,Severe depressive episode,Emergency | source: Emergency department | LOS days: 3 | discharge: Home
+ADM00232,P000383,emergency,finished,2026-07-27T04:00,2026-08-19T05:00,Dr Emma Nolan,Acute Medical Unit,COPD with acute exacerbation,Emergency | source: Emergency department | LOS days: 23 | discharge: Home
+ADM00233,P000418,inpatient,finished,2026-08-29T14:00,2026-08-29T16:00,Dr Gráinne Walsh,Willow Ward,Single spontaneous delivery,Maternity | source: Maternity unit | LOS days: 0 | discharge: Home
+ADM00234,P000071,emergency,finished,2026-07-08T21:00,2026-07-11T03:00,Dr Orla Murphy,Acute Medical Unit,Heart failure,Emergency | source: Emergency department | LOS days: 2 | discharge: Home
+ADM00235,P001180,emergency,finished,2026-07-01T08:00,2026-07-02T09:00,Dr Bram Jansen,Acute Medical Unit,Pneumonia,Emergency | source: Emergency department | LOS days: 1 | discharge: Nursing home
+ADM00236,P001167,emergency,finished,2026-09-17T11:00,2026-09-18T15:00,Dr Colm Ó Ceallaigh,Willow Ward,Cellulitis of limb,Emergency | source: Emergency department | LOS days: 1 | discharge: Home with community care
+ADM00237,P001146,inpatient,finished,2026-07-28T07:00,2026-07-28T13:00,Dr Kevin Kavanagh,Acute Medical Unit,Delivery by caesarean section,Maternity | source: Maternity unit | LOS days: 0 | discharge: Home with community care
+ADM00238,P000404,emergency,finished,2026-08-21T20:00,2026-08-26T01:00,Dr Gráinne Walsh,Acute Medical Unit,Cellulitis of limb,Emergency | source: Emergency department | LOS days: 4 | discharge: Home
+ADM00239,P000250,inpatient,finished,2026-11-01T04:00,2026-11-04T08:00,Dr Bram Jansen,Hazel Ward,Hip osteoarthritis (elective hip replacement),Elective | source: Waiting list | LOS days: 3 | discharge: Home
+ADM00240,P001423,emergency,finished,2026-09-10T04:00,2026-09-12T10:00,Dr Mairéad Daly,Hazel Ward,Influenza,Emergency | source: Emergency department | LOS days: 2 | discharge: Home
+ADM00241,P001427,inpatient,finished,2026-10-28T21:00,2026-10-29T03:00,Dr Gráinne Walsh,Ash Ward,Single spontaneous delivery,Maternity | source: Maternity unit | LOS days: 0 | discharge: Home
+ADM00242,P000170,emergency,finished,2026-06-20T12:00,2026-06-20T14:00,Dr Kevin Kavanagh,Hazel Ward,Acute appendicitis,Emergency | source: Emergency department | LOS days: 0 | discharge: Home
+ADM00243,P001233,emergency,finished,2026-10-27T11:00,2026-11-03T19:00,Dr Bram Jansen,Willow Ward,Acute myocardial infarction,Emergency | source: Emergency department | LOS days: 7 | discharge: Home
+ADM00244,P001365,emergency,finished,2026-11-30T23:00,2026-12-01T04:00,Dr Orla Murphy,Oak Ward,Acute myocardial infarction,Emergency | source: Emergency department | LOS days: 0 | discharge: Home
+ADM00245,P000535,emergency,finished,2026-09-15T01:00,2026-09-20T04:00,Dr Lars Johansson,Ash Ward,Type 2 diabetes with complications,Emergency | source: Emergency department | LOS days: 5 | discharge: Home
+ADM00246,P001166,inpatient,finished,2026-07-17T19:00,2026-07-28T20:00,Dr Mark Ryan,Hazel Ward,Hip osteoarthritis (elective hip replacement),Elective | source: Waiting list | LOS days: 11 | discharge: Home
+ADM00247,P001173,emergency,finished,2026-09-15T10:00,2026-09-19T11:00,Dr Matteo Romano,Acute Medical Unit,COVID-19,Emergency | source: Emergency department | LOS days: 4 | discharge: Nursing home
+ADM00248,P001471,emergency,finished,2026-10-15T19:00,2026-10-16T21:00,Dr Grace Collins,Acute Medical Unit,Fracture of neck of femur,Emergency | source: Emergency department | LOS days: 1 | discharge: Home
+ADM00249,P000638,emergency,finished,2026-11-03T03:00,2026-11-04T06:00,Dr Mark Ryan,St Brigid's Ward,Pneumonia,Emergency | source: Emergency department | LOS days: 1 | discharge: Home with community care
+ADM00250,P000849,inpatient,finished,2026-07-15T02:00,2026-07-27T10:00,Dr Matteo Romano,Acute Medical Unit,Knee osteoarthritis (elective knee replacement),Elective | source: Waiting list | LOS days: 12 | discharge: Nursing home
+ADM00251,P000650,inpatient,finished,2026-11-29T12:00,2026-12-06T19:00,Dr David Walsh,Ash Ward,Knee osteoarthritis (elective knee replacement),Elective | source: Waiting list | LOS days: 7 | discharge: Home
+ADM00252,P001403,emergency,finished,2026-08-01T12:00,2026-08-01T21:00,Dr Grace Collins,Oak Ward,Type 2 diabetes with complications,Emergency | source: Emergency department | LOS days: 0 | discharge: Home
+ADM00253,P000805,emergency,finished,2026-11-14T22:00,2026-11-26T06:00,Dr Mairéad Daly,Willow Ward,Cellulitis of limb,Emergency | source: Emergency department | LOS days: 11 | discharge: Died
+ADM00254,P001096,emergency,finished,2026-08-02T09:00,2026-08-09T17:00,Dr Lars Johansson,Acute Medical Unit,Severe depressive episode,Emergency | source: Emergency department | LOS days: 7 | discharge: Home
+ADM00255,P001204,emergency,finished,2026-07-06T18:00,2026-07-11T19:00,Dr Ellen Smith,St Brigid's Ward,Fracture of neck of femur,Emergency | source: Emergency department | LOS days: 5 | discharge: Home
+ADM00256,P000516,emergency,finished,2026-11-30T17:00,2026-12-06T18:00,Dr Léa Lefèvre,Acute Medical Unit,Acute appendicitis,Emergency | source: Emergency department | LOS days: 6 | discharge: Home
+ADM00257,P000827,inpatient,finished,2026-07-01T20:00,2026-07-03T23:00,Dr Lars Johansson,St Patrick's Ward,Gallstones,Elective | source: Waiting list | LOS days: 2 | discharge: Home
+ADM00258,P000177,emergency,finished,2026-10-19T04:00,2026-10-28T10:00,Dr David Walsh,Ash Ward,Heart failure,Emergency | source: Emergency department | LOS days: 9 | discharge: Nursing home
+ADM00259,P000668,emergency,finished,2026-08-11T11:00,2026-08-15T13:00,Dr Lorcan Nolan,Rowan Ward,Gastroenteritis,Emergency | source: Emergency department | LOS days: 4 | discharge: Home with community care
+ADM00260,P001040,inpatient,finished,2026-10-22T12:00,2026-10-28T18:00,Dr Mark Ryan,Acute Medical Unit,Hip osteoarthritis (elective hip replacement),Elective | source: Waiting list | LOS days: 6 | discharge: Home with community care
+ADM00261,P000439,emergency,finished,2026-10-30T17:00,2026-11-10T18:00,Dr Mairéad Daly,Rowan Ward,Pneumonia,Emergency | source: Emergency department | LOS days: 11 | discharge: Home
+ADM00262,P000010,emergency,finished,2026-10-21T18:00,2026-11-06T21:00,Dr Mairéad Daly,Ash Ward,Severe depressive episode,Emergency | source: Emergency department | LOS days: 16 | discharge: Home
+ADM00263,P000161,inpatient,finished,2026-08-07T05:00,2026-08-13T07:00,Dr Orla Murphy,Oak Ward,Knee osteoarthritis (elective knee replacement),Elective | source: Waiting list | LOS days: 6 | discharge: Home
+ADM00264,P001264,emergency,finished,2026-07-21T16:00,2026-07-27T18:00,Dr Emma Nolan,Oak Ward,Severe depressive episode,Emergency | source: Emergency department | LOS days: 6 | discharge: Home
+ADM00265,P001379,emergency,finished,2026-08-30T13:00,2026-08-30T16:00,Dr Lorcan Nolan,St Patrick's Ward,Heart failure,Emergency | source: Emergency department | LOS days: 0 | discharge: Home
+ADM00266,P000363,emergency,finished,2026-06-19T16:00,2026-06-21T00:00,Dr Matteo Romano,Acute Medical Unit,Gastroenteritis,Emergency | source: Emergency department | LOS days: 1 | discharge: Home
+ADM00267,P000377,emergency,finished,2026-09-16T06:00,2026-09-19T12:00,Dr Brian Gallagher,Acute Medical Unit,Cerebral infarction (stroke),Emergency | source: Emergency department | LOS days: 3 | discharge: Home
+ADM00268,P000179,emergency,finished,2026-11-10T02:00,2026-11-15T04:00,Dr Brian Gallagher,Acute Medical Unit,Influenza,Emergency | source: Emergency department | LOS days: 5 | discharge: Home
+ADM00269,P001199,emergency,finished,2026-07-27T09:00,2026-08-06T13:00,Dr Grace Collins,Ash Ward,Heart failure,Emergency | source: Emergency department | LOS days: 10 | discharge: Home
+ADM00270,P001397,inpatient,finished,2026-07-03T23:00,2026-07-11T04:00,Dr Orla Murphy,Acute Medical Unit,Hip osteoarthritis (elective hip replacement),Elective | source: Waiting list | LOS days: 7 | discharge: Home
+ADM00271,P001421,emergency,finished,2026-11-19T13:00,2026-11-21T16:00,Dr David Walsh,Oak Ward,Type 2 diabetes with complications,Emergency | source: Emergency department | LOS days: 2 | discharge: Home
+ADM00272,P000320,emergency,finished,2026-11-04T18:00,2026-11-13T23:00,Dr Mairéad Daly,Hazel Ward,Pneumonia,Emergency | source: Emergency department | LOS days: 9 | discharge: Home
+ADM00273,P000023,inpatient,finished,2026-09-27T22:00,2026-10-02T02:00,Dr Léa Lefèvre,Acute Medical Unit,Single spontaneous delivery,Maternity | source: Maternity unit | LOS days: 4 | discharge: Home
+ADM00274,P001076,inpatient,finished,2026-06-28T01:00,2026-07-25T03:00,Dr Brian Gallagher,Hazel Ward,Breast cancer,Elective | source: Waiting list | LOS days: 27 | discharge: Home
+ADM00275,P001139,emergency,finished,2026-06-22T02:00,2026-06-30T11:00,Dr Grace Collins,Oak Ward,Fracture of neck of femur,Emergency | source: Emergency department | LOS days: 8 | discharge: Home with community care
+ADM00276,P000873,emergency,finished,2026-07-26T05:00,2026-08-05T08:00,Dr Colm Ó Ceallaigh,Acute Medical Unit,Fracture of neck of femur,Emergency | source: Emergency department | LOS days: 10 | discharge: Home
+ADM00277,P000233,emergency,finished,2026-07-18T14:00,2026-07-19T20:00,Dr Léa Lefèvre,Acute Medical Unit,Chest pain,Emergency | source: Emergency department | LOS days: 1 | discharge: Home
+ADM00278,P001146,emergency,finished,2026-06-22T02:00,2026-06-25T09:00,Dr Lorcan Nolan,Acute Medical Unit,COVID-19,Emergency | source: Emergency department | LOS days: 3 | discharge: Nursing home
+ADM00279,P000583,emergency,finished,2026-10-13T21:00,2026-10-24T00:00,Dr Grace Collins,Acute Medical Unit,Cerebral infarction (stroke),Emergency | source: Emergency department | LOS days: 10 | discharge: Home
+ADM00280,P000449,emergency,finished,2026-07-17T18:00,2026-07-20T04:00,Dr Lars Johansson,Acute Medical Unit,Influenza,Emergency | source: Emergency department | LOS days: 2 | discharge: Home
+ADM00281,P000023,emergency,finished,2026-08-29T00:00,2026-09-01T09:00,Dr Brian Gallagher,Oak Ward,Colon cancer,Emergency | source: Emergency department | LOS days: 3 | discharge: Home
+ADM00282,P000548,emergency,finished,2026-09-30T19:00,2026-10-04T23:00,Dr Gráinne Walsh,Acute Medical Unit,Pneumonia,Emergency | source: Emergency department | LOS days: 4 | discharge: Home
+ADM00283,P001128,inpatient,finished,2026-09-12T19:00,2026-09-14T21:00,Dr Grace Collins,Willow Ward,Delivery by caesarean section,Maternity | source: Maternity unit | LOS days: 2 | discharge: Home
+ADM00284,P000292,emergency,finished,2026-10-18T05:00,2026-10-23T10:00,Dr Colm Ó Ceallaigh,Acute Medical Unit,Influenza,Emergency | source: Emergency department | LOS days: 5 | discharge: Home
+ADM00285,P000182,emergency,finished,2026-10-05T15:00,2026-10-18T23:00,Dr Mark Ryan,Acute Medical Unit,Breast cancer,Emergency | source: Emergency department | LOS days: 13 | discharge: Home
+ADM00286,P000970,emergency,finished,2026-09-01T11:00,2026-09-09T18:00,Dr Lars Johansson,Acute Medical Unit,Influenza,Emergency | source: Emergency department | LOS days: 8 | discharge: Home
+ADM00287,P000804,emergency,finished,2026-07-06T10:00,2026-07-07T12:00,Dr Bram Jansen,Oak Ward,Chest pain,Emergency | source: Emergency department | LOS days: 1 | discharge: Home
+ADM00288,P001044,emergency,finished,2026-10-04T12:00,2026-10-15T14:00,Dr Ellen Smith,Oak Ward,Acute myocardial infarction,Emergency | source: Emergency department | LOS days: 11 | discharge: Home
+ADM00289,P000628,emergency,finished,2026-11-08T02:00,2026-11-19T12:00,Dr Emma Nolan,Acute Medical Unit,Severe depressive episode,Emergency | source: Emergency department | LOS days: 11 | discharge: Home
+ADM00290,P000058,emergency,finished,2026-11-26T07:00,2026-11-29T11:00,Dr Ellen Smith,Hazel Ward,Fracture of neck of femur,Emergency | source: Emergency department | LOS days: 3 | discharge: Home
+ADM00291,P000152,inpatient,finished,2026-08-20T04:00,2026-08-21T11:00,Dr Brian Gallagher,St Brigid's Ward,Breast cancer,Elective | source: Waiting list | LOS days: 1 | discharge: Home
+ADM00292,P001306,inpatient,finished,2026-10-20T22:00,2026-10-23T04:00,Dr Bram Jansen,Rowan Ward,Single spontaneous delivery,Maternity | source: Maternity unit | LOS days: 2 | discharge: Nursing home
+ADM00293,P000238,emergency,finished,2026-10-31T03:00,2026-10-31T12:00,Dr David Walsh,Acute Medical Unit,Type 2 diabetes with complications,Emergency | source: Emergency department | LOS days: 0 | discharge: Home
+ADM00294,P001092,emergency,finished,2026-10-06T10:00,2026-10-06T16:00,Dr Gráinne Walsh,Acute Medical Unit,Cellulitis of limb,Emergency | source: Emergency department | LOS days: 0 | discharge: Home
+ADM00295,P001154,emergency,finished,2026-11-09T01:00,2026-11-11T06:00,Dr Ellen Smith,St Brigid's Ward,Colon cancer,Emergency | source: Emergency department | LOS days: 2 | discharge: Home
+ADM00296,P001471,emergency,finished,2026-11-19T17:00,2026-12-03T19:00,Dr Orla Murphy,Acute Medical Unit,Fracture of neck of femur,Emergency | source: Emergency department | LOS days: 14 | discharge: Home
+ADM00297,P000184,emergency,finished,2026-07-02T05:00,2026-07-06T12:00,Dr Orla Murphy,Acute Medical Unit,Pneumonia,Emergency | source: Emergency department | LOS days: 4 | discharge: Died
+ADM00298,P000941,emergency,finished,2026-11-14T19:00,2026-11-17T02:00,Dr Brian Gallagher,Ash Ward,Cellulitis of limb,Emergency | source: Emergency department | LOS days: 2 | discharge: Home
+ADM00299,P001329,emergency,finished,2026-07-06T11:00,2026-07-12T18:00,Dr Mark Ryan,Acute Medical Unit,Influenza,Emergency | source: Emergency department | LOS days: 6 | discharge: Home with community care
+ADM00300,P001008,emergency,finished,2026-09-07T17:00,2026-09-09T23:00,Dr Ellen Smith,Acute Medical Unit,Fracture of neck of femur,Emergency | source: Emergency department | LOS days: 2 | discharge: Home with community care
+ADM00301,P001410,emergency,finished,2026-08-29T09:00,2026-09-08T15:00,Dr Colm Ó Ceallaigh,Acute Medical Unit,Influenza,Emergency | source: Emergency department | LOS days: 10 | discharge: Home
+ADM00302,P000753,emergency,finished,2026-09-22T15:00,2026-09-29T16:00,Dr Gráinne Walsh,Acute Medical Unit,COVID-19,Emergency | source: Emergency department | LOS days: 7 | discharge: Died
+ADM00303,P000242,inpatient,finished,2026-09-20T12:00,2026-09-28T17:00,Dr Mark Ryan,St Patrick's Ward,Delivery by caesarean section,Maternity | source: Maternity unit | LOS days: 8 | discharge: Home
+ADM00304,P001215,emergency,finished,2026-09-08T05:00,2026-09-11T08:00,Dr Mark Ryan,Willow Ward,Chest pain,Emergency | source: Emergency department | LOS days: 3 | discharge: Nursing home
+ADM00305,P001373,emergency,finished,2026-11-17T02:00,2026-11-26T04:00,Dr Emma Nolan,Acute Medical Unit,Type 2 diabetes with complications,Emergency | source: Emergency department | LOS days: 9 | discharge: Home
+ADM00306,P000816,emergency,finished,2026-06-28T01:00,2026-07-02T11:00,Dr Mark Ryan,Acute Medical Unit,Fracture of neck of femur,Emergency | source: Emergency department | LOS days: 4 | discharge: Home
+ADM00307,P000351,inpatient,finished,2026-07-26T10:00,2026-07-28T17:00,Dr Brian Gallagher,Ash Ward,Delivery by caesarean section,Maternity | source: Maternity unit | LOS days: 2 | discharge: Home
+ADM00308,P000083,inpatient,finished,2026-11-15T21:00,2026-11-18T07:00,Dr Ellen Smith,Acute Medical Unit,Breast cancer,Elective | source: Waiting list | LOS days: 2 | discharge: Home
+ADM00309,P000339,emergency,finished,2026-11-05T07:00,2026-11-10T13:00,Dr Mairéad Daly,St Patrick's Ward,Influenza,Emergency | source: Emergency department | LOS days: 5 | discharge: Home
+ADM00310,P001108,emergency,finished,2026-09-04T02:00,2026-09-07T09:00,Dr Brian Gallagher,Acute Medical Unit,Cellulitis of limb,Emergency | source: Emergency department | LOS days: 3 | discharge: Home
+ADM00311,P000396,inpatient,finished,2026-11-07T01:00,2026-11-08T08:00,Dr Orla Murphy,St Brigid's Ward,Colon cancer,Elective | source: Waiting list | LOS days: 1 | discharge: Home
+ADM00312,P000374,emergency,finished,2026-10-19T20:00,2026-10-22T22:00,Dr Matteo Romano,Acute Medical Unit,COVID-19,Emergency | source: Emergency department | LOS days: 3 | discharge: Home
+ADM00313,P000210,emergency,finished,2026-07-05T03:00,2026-07-06T09:00,Dr Grace Collins,Acute Medical Unit,Urinary tract infection,Emergency | source: Emergency department | LOS days: 1 | discharge: Home with community care
+ADM00314,P000101,inpatient,finished,2026-06-19T23:00,2026-06-23T03:00,Dr Grace Collins,Willow Ward,Single spontaneous delivery,Maternity | source: Maternity unit | LOS days: 3 | discharge: Home
+ADM00315,P001323,emergency,finished,2026-11-02T16:00,2026-11-05T18:00,Dr Brian Gallagher,Acute Medical Unit,Heart failure,Emergency | source: Emergency department | LOS days: 3 | discharge: Home
+ADM00316,P001414,emergency,finished,2026-07-15T14:00,2026-07-18T16:00,Dr Orla Murphy,Rowan Ward,Influenza,Emergency | source: Emergency department | LOS days: 3 | discharge: Home
+ADM00317,P000731,emergency,finished,2026-08-29T01:00,2026-09-14T07:00,Dr Mark Ryan,Acute Medical Unit,Influenza,Emergency | source: Emergency department | LOS days: 16 | discharge: Home
+ADM00318,P000549,emergency,finished,2026-12-01T08:00,2026-12-03T09:00,Dr Siobhán O'Doherty,Acute Medical Unit,Type 2 diabetes with complications,Emergency | source: Emergency department | LOS days: 2 | discharge: Home
+ADM00319,P000821,emergency,finished,2026-11-15T23:00,2026-11-20T01:00,Dr Emma Nolan,St Brigid's Ward,Cellulitis of limb,Emergency | source: Emergency department | LOS days: 4 | discharge: Home
+ADM00320,P000252,emergency,finished,2026-10-29T19:00,2026-10-30T21:00,Dr Lorcan Nolan,Acute Medical Unit,COPD with acute exacerbation,Emergency | source: Emergency department | LOS days: 1 | discharge: Home
+ADM00321,P001448,inpatient,finished,2026-09-25T12:00,2026-09-29T15:00,Dr Orla Murphy,Willow Ward,Single spontaneous delivery,Maternity | source: Maternity unit | LOS days: 4 | discharge: Nursing home
+ADM00322,P000824,emergency,finished,2026-11-18T02:00,2026-12-02T06:00,Dr Gráinne Walsh,Acute Medical Unit,Gastroenteritis,Emergency | source: Emergency department | LOS days: 14 | discharge: Home
+ADM00323,P000424,emergency,finished,2026-07-30T05:00,2026-08-02T12:00,Dr David Walsh,Acute Medical Unit,Urinary tract infection,Emergency | source: Emergency department | LOS days: 3 | discharge: Nursing home
+ADM00324,P001015,emergency,finished,2026-09-13T12:00,2026-09-24T15:00,Dr Grace Collins,Willow Ward,Pneumonia,Emergency | source: Emergency department | LOS days: 11 | discharge: Home
+ADM00325,P001029,emergency,finished,2026-09-27T00:00,2026-10-01T04:00,Dr Mark Ryan,Willow Ward,COPD with acute exacerbation,Emergency | source: Emergency department | LOS days: 4 | discharge: Home with community care
+ADM00326,P000160,inpatient,finished,2026-07-22T08:00,2026-07-26T09:00,Dr Lars Johansson,Acute Medical Unit,Gallstones,Elective | source: Waiting list | LOS days: 4 | discharge: Home
+ADM00327,P001023,emergency,finished,2026-07-29T06:00,2026-08-01T10:00,Dr Sorcha Murray,Acute Medical Unit,Cerebral infarction (stroke),Emergency | source: Emergency department | LOS days: 3 | discharge: Home with community care
+ADM00328,P000868,emergency,finished,2026-06-17T11:00,2026-06-21T12:00,Dr Mairéad Daly,Rowan Ward,Cellulitis of limb,Emergency | source: Emergency department | LOS days: 4 | discharge: Home
+ADM00329,P000030,emergency,finished,2026-11-02T19:00,2026-11-21T00:00,Dr Lorcan Nolan,Acute Medical Unit,COVID-19,Emergency | source: Emergency department | LOS days: 18 | discharge: Home
+ADM00330,P001157,inpatient,finished,2026-11-08T22:00,2026-11-10T06:00,Dr Mark Ryan,Rowan Ward,Single spontaneous delivery,Maternity | source: Maternity unit | LOS days: 1 | discharge: Home
+ADM00331,P000432,inpatient,finished,2026-10-15T12:00,2026-10-24T18:00,Dr Bram Jansen,Willow Ward,Delivery by caesarean section,Maternity | source: Maternity unit | LOS days: 9 | discharge: Transfer
+ADM00332,P000964,inpatient,finished,2026-09-18T08:00,2026-09-22T09:00,Dr Ellen Smith,Ash Ward,Breast cancer,Elective | source: Waiting list | LOS days: 4 | discharge: Home with community care
+ADM00333,P000614,emergency,finished,2026-08-18T11:00,2026-08-19T18:00,Dr Sorcha Murray,Acute Medical Unit,Cerebral infarction (stroke),Emergency | source: Emergency department | LOS days: 1 | discharge: Nursing home
+ADM00334,P000252,emergency,finished,2026-10-30T08:00,2026-11-03T16:00,Dr David Walsh,Oak Ward,Knee osteoarthritis (elective knee replacement),Emergency | source: Emergency department | LOS days: 4 | discharge: Home
+ADM00335,P000476,emergency,finished,2026-07-16T01:00,2026-07-22T07:00,Dr Brian Gallagher,Acute Medical Unit,Type 2 diabetes with complications,Emergency | source: Emergency department | LOS days: 6 | discharge: Home
+ADM00336,P000662,emergency,finished,2026-09-26T05:00,2026-09-28T06:00,Dr Emma Nolan,Acute Medical Unit,Fracture of neck of femur,Emergency | source: Emergency department | LOS days: 2 | discharge: Transfer
+ADM00337,P000052,emergency,finished,2026-11-23T23:00,2026-12-01T06:00,Dr David Walsh,Acute Medical Unit,Type 2 diabetes with complications,Emergency | source: Emergency department | LOS days: 7 | discharge: Home with community care
+ADM00338,P000048,inpatient,finished,2026-10-18T01:00,2026-10-29T03:00,Dr Emma Nolan,Acute Medical Unit,Knee osteoarthritis (elective knee replacement),Elective | source: Waiting list | LOS days: 11 | discharge: Home
+ADM00339,P000858,emergency,finished,2026-09-08T20:00,2026-10-08T02:00,Dr Gráinne Walsh,Acute Medical Unit,Chest pain,Emergency | source: Emergency department | LOS days: 29 | discharge: Home with community care
+ADM00340,P000997,inpatient,finished,2026-10-07T20:00,2026-10-17T23:00,Dr Mark Ryan,Acute Medical Unit,Breast cancer,Elective | source: Waiting list | LOS days: 10 | discharge: Home
+ADM00341,P000663,emergency,finished,2026-11-22T10:00,2026-12-01T18:00,Dr David Walsh,Acute Medical Unit,Acute appendicitis,Emergency | source: Emergency department | LOS days: 9 | discharge: Home
+ADM00342,P000981,emergency,finished,2026-11-30T16:00,2026-12-08T21:00,Dr Bram Jansen,Hazel Ward,Severe depressive episode,Emergency | source: Emergency department | LOS days: 8 | discharge: Home
+ADM00343,P001261,emergency,finished,2026-07-11T14:00,2026-07-24T00:00,Dr Emma Nolan,Hazel Ward,Acute appendicitis,Emergency | source: Emergency department | LOS days: 12 | discharge: Home
+ADM00344,P000131,emergency,finished,2026-07-22T19:00,2026-07-30T04:00,Dr Matteo Romano,Acute Medical Unit,Acute myocardial infarction,Emergency | source: Emergency department | LOS days: 7 | discharge: Home
+ADM00345,P000674,inpatient,finished,2026-10-21T11:00,2026-10-25T13:00,Dr Ellen Smith,Oak Ward,Breast cancer,Elective | source: Waiting list | LOS days: 4 | discharge: Home
+ADM00346,P001208,emergency,finished,2026-09-08T06:00,2026-09-11T07:00,Dr Brian Gallagher,Acute Medical Unit,Hip osteoarthritis (elective hip replacement),Emergency | source: Emergency department | LOS days: 3 | discharge: Home
+ADM00347,P000353,inpatient,finished,2026-07-11T19:00,2026-07-17T03:00,Dr Mairéad Daly,Hazel Ward,Knee osteoarthritis (elective knee replacement),Elective | source: Waiting list | LOS days: 5 | discharge: Home
+ADM00348,P000395,emergency,finished,2026-11-12T06:00,2026-11-20T10:00,Dr Colm Ó Ceallaigh,Acute Medical Unit,Urinary tract infection,Emergency | source: Emergency department | LOS days: 8 | discharge: Home
+ADM00349,P000003,emergency,finished,2026-11-27T06:00,2026-12-09T14:00,Dr Ellen Smith,Acute Medical Unit,Type 2 diabetes with complications,Emergency | source: Emergency department | LOS days: 12 | discharge: Nursing home
+ADM00350,P000085,emergency,finished,2026-08-24T05:00,2026-08-28T13:00,Dr Brian Gallagher,St Brigid's Ward,Breast cancer,Emergency | source: Emergency department | LOS days: 4 | discharge: Home
+ADM00351,P000145,emergency,finished,2026-09-19T17:00,2026-09-21T01:00,Dr Emma Nolan,Willow Ward,COVID-19,Emergency | source: Emergency department | LOS days: 1 | discharge: Home
+ADM00352,P000960,emergency,finished,2026-08-16T09:00,2026-08-19T14:00,Dr Mairéad Daly,Acute Medical Unit,Urinary tract infection,Emergency | source: Emergency department | LOS days: 3 | discharge: Home with community care
+ADM00353,P000068,emergency,finished,2026-09-24T01:00,2026-09-26T06:00,Dr Sorcha Murray,Rowan Ward,Gastroenteritis,Emergency | source: Emergency department | LOS days: 2 | discharge: Home
+ADM00354,P000842,emergency,finished,2026-10-14T00:00,2026-10-15T05:00,Dr Orla Murphy,Acute Medical Unit,Gastroenteritis,Emergency | source: Emergency department | LOS days: 1 | discharge: Home
+ADM00355,P000312,emergency,finished,2026-07-25T01:00,2026-07-28T04:00,Dr Orla Murphy,Oak Ward,Acute myocardial infarction,Emergency | source: Emergency department | LOS days: 3 | discharge: Home
+ADM00356,P001101,emergency,finished,2026-10-12T22:00,2026-10-14T05:00,Dr Orla Murphy,Rowan Ward,Gastroenteritis,Emergency | source: Emergency department | LOS days: 1 | discharge: Home
+ADM00357,P001361,emergency,finished,2026-09-10T06:00,2026-09-16T14:00,Dr Léa Lefèvre,Acute Medical Unit,COVID-19,Emergency | source: Emergency department | LOS days: 6 | discharge: Home
+ADM00358,P000671,inpatient,finished,2026-10-20T15:00,2026-10-22T19:00,Dr Gráinne Walsh,Acute Medical Unit,Gallstones,Elective | source: Waiting list | LOS days: 2 | discharge: Home
+ADM00359,P000546,inpatient,finished,2026-09-02T00:00,2026-09-11T01:00,Dr Kevin Kavanagh,Acute Medical Unit,Breast cancer,Elective | source: Waiting list | LOS days: 9 | discharge: Home
+ADM00360,P000981,emergency,finished,2026-11-24T18:00,2026-11-27T01:00,Dr Ellen Smith,Ash Ward,Acute myocardial infarction,Emergency | source: Emergency department | LOS days: 2 | discharge: Home
+ADM00361,P001242,emergency,finished,2026-06-21T00:00,2026-06-30T01:00,Dr Brian Gallagher,Acute Medical Unit,Pneumonia,Emergency | source: Emergency department | LOS days: 9 | discharge: Home
+ADM00362,P000338,emergency,finished,2026-06-30T03:00,2026-07-02T05:00,Dr Mark Ryan,St Brigid's Ward,Acute myocardial infarction,Emergency | source: Emergency department | LOS days: 2 | discharge: Home
+ADM00363,P000365,inpatient,finished,2026-08-15T08:00,2026-08-17T16:00,Dr Brian Gallagher,Willow Ward,Single spontaneous delivery,Maternity | source: Maternity unit | LOS days: 2 | discharge: Home
+ADM00364,P000059,emergency,finished,2026-07-04T04:00,2026-07-13T10:00,Dr Mairéad Daly,Hazel Ward,Chest pain,Emergency | source: Emergency department | LOS days: 9 | discharge: Home
+ADM00365,P001275,emergency,finished,2026-11-30T09:00,2026-12-05T13:00,Dr Bram Jansen,St Brigid's Ward,Severe depressive episode,Emergency | source: Emergency department | LOS days: 5 | discharge: Home
+ADM00366,P000249,emergency,finished,2026-08-14T08:00,2026-08-20T09:00,Dr Lars Johansson,Acute Medical Unit,Urinary tract infection,Emergency | source: Emergency department | LOS days: 6 | discharge: Home with community care
+ADM00367,P001143,inpatient,finished,2026-08-12T17:00,2026-08-13T19:00,Dr Lorcan Nolan,Willow Ward,Single spontaneous delivery,Maternity | source: Maternity unit | LOS days: 1 | discharge: Home
+ADM00368,P000753,emergency,finished,2026-11-09T09:00,2026-11-15T16:00,Dr Brian Gallagher,Rowan Ward,Breast cancer,Emergency | source: Emergency department | LOS days: 6 | discharge: Home with community care
+ADM00369,P001271,emergency,finished,2026-09-02T06:00,2026-09-06T09:00,Dr Gráinne Walsh,Willow Ward,Severe depressive episode,Emergency | source: Emergency department | LOS days: 4 | discharge: Home
+ADM00370,P000397,emergency,finished,2026-09-12T06:00,2026-09-13T13:00,Dr Brian Gallagher,Acute Medical Unit,Heart failure,Emergency | source: Emergency department | LOS days: 1 | discharge: Home
+ADM00371,P000686,inpatient,finished,2026-07-17T01:00,2026-07-21T03:00,Dr Gráinne Walsh,Acute Medical Unit,Breast cancer,Elective | source: Waiting list | LOS days: 4 | discharge: Home
+ADM00372,P001215,emergency,finished,2026-11-23T08:00,2026-11-26T13:00,Dr Siobhán O'Doherty,Acute Medical Unit,Urinary tract infection,Emergency | source: Emergency department | LOS days: 3 | discharge: Home
+ADM00373,P000761,emergency,finished,2026-10-25T00:00,2026-10-27T02:00,Dr Mark Ryan,Acute Medical Unit,COPD with acute exacerbation,Emergency | source: Emergency department | LOS days: 2 | discharge: Home
+ADM00374,P000540,emergency,finished,2026-06-19T07:00,2026-06-19T08:00,Dr Orla Murphy,Hazel Ward,Urinary tract infection,Emergency | source: Emergency department | LOS days: 0 | discharge: Home with community care
+ADM00375,P000034,emergency,finished,2026-10-29T03:00,2026-11-01T07:00,Dr Léa Lefèvre,St Brigid's Ward,Influenza,Emergency | source: Emergency department | LOS days: 3 | discharge: Nursing home
+ADM00376,P000628,emergency,finished,2026-11-23T20:00,2026-12-08T01:00,Dr Siobhán O'Doherty,Rowan Ward,Influenza,Emergency | source: Emergency department | LOS days: 14 | discharge: Nursing home
+ADM00377,P000031,emergency,finished,2026-10-20T06:00,2026-10-24T08:00,Dr Gráinne Walsh,Acute Medical Unit,Acute appendicitis,Emergency | source: Emergency department | LOS days: 4 | discharge: Home
+ADM00378,P000979,emergency,finished,2026-07-28T14:00,2026-08-06T19:00,Dr Siobhán O'Doherty,Rowan Ward,Breast cancer,Emergency | source: Emergency department | LOS days: 9 | discharge: Home
+ADM00379,P001395,emergency,finished,2026-09-15T07:00,2026-09-17T13:00,Dr David Walsh,Acute Medical Unit,Pneumonia,Emergency | source: Emergency department | LOS days: 2 | discharge: Home
+ADM00380,P001169,inpatient,finished,2026-07-06T07:00,2026-07-13T16:00,Dr Emma Nolan,Willow Ward,Delivery by caesarean section,Maternity | source: Maternity unit | LOS days: 7 | discharge: Home
+ADM00381,P001374,inpatient,finished,2026-06-17T07:00,2026-06-18T08:00,Dr Lorcan Nolan,Acute Medical Unit,Breast cancer,Elective | source: Waiting list | LOS days: 1 | discharge: Home
+ADM00382,P001170,emergency,finished,2026-11-28T03:00,2026-11-29T04:00,Dr Léa Lefèvre,Acute Medical Unit,Cerebral infarction (stroke),Emergency | source: Emergency department | LOS days: 1 | discharge: Home
+ADM00383,P001098,emergency,finished,2026-09-28T21:00,2026-09-30T23:00,Dr Brian Gallagher,Acute Medical Unit,Cellulitis of limb,Emergency | source: Emergency department | LOS days: 2 | discharge: Home
+ADM00384,P000692,emergency,finished,2026-10-21T02:00,2026-10-24T08:00,Dr Mairéad Daly,St Patrick's Ward,Cerebral infarction (stroke),Emergency | source: Emergency department | LOS days: 3 | discharge: Transfer
+ADM00385,P001127,emergency,finished,2026-11-16T21:00,2026-12-01T07:00,Dr Grace Collins,Acute Medical Unit,Chest pain,Emergency | source: Emergency department | LOS days: 14 | discharge: Home
+ADM00386,P000217,inpatient,finished,2026-10-10T22:00,2026-10-17T02:00,Dr Ellen Smith,Willow Ward,Single spontaneous delivery,Maternity | source: Maternity unit | LOS days: 6 | discharge: Home with community care
+ADM00387,P000184,emergency,finished,2026-07-03T20:00,2026-07-03T21:00,Dr Emma Nolan,St Brigid's Ward,Cerebral infarction (stroke),Emergency | source: Emergency department | LOS days: 0 | discharge: Home with community care
+ADM00388,P001442,inpatient,finished,2026-08-22T08:00,2026-08-29T18:00,Dr Mark Ryan,Willow Ward,Delivery by caesarean section,Maternity | source: Maternity unit | LOS days: 7 | discharge: Home with community care
+ADM00389,P001090,emergency,finished,2026-09-25T01:00,2026-09-27T10:00,Dr Mark Ryan,Hazel Ward,COVID-19,Emergency | source: Emergency department | LOS days: 2 | discharge: Home
+ADM00390,P001465,inpatient,finished,2026-06-22T16:00,2026-06-26T18:00,Dr Mairéad Daly,Acute Medical Unit,Hip osteoarthritis (elective hip replacement),Elective | source: Waiting list | LOS days: 4 | discharge: Home
+ADM00391,P001388,inpatient,finished,2026-09-03T21:00,2026-09-12T04:00,Dr Ellen Smith,Willow Ward,Hip osteoarthritis (elective hip replacement),Elective | source: Waiting list | LOS days: 8 | discharge: Home
+ADM00392,P001159,emergency,finished,2026-10-18T16:00,2026-10-24T19:00,Dr Ellen Smith,Hazel Ward,Acute myocardial infarction,Emergency | source: Emergency department | LOS days: 6 | discharge: Home with community care
+ADM00393,P000353,emergency,finished,2026-09-13T09:00,2026-09-17T18:00,Dr Kevin Kavanagh,Rowan Ward,Severe depressive episode,Emergency | source: Emergency department | LOS days: 4 | discharge: Home
+ADM00394,P001499,inpatient,finished,2026-06-18T14:00,2026-06-29T15:00,Dr Matteo Romano,St Brigid's Ward,Colon cancer,Elective | source: Waiting list | LOS days: 11 | discharge: Died
+ADM00395,P000219,emergency,finished,2026-06-15T16:00,2026-07-07T20:00,Dr Grace Collins,Oak Ward,COPD with acute exacerbation,Emergency | source: Emergency department | LOS days: 22 | discharge: Home
+ADM00396,P001349,emergency,finished,2026-07-19T06:00,2026-07-25T13:00,Dr Kevin Kavanagh,St Brigid's Ward,Urinary tract infection,Emergency | source: Emergency department | LOS days: 6 | discharge: Transfer
+ADM00397,P000054,emergency,finished,2026-09-09T08:00,2026-09-10T12:00,Dr Mairéad Daly,Acute Medical Unit,Type 2 diabetes with complications,Emergency | source: Emergency department | LOS days: 1 | discharge: Home
+ADM00398,P001051,emergency,finished,2026-09-25T02:00,2026-09-27T09:00,Dr Orla Murphy,Rowan Ward,Influenza,Emergency | source: Emergency department | LOS days: 2 | discharge: Home
+ADM00399,P001092,inpatient,finished,2026-10-20T11:00,2026-10-26T21:00,Dr Grace Collins,Acute Medical Unit,Knee osteoarthritis (elective knee replacement),Elective | source: Waiting list | LOS days: 6 | discharge: Home
+ADM00400,P001031,emergency,finished,2026-08-12T18:00,2026-08-16T04:00,Dr Mark Ryan,St Patrick's Ward,Severe depressive episode,Emergency | source: Emergency department | LOS days: 3 | discharge: Home
+ADM00401,P000155,emergency,finished,2026-08-13T06:00,2026-08-24T13:00,Dr Ellen Smith,Oak Ward,Chest pain,Emergency | source: Emergency department | LOS days: 11 | discharge: Home
+ADM00402,P000585,emergency,finished,2026-09-20T21:00,2026-10-09T23:00,Dr Brian Gallagher,Acute Medical Unit,Type 2 diabetes with complications,Emergency | source: Emergency department | LOS days: 19 | discharge: Home
+ADM00403,P001434,emergency,finished,2026-10-31T01:00,2026-11-04T05:00,Dr Siobhán O'Doherty,Hazel Ward,Acute appendicitis,Emergency | source: Emergency department | LOS days: 4 | discharge: Home
+ADM00404,P000162,emergency,finished,2026-07-14T14:00,2026-07-20T19:00,Dr Sorcha Murray,Oak Ward,Influenza,Emergency | source: Emergency department | LOS days: 6 | discharge: Died
+ADM00405,P000520,emergency,finished,2026-08-10T22:00,2026-08-12T02:00,Dr Lars Johansson,Acute Medical Unit,Type 2 diabetes with complications,Emergency | source: Emergency department | LOS days: 1 | discharge: Home
+ADM00406,P000729,inpatient,finished,2026-09-05T05:00,2026-09-10T07:00,Dr Léa Lefèvre,Willow Ward,Single spontaneous delivery,Maternity | source: Maternity unit | LOS days: 5 | discharge: Transfer
+ADM00407,P000080,emergency,finished,2026-09-20T12:00,2026-09-20T13:00,Dr Sorcha Murray,Ash Ward,Influenza,Emergency | source: Emergency department | LOS days: 0 | discharge: Home
+ADM00408,P000960,emergency,finished,2026-07-28T17:00,2026-08-02T00:00,Dr Brian Gallagher,Oak Ward,Acute appendicitis,Emergency | source: Emergency department | LOS days: 4 | discharge: Transfer
+ADM00409,P000990,inpatient,finished,2026-11-22T16:00,2026-11-24T20:00,Dr Siobhán O'Doherty,Acute Medical Unit,Colon cancer,Elective | source: Waiting list | LOS days: 2 | discharge: Home
+ADM00410,P001108,inpatient,finished,2026-09-15T12:00,2026-10-06T15:00,Dr Siobhán O'Doherty,Willow Ward,Delivery by caesarean section,Maternity | source: Maternity unit | LOS days: 21 | discharge: Home
+ADM00411,P000389,inpatient,finished,2026-10-28T15:00,2026-11-08T20:00,Dr Lars Johansson,Acute Medical Unit,Hip osteoarthritis (elective hip replacement),Elective | source: Waiting list | LOS days: 11 | discharge: Died
+ADM00412,P001151,emergency,finished,2026-08-07T00:00,2026-08-11T09:00,Dr Lars Johansson,Willow Ward,Cellulitis of limb,Emergency | source: Emergency department | LOS days: 4 | discharge: Home
+ADM00413,P000675,emergency,finished,2026-09-10T09:00,2026-09-16T15:00,Dr Emma Nolan,St Patrick's Ward,Type 2 diabetes with complications,Emergency | source: Emergency department | LOS days: 6 | discharge: Home with community care
+ADM00414,P000302,inpatient,finished,2026-10-15T17:00,2026-10-18T21:00,Dr Brian Gallagher,Acute Medical Unit,Single spontaneous delivery,Maternity | source: Maternity unit | LOS days: 3 | discharge: Home
+ADM00415,P000627,emergency,finished,2026-10-18T14:00,2026-10-24T21:00,Dr Orla Murphy,St Brigid's Ward,Gastroenteritis,Emergency | source: Emergency department | LOS days: 6 | discharge: Home
+ADM00416,P001206,emergency,finished,2026-07-29T20:00,2026-08-04T06:00,Dr Brian Gallagher,Rowan Ward,Gastroenteritis,Emergency | source: Emergency department | LOS days: 5 | discharge: Home with community care
+ADM00417,P000752,emergency,finished,2026-07-23T03:00,2026-07-25T10:00,Dr Lars Johansson,Acute Medical Unit,Pneumonia,Emergency | source: Emergency department | LOS days: 2 | discharge: Home
+ADM00418,P001050,emergency,finished,2026-07-17T11:00,2026-07-31T12:00,Dr Gráinne Walsh,Acute Medical Unit,Colon cancer,Emergency | source: Emergency department | LOS days: 14 | discharge: Home with community care
+ADM00419,P001294,emergency,finished,2026-09-29T01:00,2026-10-12T08:00,Dr Siobhán O'Doherty,St Brigid's Ward,Colon cancer,Emergency | source: Emergency department | LOS days: 13 | discharge: Home
+ADM00420,P001354,emergency,finished,2026-07-19T02:00,2026-07-28T08:00,Dr Léa Lefèvre,Rowan Ward,Urinary tract infection,Emergency | source: Emergency department | LOS days: 9 | discharge: Home
+ADM00421,P000276,emergency,finished,2026-09-27T05:00,2026-09-29T12:00,Dr Gráinne Walsh,St Patrick's Ward,COPD with acute exacerbation,Emergency | source: Emergency department | LOS days: 2 | discharge: Home
+ADM00422,P000450,emergency,finished,2026-10-15T11:00,2026-10-23T12:00,Dr Brian Gallagher,Willow Ward,Pneumonia,Emergency | source: Emergency department | LOS days: 8 | discharge: Home
+ADM00423,P001498,emergency,finished,2026-11-13T12:00,2026-11-21T18:00,Dr Mairéad Daly,Hazel Ward,Gastroenteritis,Emergency | source: Emergency department | LOS days: 8 | discharge: Home
+ADM00424,P001245,emergency,finished,2026-07-15T11:00,2026-07-27T19:00,Dr Kevin Kavanagh,Acute Medical Unit,Cerebral infarction (stroke),Emergency | source: Emergency department | LOS days: 12 | discharge: Home
+ADM00425,P000899,emergency,finished,2026-09-19T16:00,2026-09-22T00:00,Dr Bram Jansen,Acute Medical Unit,Fracture of neck of femur,Emergency | source: Emergency department | LOS days: 2 | discharge: Home
+ADM00426,P000614,emergency,finished,2026-07-16T20:00,2026-07-21T22:00,Dr Emma Nolan,St Patrick's Ward,Acute appendicitis,Emergency | source: Emergency department | LOS days: 5 | discharge: Home
+ADM00427,P000684,inpatient,finished,2026-08-14T19:00,2026-08-24T21:00,Dr Emma Nolan,Acute Medical Unit,Knee osteoarthritis (elective knee replacement),Elective | source: Waiting list | LOS days: 10 | discharge: Home
+ADM00428,P001480,inpatient,finished,2026-08-05T09:00,2026-08-12T14:00,Dr Mairéad Daly,Oak Ward,Breast cancer,Elective | source: Waiting list | LOS days: 7 | discharge: Home
+ADM00429,P000423,emergency,finished,2026-11-28T01:00,2026-11-29T08:00,Dr Grace Collins,Acute Medical Unit,Urinary tract infection,Emergency | source: Emergency department | LOS days: 1 | discharge: Home
+ADM00430,P000195,emergency,finished,2026-08-06T07:00,2026-08-15T08:00,Dr Gráinne Walsh,St Patrick's Ward,Fracture of neck of femur,Emergency | source: Emergency department | LOS days: 9 | discharge: Home
+ADM00431,P001406,emergency,finished,2026-07-11T09:00,2026-07-14T13:00,Dr Mairéad Daly,Ash Ward,Acute myocardial infarction,Emergency | source: Emergency department | LOS days: 3 | discharge: Home
+ADM00432,P000508,inpatient,finished,2026-08-02T13:00,2026-08-11T16:00,Dr Grace Collins,St Brigid's Ward,Knee osteoarthritis (elective knee replacement),Elective | source: Waiting list | LOS days: 9 | discharge: Transfer
+ADM00433,P001085,emergency,finished,2026-11-17T09:00,2026-12-02T13:00,Dr Grace Collins,Rowan Ward,Severe depressive episode,Emergency | source: Emergency department | LOS days: 15 | discharge: Home
+ADM00434,P000992,inpatient,finished,2026-10-12T10:00,2026-10-18T14:00,Dr David Walsh,Oak Ward,Gallstones,Elective | source: Waiting list | LOS days: 6 | discharge: Home
+ADM00435,P001055,inpatient,finished,2026-08-24T14:00,2026-08-31T15:00,Dr Matteo Romano,Acute Medical Unit,Colon cancer,Elective | source: Waiting list | LOS days: 7 | discharge: Home
+ADM00436,P000410,emergency,finished,2026-07-04T12:00,2026-07-11T18:00,Dr Emma Nolan,Oak Ward,Influenza,Emergency | source: Emergency department | LOS days: 7 | discharge: Home
+ADM00437,P000715,emergency,finished,2026-11-05T12:00,2026-11-11T18:00,Dr Mark Ryan,Acute Medical Unit,Fracture of neck of femur,Emergency | source: Emergency department | LOS days: 6 | discharge: Transfer
+ADM00438,P000009,emergency,finished,2026-11-07T20:00,2026-11-10T01:00,Dr Mairéad Daly,Willow Ward,Severe depressive episode,Emergency | source: Emergency department | LOS days: 2 | discharge: Transfer
+ADM00439,P000863,emergency,finished,2026-07-15T05:00,2026-07-20T14:00,Dr Mairéad Daly,Ash Ward,Pneumonia,Emergency | source: Emergency department | LOS days: 5 | discharge: Home
+ADM00440,P000926,emergency,finished,2026-08-05T20:00,2026-08-12T03:00,Dr Mairéad Daly,Rowan Ward,Acute myocardial infarction,Emergency | source: Emergency department | LOS days: 6 | discharge: Home
+ADM00441,P001130,emergency,finished,2026-11-15T02:00,2026-11-16T11:00,Dr Emma Nolan,Willow Ward,Type 2 diabetes with complications,Emergency | source: Emergency department | LOS days: 1 | discharge: Home
+ADM00442,P000440,emergency,finished,2026-06-30T07:00,2026-06-30T12:00,Dr Sorcha Murray,Oak Ward,Heart failure,Emergency | source: Emergency department | LOS days: 0 | discharge: Home
+ADM00443,P000310,emergency,finished,2026-11-24T01:00,2026-12-07T08:00,Dr Colm Ó Ceallaigh,Oak Ward,Severe depressive episode,Emergency | source: Emergency department | LOS days: 13 | discharge: Home
+ADM00444,P000323,emergency,finished,2026-10-29T03:00,2026-11-10T10:00,Dr Orla Murphy,Willow Ward,Gastroenteritis,Emergency | source: Emergency department | LOS days: 12 | discharge: Home
+ADM00445,P001360,inpatient,finished,2026-11-13T09:00,2026-11-15T11:00,Dr Orla Murphy,Acute Medical Unit,Breast cancer,Elective | source: Waiting list | LOS days: 2 | discharge: Transfer
+ADM00446,P001104,inpatient,finished,2026-06-27T09:00,2026-07-03T18:00,Dr Gráinne Walsh,Oak Ward,Knee osteoarthritis (elective knee replacement),Elective | source: Waiting list | LOS days: 6 | discharge: Home
+ADM00447,P001391,emergency,finished,2026-09-30T17:00,2026-10-03T00:00,Dr Ellen Smith,Oak Ward,Pneumonia,Emergency | source: Emergency department | LOS days: 2 | discharge: Home with community care
+ADM00448,P000774,emergency,finished,2026-08-13T11:00,2026-08-18T16:00,Dr Lorcan Nolan,Acute Medical Unit,Type 2 diabetes with complications,Emergency | source: Emergency department | LOS days: 5 | discharge: Home
+ADM00449,P000743,emergency,finished,2026-07-09T09:00,2026-07-14T12:00,Dr David Walsh,Willow Ward,Acute appendicitis,Emergency | source: Emergency department | LOS days: 5 | discharge: Home with community care
+ADM00450,P000552,inpatient,finished,2026-10-06T00:00,2026-10-07T07:00,Dr Gráinne Walsh,Acute Medical Unit,Breast cancer,Elective | source: Waiting list | LOS days: 1 | discharge: Home with community care
+ADM00451,P000373,emergency,finished,2026-08-09T09:00,2026-08-14T15:00,Dr Mark Ryan,Acute Medical Unit,Acute myocardial infarction,Emergency | source: Emergency department | LOS days: 5 | discharge: Nursing home
+ADM00452,P000424,emergency,finished,2026-09-20T21:00,2026-09-22T07:00,Dr Colm Ó Ceallaigh,Acute Medical Unit,Heart failure,Emergency | source: Emergency department | LOS days: 1 | discharge: Home
+ADM00453,P000986,emergency,finished,2026-08-18T23:00,2026-08-20T06:00,Dr Sorcha Murray,Oak Ward,COVID-19,Emergency | source: Emergency department | LOS days: 1 | discharge: Home
+ADM00454,P000234,emergency,finished,2026-06-26T00:00,2026-06-27T06:00,Dr Mairéad Daly,Acute Medical Unit,Heart failure,Emergency | source: Emergency department | LOS days: 1 | discharge: Home
+ADM00455,P000798,emergency,finished,2026-09-23T23:00,2026-09-29T02:00,Dr Matteo Romano,Rowan Ward,Gastroenteritis,Emergency | source: Emergency department | LOS days: 5 | discharge: Home
+ADM00456,P000323,emergency,finished,2026-10-26T21:00,2026-11-02T00:00,Dr Orla Murphy,Hazel Ward,Acute myocardial infarction,Emergency | source: Emergency department | LOS days: 6 | discharge: Home
+ADM00457,P000208,emergency,finished,2026-09-22T02:00,2026-09-27T09:00,Dr Brian Gallagher,Rowan Ward,Colon cancer,Emergency | source: Emergency department | LOS days: 5 | discharge: Home
+ADM00458,P000264,emergency,finished,2026-08-25T11:00,2026-08-28T12:00,Dr Sorcha Murray,Acute Medical Unit,Type 2 diabetes with complications,Emergency | source: Emergency department | LOS days: 3 | discharge: Home
+ADM00459,P000461,emergency,finished,2026-08-21T19:00,2026-08-22T04:00,Dr Bram Jansen,Acute Medical Unit,Cerebral infarction (stroke),Emergency | source: Emergency department | LOS days: 0 | discharge: Home
+ADM00460,P000846,emergency,finished,2026-11-25T21:00,2026-11-27T00:00,Dr Ellen Smith,St Brigid's Ward,Chest pain,Emergency | source: Emergency department | LOS days: 1 | discharge: Home with community care
+ADM00461,P000048,emergency,finished,2026-08-08T03:00,2026-08-17T08:00,Dr Lorcan Nolan,Acute Medical Unit,Influenza,Emergency | source: Emergency department | LOS days: 9 | discharge: Home
+ADM00462,P001276,inpatient,finished,2026-07-18T08:00,2026-07-21T11:00,Dr Grace Collins,Willow Ward,Breast cancer,Elective | source: Waiting list | LOS days: 3 | discharge: Home
+ADM00463,P000147,emergency,finished,2026-08-13T00:00,2026-08-17T05:00,Dr Emma Nolan,Acute Medical Unit,Acute appendicitis,Emergency | source: Emergency department | LOS days: 4 | discharge: Home
+ADM00464,P000729,emergency,finished,2026-10-07T04:00,2026-10-23T13:00,Dr Colm Ó Ceallaigh,Acute Medical Unit,Acute myocardial infarction,Emergency | source: Emergency department | LOS days: 16 | discharge: Home
+ADM00465,P001077,emergency,finished,2026-08-03T02:00,2026-08-04T08:00,Dr Sorcha Murray,Acute Medical Unit,Acute myocardial infarction,Emergency | source: Emergency department | LOS days: 1 | discharge: Home with community care
+ADM00466,P000757,inpatient,finished,2026-10-03T18:00,2026-10-05T00:00,Dr Gráinne Walsh,St Patrick's Ward,Hip osteoarthritis (elective hip replacement),Elective | source: Waiting list | LOS days: 1 | discharge: Home
+ADM00467,P000426,emergency,finished,2026-06-29T01:00,2026-07-05T05:00,Dr Grace Collins,Acute Medical Unit,COPD with acute exacerbation,Emergency | source: Emergency department | LOS days: 6 | discharge: Home
+ADM00468,P000057,emergency,finished,2026-08-25T00:00,2026-09-12T03:00,Dr David Walsh,Oak Ward,Type 2 diabetes with complications,Emergency | source: Emergency department | LOS days: 18 | discharge: Nursing home
+ADM00469,P000463,inpatient,finished,2026-11-30T02:00,2026-12-07T06:00,Dr Bram Jansen,Acute Medical Unit,Hip osteoarthritis (elective hip replacement),Elective | source: Waiting list | LOS days: 7 | discharge: Nursing home
+ADM00470,P001296,emergency,finished,2026-07-17T09:00,2026-07-18T15:00,Dr Colm Ó Ceallaigh,Acute Medical Unit,Influenza,Emergency | source: Emergency department | LOS days: 1 | discharge: Home
+ADM00471,P000995,inpatient,finished,2026-09-25T12:00,2026-09-25T22:00,Dr Mairéad Daly,Acute Medical Unit,Single spontaneous delivery,Maternity | source: Maternity unit | LOS days: 0 | discharge: Home
+ADM00472,P000122,emergency,finished,2026-07-10T15:00,2026-07-15T20:00,Dr Gráinne Walsh,Acute Medical Unit,Fracture of neck of femur,Emergency | source: Emergency department | LOS days: 5 | discharge: Home
+ADM00473,P001140,inpatient,finished,2026-07-05T19:00,2026-07-11T04:00,Dr Ellen Smith,Acute Medical Unit,Colon cancer,Elective | source: Waiting list | LOS days: 5 | discharge: Home
+ADM00474,P000312,emergency,finished,2026-07-16T02:00,2026-07-17T06:00,Dr Kevin Kavanagh,Acute Medical Unit,Urinary tract infection,Emergency | source: Emergency department | LOS days: 1 | discharge: Home
+ADM00475,P001080,inpatient,finished,2026-08-09T09:00,2026-08-16T19:00,Dr Brian Gallagher,Oak Ward,Delivery by caesarean section,Maternity | source: Maternity unit | LOS days: 7 | discharge: Home with community care
+ADM00476,P000064,inpatient,finished,2026-10-20T18:00,2026-10-26T03:00,Dr Léa Lefèvre,Oak Ward,Breast cancer,Elective | source: Waiting list | LOS days: 5 | discharge: Home
+ADM00477,P000754,emergency,finished,2026-07-30T19:00,2026-08-10T21:00,Dr Colm Ó Ceallaigh,Acute Medical Unit,Fracture of neck of femur,Emergency | source: Emergency department | LOS days: 11 | discharge: Nursing home
+ADM00478,P001442,emergency,finished,2026-07-03T05:00,2026-07-07T13:00,Dr Kevin Kavanagh,Acute Medical Unit,Cellulitis of limb,Emergency | source: Emergency department | LOS days: 4 | discharge: Home
+ADM00479,P000544,emergency,finished,2026-11-04T11:00,2026-11-09T13:00,Dr Ellen Smith,Acute Medical Unit,Pneumonia,Emergency | source: Emergency department | LOS days: 5 | discharge: Home
+ADM00480,P000841,inpatient,finished,2026-12-02T09:00,2026-12-23T14:00,Dr Lorcan Nolan,Willow Ward,Single spontaneous delivery,Maternity | source: Maternity unit | LOS days: 21 | discharge: Home
+ADM00481,P001409,emergency,finished,2026-10-30T00:00,2026-11-10T08:00,Dr Lars Johansson,Acute Medical Unit,Heart failure,Emergency | source: Emergency department | LOS days: 11 | discharge: Home
+ADM00482,P000042,emergency,finished,2026-06-23T21:00,2026-06-27T05:00,Dr Grace Collins,St Patrick's Ward,Severe depressive episode,Emergency | source: Emergency department | LOS days: 3 | discharge: Home
+ADM00483,P000035,emergency,finished,2026-06-25T07:00,2026-06-28T13:00,Dr Gráinne Walsh,Ash Ward,Heart failure,Emergency | source: Emergency department | LOS days: 3 | discharge: Home
+ADM00484,P001319,emergency,finished,2026-07-06T03:00,2026-07-07T13:00,Dr Lorcan Nolan,Acute Medical Unit,Severe depressive episode,Emergency | source: Emergency department | LOS days: 1 | discharge: Home with community care
+ADM00485,P000818,emergency,finished,2026-06-27T01:00,2026-07-03T05:00,Dr Kevin Kavanagh,Ash Ward,Breast cancer,Emergency | source: Emergency department | LOS days: 6 | discharge: Home
+ADM00486,P001499,emergency,finished,2026-07-16T20:00,2026-07-18T03:00,Dr Brian Gallagher,Acute Medical Unit,Colon cancer,Emergency | source: Emergency department | LOS days: 1 | discharge: Home with community care
+ADM00487,P000609,emergency,finished,2026-09-11T09:00,2026-09-24T13:00,Dr Brian Gallagher,Acute Medical Unit,Acute myocardial infarction,Emergency | source: Emergency department | LOS days: 13 | discharge: Home
+ADM00488,P000191,emergency,finished,2026-10-30T23:00,2026-11-04T01:00,Dr Lars Johansson,Rowan Ward,Heart failure,Emergency | source: Emergency department | LOS days: 4 | discharge: Home
+ADM00489,P001248,emergency,finished,2026-09-21T06:00,2026-09-25T14:00,Dr Mairéad Daly,Hazel Ward,Cerebral infarction (stroke),Emergency | source: Emergency department | LOS days: 4 | discharge: Home with community care
+ADM00490,P000592,emergency,finished,2026-07-19T13:00,2026-07-20T16:00,Dr Brian Gallagher,Acute Medical Unit,Acute appendicitis,Emergency | source: Emergency department | LOS days: 1 | discharge: Home
+ADM00491,P000580,emergency,finished,2026-07-14T11:00,2026-07-15T18:00,Dr Siobhán O'Doherty,Rowan Ward,Pneumonia,Emergency | source: Emergency department | LOS days: 1 | discharge: Home
+ADM00492,P000540,inpatient,finished,2026-09-07T11:00,2026-09-08T14:00,Dr Siobhán O'Doherty,Ash Ward,Gallstones,Elective | source: Waiting list | LOS days: 1 | discharge: Home
+ADM00493,P001440,emergency,finished,2026-09-19T01:00,2026-09-20T06:00,Dr Orla Murphy,St Patrick's Ward,Gastroenteritis,Emergency | source: Emergency department | LOS days: 1 | discharge: Home
+ADM00494,P001431,emergency,finished,2026-07-27T01:00,2026-08-03T05:00,Dr Emma Nolan,Acute Medical Unit,Gastroenteritis,Emergency | source: Emergency department | LOS days: 7 | discharge: Home
+ADM00495,P000173,inpatient,finished,2026-10-27T08:00,2026-10-29T15:00,Dr Bram Jansen,Willow Ward,Single spontaneous delivery,Maternity | source: Maternity unit | LOS days: 2 | discharge: Home
+ADM00496,P000375,emergency,finished,2026-10-12T00:00,2026-10-13T04:00,Dr Mairéad Daly,Acute Medical Unit,Chest pain,Emergency | source: Emergency department | LOS days: 1 | discharge: Home
+ADM00497,P001256,emergency,finished,2026-07-07T23:00,2026-07-11T02:00,Dr Emma Nolan,Acute Medical Unit,COPD with acute exacerbation,Emergency | source: Emergency department | LOS days: 3 | discharge: Home with community care
+ADM00498,P001099,emergency,finished,2026-10-20T07:00,2026-10-29T14:00,Dr David Walsh,Oak Ward,COVID-19,Emergency | source: Emergency department | LOS days: 9 | discharge: Home
+ADM00499,P001259,emergency,finished,2026-09-15T08:00,2026-09-19T13:00,Dr Mairéad Daly,Acute Medical Unit,Cellulitis of limb,Emergency | source: Emergency department | LOS days: 4 | discharge: Died
+ADM00500,P000119,emergency,finished,2026-09-05T15:00,2026-09-06T21:00,Dr Orla Murphy,Acute Medical Unit,Cerebral infarction (stroke),Emergency | source: Emergency department | LOS days: 1 | discharge: Home
+ADM00501,P000147,emergency,finished,2026-07-17T17:00,2026-07-19T00:00,Dr Lorcan Nolan,Acute Medical Unit,COPD with acute exacerbation,Emergency | source: Emergency department | LOS days: 1 | discharge: Home
+ADM00502,P000440,emergency,finished,2026-09-26T12:00,2026-09-26T13:00,Dr Brian Gallagher,Hazel Ward,Urinary tract infection,Emergency | source: Emergency department | LOS days: 0 | discharge: Home
+ADM00503,P000187,emergency,finished,2026-06-28T01:00,2026-07-01T06:00,Dr Mark Ryan,Hazel Ward,Cerebral infarction (stroke),Emergency | source: Emergency department | LOS days: 3 | discharge: Home
+ADM00504,P000826,emergency,finished,2026-07-31T00:00,2026-08-06T03:00,Dr Lars Johansson,Acute Medical Unit,Chest pain,Emergency | source: Emergency department | LOS days: 6 | discharge: Home
+ADM00505,P000172,emergency,finished,2026-07-23T01:00,2026-07-27T11:00,Dr Mairéad Daly,St Brigid's Ward,Gastroenteritis,Emergency | source: Emergency department | LOS days: 4 | discharge: Home
+ADM00506,P001256,emergency,finished,2026-11-03T20:00,2026-11-06T21:00,Dr Ellen Smith,Acute Medical Unit,Pneumonia,Emergency | source: Emergency department | LOS days: 3 | discharge: Nursing home
+ADM00507,P000764,emergency,finished,2026-10-01T11:00,2026-10-05T17:00,Dr Siobhán O'Doherty,Willow Ward,Influenza,Emergency | source: Emergency department | LOS days: 4 | discharge: Home
+ADM00508,P000206,emergency,finished,2026-09-01T18:00,2026-09-03T03:00,Dr Colm Ó Ceallaigh,Hazel Ward,Severe depressive episode,Emergency | source: Emergency department | LOS days: 1 | discharge: Home
+ADM00509,P001109,inpatient,finished,2026-06-25T10:00,2026-06-25T17:00,Dr Matteo Romano,Willow Ward,Delivery by caesarean section,Maternity | source: Maternity unit | LOS days: 0 | discharge: Home
+ADM00510,P000879,inpatient,finished,2026-09-29T15:00,2026-10-04T16:00,Dr Mairéad Daly,Acute Medical Unit,Hip osteoarthritis (elective hip replacement),Elective | source: Waiting list | LOS days: 5 | discharge: Home with community care
+ADM00511,P001405,emergency,finished,2026-08-26T11:00,2026-08-26T21:00,Dr Mark Ryan,Hazel Ward,Gallstones,Emergency | source: Emergency department | LOS days: 0 | discharge: Transfer
+ADM00512,P001362,emergency,finished,2026-06-25T01:00,2026-06-26T05:00,Dr Gráinne Walsh,Acute Medical Unit,Heart failure,Emergency | source: Emergency department | LOS days: 1 | discharge: Home
+ADM00513,P001429,emergency,finished,2026-06-16T02:00,2026-06-28T04:00,Dr Emma Nolan,Acute Medical Unit,Severe depressive episode,Emergency | source: Emergency department | LOS days: 12 | discharge: Home with community care
+ADM00514,P001446,inpatient,finished,2026-07-25T21:00,2026-08-08T07:00,Dr Léa Lefèvre,Acute Medical Unit,Gallstones,Elective | source: Waiting list | LOS days: 13 | discharge: Home
+ADM00515,P000342,inpatient,finished,2026-09-19T22:00,2026-09-22T06:00,Dr Brian Gallagher,Acute Medical Unit,Breast cancer,Elective | source: Waiting list | LOS days: 2 | discharge: Home
+ADM00516,P000558,emergency,finished,2026-06-19T06:00,2026-06-19T14:00,Dr Mark Ryan,Oak Ward,COVID-19,Emergency | source: Emergency department | LOS days: 0 | discharge: Home
+ADM00517,P001335,inpatient,finished,2026-11-07T23:00,2026-11-17T09:00,Dr Léa Lefèvre,Rowan Ward,Delivery by caesarean section,Maternity | source: Maternity unit | LOS days: 9 | discharge: Died
+ADM00518,P001164,emergency,finished,2026-08-30T16:00,2026-09-11T00:00,Dr Siobhán O'Doherty,Hazel Ward,Colon cancer,Emergency | source: Emergency department | LOS days: 11 | discharge: Home
+ADM00519,P000704,emergency,finished,2026-09-28T22:00,2026-10-11T23:00,Dr Kevin Kavanagh,St Brigid's Ward,Pneumonia,Emergency | source: Emergency department | LOS days: 13 | discharge: Home
+ADM00520,P000631,emergency,finished,2026-08-28T02:00,2026-09-07T06:00,Dr Grace Collins,Acute Medical Unit,Cerebral infarction (stroke),Emergency | source: Emergency department | LOS days: 10 | discharge: Home
+ADM00521,P000132,inpatient,finished,2026-07-08T08:00,2026-07-10T09:00,Dr Lars Johansson,Acute Medical Unit,Hip osteoarthritis (elective hip replacement),Elective | source: Waiting list | LOS days: 2 | discharge: Home
+ADM00522,P001263,emergency,finished,2026-10-05T21:00,2026-10-17T05:00,Dr Gráinne Walsh,Acute Medical Unit,Acute myocardial infarction,Emergency | source: Emergency department | LOS days: 11 | discharge: Home with community care
+ADM00523,P000312,emergency,finished,2026-11-22T19:00,2026-11-30T20:00,Dr Lars Johansson,St Patrick's Ward,Influenza,Emergency | source: Emergency department | LOS days: 8 | discharge: Home
+ADM00524,P000399,inpatient,finished,2026-08-07T11:00,2026-08-10T15:00,Dr Bram Jansen,Willow Ward,Single spontaneous delivery,Maternity | source: Maternity unit | LOS days: 3 | discharge: Home
+ADM00525,P001331,emergency,finished,2026-08-24T19:00,2026-08-29T23:00,Dr Kevin Kavanagh,Acute Medical Unit,Heart failure,Emergency | source: Emergency department | LOS days: 5 | discharge: Home
+ADM00526,P001225,inpatient,finished,2026-10-19T13:00,2026-11-10T21:00,Dr Orla Murphy,Willow Ward,Knee osteoarthritis (elective knee replacement),Elective | source: Waiting list | LOS days: 22 | discharge: Home
+ADM00527,P000546,emergency,finished,2026-11-23T23:00,2026-11-24T09:00,Dr Bram Jansen,Willow Ward,Acute myocardial infarction,Emergency | source: Emergency department | LOS days: 0 | discharge: Home
+ADM00528,P000251,inpatient,finished,2026-10-30T07:00,2026-11-01T10:00,Dr Lorcan Nolan,Acute Medical Unit,Knee osteoarthritis (elective knee replacement),Elective | source: Waiting list | LOS days: 2 | discharge: Home
+ADM00529,P001314,emergency,finished,2026-08-01T00:00,2026-08-02T02:00,Dr Grace Collins,Acute Medical Unit,Knee osteoarthritis (elective knee replacement),Emergency | source: Emergency department | LOS days: 1 | discharge: Home
+ADM00530,P000682,emergency,finished,2026-06-20T19:00,2026-06-20T20:00,Dr Brian Gallagher,Acute Medical Unit,Gallstones,Emergency | source: Emergency department | LOS days: 0 | discharge: Home
+ADM00531,P001411,emergency,finished,2026-09-20T14:00,2026-10-02T16:00,Dr Emma Nolan,Acute Medical Unit,Severe depressive episode,Emergency | source: Emergency department | LOS days: 12 | discharge: Home
+ADM00532,P001258,emergency,finished,2026-06-28T18:00,2026-07-11T04:00,Dr Orla Murphy,Acute Medical Unit,Acute appendicitis,Emergency | source: Emergency department | LOS days: 12 | discharge: Home
+ADM00533,P000183,emergency,finished,2026-07-30T14:00,2026-08-02T19:00,Dr Sorcha Murray,Ash Ward,Severe depressive episode,Emergency | source: Emergency department | LOS days: 3 | discharge: Home
+ADM00534,P000198,emergency,finished,2026-07-09T20:00,2026-07-11T04:00,Dr Kevin Kavanagh,Acute Medical Unit,Heart failure,Emergency | source: Emergency department | LOS days: 1 | discharge: Home
+ADM00535,P000567,inpatient,finished,2026-11-29T12:00,2026-12-25T16:00,Dr Orla Murphy,Willow Ward,Single spontaneous delivery,Maternity | source: Maternity unit | LOS days: 26 | discharge: Home
+ADM00536,P000398,emergency,finished,2026-09-30T12:00,2026-10-01T15:00,Dr Kevin Kavanagh,Hazel Ward,Gastroenteritis,Emergency | source: Emergency department | LOS days: 1 | discharge: Home
+ADM00537,P000346,emergency,finished,2026-08-30T22:00,2026-09-02T04:00,Dr Brian Gallagher,St Patrick's Ward,Urinary tract infection,Emergency | source: Emergency department | LOS days: 2 | discharge: Home
+ADM00538,P001206,inpatient,finished,2026-07-18T16:00,2026-07-21T01:00,Dr Siobhán O'Doherty,Ash Ward,Single spontaneous delivery,Maternity | source: Maternity unit | LOS days: 2 | discharge: Home
+ADM00539,P001466,emergency,finished,2026-07-07T13:00,2026-07-11T19:00,Dr Lars Johansson,Oak Ward,Heart failure,Emergency | source: Emergency department | LOS days: 4 | discharge: Home
+ADM00540,P000062,emergency,finished,2026-09-25T23:00,2026-09-30T04:00,Dr Ellen Smith,Acute Medical Unit,Gallstones,Emergency | source: Emergency department | LOS days: 4 | discharge: Home
+ADM00541,P001480,inpatient,finished,2026-06-25T12:00,2026-07-06T21:00,Dr Emma Nolan,St Patrick's Ward,Gallstones,Elective | source: Waiting list | LOS days: 11 | discharge: Home with community care
+ADM00542,P001218,emergency,finished,2026-06-20T11:00,2026-06-20T21:00,Dr Mark Ryan,Acute Medical Unit,Cerebral infarction (stroke),Emergency | source: Emergency department | LOS days: 0 | discharge: Home
+ADM00543,P000893,emergency,finished,2026-08-26T17:00,2026-08-26T22:00,Dr Kevin Kavanagh,St Patrick's Ward,COPD with acute exacerbation,Emergency | source: Emergency department | LOS days: 0 | discharge: Nursing home
+ADM00544,P001043,inpatient,finished,2026-07-27T21:00,2026-07-29T06:00,Dr Mark Ryan,Willow Ward,Delivery by caesarean section,Maternity | source: Maternity unit | LOS days: 1 | discharge: Home
+ADM00545,P001110,inpatient,finished,2026-11-30T22:00,2026-12-09T07:00,Dr Ellen Smith,St Patrick's Ward,Delivery by caesarean section,Maternity | source: Maternity unit | LOS days: 8 | discharge: Home
+ADM00546,P000515,emergency,finished,2026-09-12T20:00,2026-09-15T03:00,Dr Emma Nolan,Hazel Ward,Colon cancer,Emergency | source: Emergency department | LOS days: 2 | discharge: Home with community care
+ADM00547,P001019,emergency,finished,2026-07-15T15:00,2026-07-18T01:00,Dr David Walsh,Willow Ward,Gastroenteritis,Emergency | source: Emergency department | LOS days: 2 | discharge: Home with community care
+ADM00548,P000654,emergency,finished,2026-07-26T02:00,2026-08-03T03:00,Dr Mark Ryan,Acute Medical Unit,Urinary tract infection,Emergency | source: Emergency department | LOS days: 8 | discharge: Home
+ADM00549,P000337,emergency,finished,2026-11-24T19:00,2026-12-01T00:00,Dr Gráinne Walsh,Acute Medical Unit,Heart failure,Emergency | source: Emergency department | LOS days: 6 | discharge: Home
+ADM00550,P001479,emergency,finished,2026-10-23T04:00,2026-10-24T06:00,Dr Mark Ryan,Acute Medical Unit,Hip osteoarthritis (elective hip replacement),Emergency | source: Emergency department | LOS days: 1 | discharge: Home
+ADM00551,P001234,emergency,finished,2026-06-26T20:00,2026-07-01T22:00,Dr Lars Johansson,Rowan Ward,Type 2 diabetes with complications,Emergency | source: Emergency department | LOS days: 5 | discharge: Home
+ADM00552,P001462,emergency,finished,2026-09-13T09:00,2026-09-14T14:00,Dr Mark Ryan,St Brigid's Ward,Cellulitis of limb,Emergency | source: Emergency department | LOS days: 1 | discharge: Home
+ADM00553,P001326,emergency,finished,2026-11-24T15:00,2026-11-28T22:00,Dr Orla Murphy,Acute Medical Unit,Type 2 diabetes with complications,Emergency | source: Emergency department | LOS days: 4 | discharge: Home
+ADM00554,P000258,emergency,finished,2026-11-19T08:00,2026-11-27T11:00,Dr David Walsh,Acute Medical Unit,Type 2 diabetes with complications,Emergency | source: Emergency department | LOS days: 8 | discharge: Home with community care
+ADM00555,P000640,inpatient,finished,2026-08-10T13:00,2026-08-11T22:00,Dr Mark Ryan,Acute Medical Unit,Breast cancer,Elective | source: Waiting list | LOS days: 1 | discharge: Home
+ADM00556,P000027,emergency,finished,2026-08-15T20:00,2026-08-19T03:00,Dr Gráinne Walsh,Hazel Ward,Influenza,Emergency | source: Emergency department | LOS days: 3 | discharge: Home
+ADM00557,P001289,emergency,finished,2026-10-28T17:00,2026-11-17T03:00,Dr Sorcha Murray,Ash Ward,Fracture of neck of femur,Emergency | source: Emergency department | LOS days: 19 | discharge: Home
+ADM00558,P000204,inpatient,finished,2026-09-24T15:00,2026-09-28T21:00,Dr Mark Ryan,St Brigid's Ward,Knee osteoarthritis (elective knee replacement),Elective | source: Waiting list | LOS days: 4 | discharge: Home
+ADM00559,P000656,inpatient,finished,2026-11-23T23:00,2026-11-27T02:00,Dr Emma Nolan,Ash Ward,Knee osteoarthritis (elective knee replacement),Elective | source: Waiting list | LOS days: 3 | discharge: Home with community care
+ADM00560,P001131,inpatient,finished,2026-06-19T05:00,2026-07-13T11:00,Dr Ellen Smith,Acute Medical Unit,Knee osteoarthritis (elective knee replacement),Elective | source: Waiting list | LOS days: 24 | discharge: Home
+ADM00561,P001128,emergency,finished,2026-11-24T23:00,2026-12-02T04:00,Dr Mairéad Daly,Acute Medical Unit,Acute myocardial infarction,Emergency | source: Emergency department | LOS days: 7 | discharge: Home
+ADM00562,P000679,emergency,finished,2026-08-24T23:00,2026-09-03T06:00,Dr Orla Murphy,Rowan Ward,Colon cancer,Emergency | source: Emergency department | LOS days: 9 | discharge: Home
+ADM00563,P001063,emergency,finished,2026-07-08T23:00,2026-07-11T06:00,Dr Orla Murphy,Acute Medical Unit,Influenza,Emergency | source: Emergency department | LOS days: 2 | discharge: Home with community care
+ADM00564,P001186,emergency,finished,2026-06-18T12:00,2026-07-04T17:00,Dr Mark Ryan,Acute Medical Unit,Gastroenteritis,Emergency | source: Emergency department | LOS days: 16 | discharge: Home
+ADM00565,P001175,emergency,finished,2026-08-10T23:00,2026-08-16T00:00,Dr Brian Gallagher,Acute Medical Unit,Heart failure,Emergency | source: Emergency department | LOS days: 5 | discharge: Home
+ADM00566,P000995,emergency,finished,2026-07-02T12:00,2026-07-04T13:00,Dr Matteo Romano,Acute Medical Unit,Acute myocardial infarction,Emergency | source: Emergency department | LOS days: 2 | discharge: Home with community care
+ADM00567,P001111,emergency,finished,2026-07-02T23:00,2026-07-23T01:00,Dr Emma Nolan,Acute Medical Unit,Colon cancer,Emergency | source: Emergency department | LOS days: 20 | discharge: Home
+ADM00568,P000505,emergency,finished,2026-11-11T12:00,2026-11-13T21:00,Dr Grace Collins,Acute Medical Unit,Influenza,Emergency | source: Emergency department | LOS days: 2 | discharge: Home
+ADM00569,P001080,inpatient,finished,2026-11-10T19:00,2026-11-16T00:00,Dr Matteo Romano,Hazel Ward,Breast cancer,Elective | source: Waiting list | LOS days: 5 | discharge: Home
+ADM00570,P001428,emergency,finished,2026-08-27T08:00,2026-09-12T13:00,Dr Emma Nolan,Acute Medical Unit,Gastroenteritis,Emergency | source: Emergency department | LOS days: 16 | discharge: Home with community care
+ADM00571,P001490,inpatient,finished,2026-10-04T09:00,2026-10-07T12:00,Dr Mark Ryan,Acute Medical Unit,Knee osteoarthritis (elective knee replacement),Elective | source: Waiting list | LOS days: 3 | discharge: Home with community care
+ADM00572,P000273,emergency,finished,2026-07-19T05:00,2026-07-30T08:00,Dr Ellen Smith,Acute Medical Unit,Acute myocardial infarction,Emergency | source: Emergency department | LOS days: 11 | discharge: Nursing home
+ADM00573,P001492,emergency,finished,2026-08-20T07:00,2026-09-02T11:00,Dr Bram Jansen,Acute Medical Unit,Pneumonia,Emergency | source: Emergency department | LOS days: 13 | discharge: Nursing home
+ADM00574,P000267,emergency,finished,2026-10-24T23:00,2026-11-03T07:00,Dr Lars Johansson,St Patrick's Ward,Urinary tract infection,Emergency | source: Emergency department | LOS days: 9 | discharge: Home
+ADM00575,P000288,emergency,finished,2026-10-12T21:00,2026-10-16T03:00,Dr Mark Ryan,Acute Medical Unit,Urinary tract infection,Emergency | source: Emergency department | LOS days: 3 | discharge: Home
+ADM00576,P000445,inpatient,finished,2026-09-27T19:00,2026-09-29T00:00,Dr Brian Gallagher,Ash Ward,Breast cancer,Elective | source: Waiting list | LOS days: 1 | discharge: Home
+ADM00577,P000216,emergency,finished,2026-08-29T20:00,2026-09-02T05:00,Dr Gráinne Walsh,Hazel Ward,Heart failure,Emergency | source: Emergency department | LOS days: 3 | discharge: Home
+ADM00578,P000795,inpatient,finished,2026-09-09T19:00,2026-09-11T05:00,Dr Orla Murphy,Acute Medical Unit,Colon cancer,Elective | source: Waiting list | LOS days: 1 | discharge: Home
+ADM00579,P001293,emergency,finished,2026-09-27T06:00,2026-09-30T14:00,Dr Lorcan Nolan,Ash Ward,COVID-19,Emergency | source: Emergency department | LOS days: 3 | discharge: Home
+ADM00580,P001340,emergency,finished,2026-11-16T13:00,2026-11-19T17:00,Dr Orla Murphy,Acute Medical Unit,COVID-19,Emergency | source: Emergency department | LOS days: 3 | discharge: Home
+ADM00581,P000521,emergency,finished,2026-08-18T19:00,2026-08-22T03:00,Dr Léa Lefèvre,Acute Medical Unit,Knee osteoarthritis (elective knee replacement),Emergency | source: Emergency department | LOS days: 3 | discharge: Home
+ADM00582,P000586,emergency,finished,2026-06-25T12:00,2026-07-03T18:00,Dr Lorcan Nolan,Acute Medical Unit,Cerebral infarction (stroke),Emergency | source: Emergency department | LOS days: 8 | discharge: Home
+ADM00583,P000729,emergency,finished,2026-07-01T18:00,2026-07-03T00:00,Dr Ellen Smith,Acute Medical Unit,Cerebral infarction (stroke),Emergency | source: Emergency department | LOS days: 1 | discharge: Home
+ADM00584,P000014,emergency,finished,2026-11-14T02:00,2026-11-21T12:00,Dr Gráinne Walsh,Acute Medical Unit,Pneumonia,Emergency | source: Emergency department | LOS days: 7 | discharge: Home
+ADM00585,P000301,emergency,finished,2026-10-13T13:00,2026-10-17T22:00,Dr Orla Murphy,Acute Medical Unit,Fracture of neck of femur,Emergency | source: Emergency department | LOS days: 4 | discharge: Nursing home
+ADM00586,P000971,emergency,finished,2026-09-21T19:00,2026-09-27T03:00,Dr Léa Lefèvre,Acute Medical Unit,Pneumonia,Emergency | source: Emergency department | LOS days: 5 | discharge: Home
+ADM00587,P001300,emergency,finished,2026-10-31T10:00,2026-11-03T15:00,Dr Brian Gallagher,Acute Medical Unit,COVID-19,Emergency | source: Emergency department | LOS days: 3 | discharge: Home
+ADM00588,P001122,inpatient,finished,2026-11-21T14:00,2026-12-13T20:00,Dr Siobhán O'Doherty,Acute Medical Unit,Breast cancer,Elective | source: Waiting list | LOS days: 22 | discharge: Transfer
+ADM00589,P001042,emergency,finished,2026-09-17T18:00,2026-09-24T21:00,Dr Mairéad Daly,St Brigid's Ward,Acute appendicitis,Emergency | source: Emergency department | LOS days: 7 | discharge: Home
+ADM00590,P000955,emergency,finished,2026-10-08T15:00,2026-10-12T16:00,Dr Orla Murphy,Oak Ward,COVID-19,Emergency | source: Emergency department | LOS days: 4 | discharge: Home
+ADM00591,P000120,emergency,finished,2026-11-30T07:00,2026-12-01T14:00,Dr Siobhán O'Doherty,St Brigid's Ward,COVID-19,Emergency | source: Emergency department | LOS days: 1 | discharge: Nursing home
+ADM00592,P000060,emergency,finished,2026-09-27T22:00,2026-10-01T00:00,Dr Matteo Romano,St Brigid's Ward,Fracture of neck of femur,Emergency | source: Emergency department | LOS days: 3 | discharge: Nursing home
+ADM00593,P001498,emergency,finished,2026-11-16T03:00,2026-11-19T13:00,Dr Lars Johansson,Ash Ward,Acute myocardial infarction,Emergency | source: Emergency department | LOS days: 3 | discharge: Transfer
+ADM00594,P000315,inpatient,finished,2026-08-25T02:00,2026-08-29T06:00,Dr Mark Ryan,Rowan Ward,Hip osteoarthritis (elective hip replacement),Elective | source: Waiting list | LOS days: 4 | discharge: Home with community care
+ADM00595,P001482,inpatient,finished,2026-09-30T09:00,2026-10-01T12:00,Dr Mairéad Daly,Oak Ward,Knee osteoarthritis (elective knee replacement),Elective | source: Waiting list | LOS days: 1 | discharge: Home
+ADM00596,P001087,emergency,finished,2026-07-14T18:00,2026-07-16T04:00,Dr Emma Nolan,Willow Ward,Pneumonia,Emergency | source: Emergency department | LOS days: 1 | discharge: Home with community care
+ADM00597,P000120,inpatient,finished,2026-09-07T15:00,2026-09-07T22:00,Dr Mark Ryan,St Brigid's Ward,Knee osteoarthritis (elective knee replacement),Elective | source: Waiting list | LOS days: 0 | discharge: Home
+ADM00598,P000758,emergency,finished,2026-08-05T23:00,2026-08-12T03:00,Dr Mairéad Daly,Acute Medical Unit,Gastroenteritis,Emergency | source: Emergency department | LOS days: 6 | discharge: Nursing home
+ADM00599,P000299,inpatient,finished,2026-09-05T19:00,2026-09-11T22:00,Dr Grace Collins,Acute Medical Unit,Hip osteoarthritis (elective hip replacement),Elective | source: Waiting list | LOS days: 6 | discharge: Home with community care
+ADM00600,P000458,emergency,finished,2026-08-17T10:00,2026-08-24T14:00,Dr Ellen Smith,Acute Medical Unit,Gallstones,Emergency | source: Emergency department | LOS days: 7 | discharge: Nursing home

@@ -1,0 +1,1121 @@
+external_id,patient,test_name,test_code,value,unit,ref_low,ref_high,collected_at,resulted_at,status,note
+LAB-00001,MRN4150655,Total cholesterol,CHOL,8.2,mmol/L,0.0,5.0,2026-10-10T10:15,2026-10-10T16:00,final,Synthetic demo result
+LAB-00002,MRN4150655,Creatinine,CRE,84.7,umol/L,45,90,2026-04-09T15:45,2026-04-09T16:00,final,Synthetic demo result
+LAB-00003,MRN4150655,TSH,TSH,0.0,mIU/L,0.4,4.0,2026-05-01T13:30,2026-05-01T16:00,final,Synthetic demo result
+LAB-00004,MRN4150655,Vitamin D,VITD,202.2,nmol/L,75,250,2026-09-21T12:15,2026-09-21T16:00,final,Synthetic demo result
+LAB-00005,MRN4150655,Triglycerides,TG,0.3,mmol/L,0.0,1.5,2026-12-14T15:15,2026-12-14T16:00,final,Synthetic demo result
+LAB-00006,MRN4150655,Potassium,K,4.1,mmol/L,3.5,5.0,2026-08-11T12:30,2026-08-11T16:00,final,Synthetic demo result
+LAB-00007,MRN4150655,HDL cholesterol,HDL,1.2,mmol/L,1.0,2.0,2026-12-20T08:45,2026-12-20T16:00,final,Synthetic demo result
+LAB-00008,MRN4150655,White cell count,WBC,2.4,10^9/L,4.0,11.0,2026-01-01T13:15,2026-01-01T16:00,final,Synthetic demo result
+LAB-00009,MRN5492316,Platelets,PLT,331.3,10^9/L,150,400,2026-12-06T14:45,2026-12-06T16:00,final,Synthetic demo result
+LAB-00010,MRN5492316,Potassium,K,3.8,mmol/L,3.5,5.0,2026-01-08T14:00,2026-01-08T16:00,final,Synthetic demo result
+LAB-00011,MRN5492316,HDL cholesterol,HDL,1.8,mmol/L,1.0,2.0,2026-12-17T10:00,2026-12-17T16:00,final,Synthetic demo result
+LAB-00012,MRN5492316,HbA1c,HBA1C,5.1,%,4.0,5.6,2026-02-09T13:45,2026-02-09T16:00,final,Synthetic demo result
+LAB-00013,MRN5492316,Sodium,NA,144.9,mmol/L,135,145,2026-09-26T08:45,2026-09-26T16:00,final,Synthetic demo result
+LAB-00014,MRN5492316,Total cholesterol,CHOL,4.3,mmol/L,0.0,5.0,2026-12-27T15:00,2026-12-27T16:00,final,Synthetic demo result
+LAB-00015,MRN5492316,Creatinine,CRE,66.5,umol/L,45,90,2026-02-16T08:15,2026-02-16T16:00,final,Synthetic demo result
+LAB-00016,MRN5492316,White cell count,WBC,2.8,10^9/L,4.0,11.0,2026-03-07T13:30,2026-03-07T16:00,final,Synthetic demo result
+LAB-00017,MRN1653815,HbA1c,HBA1C,4.0,%,4.0,5.6,2026-05-23T09:30,2026-05-23T16:00,final,Synthetic demo result
+LAB-00018,MRN1653815,Platelets,PLT,7.9,10^9/L,150,400,2026-05-02T15:00,2026-05-02T16:00,final,Synthetic demo result
+LAB-00019,MRN1653815,Hemoglobin,HGB,16.7,g/dL,13.5,17.5,2026-09-22T12:00,2026-09-22T16:00,final,Synthetic demo result
+LAB-00020,MRN1653815,HDL cholesterol,HDL,2.0,mmol/L,1.0,2.0,2026-04-21T08:30,2026-04-21T16:00,final,Synthetic demo result
+LAB-00021,MRN1653815,Sodium,NA,137.3,mmol/L,135,145,2026-01-09T15:15,2026-01-09T16:00,final,Synthetic demo result
+LAB-00022,MRN1653815,TSH,TSH,3.3,mIU/L,0.4,4.0,2026-02-25T09:00,2026-02-25T16:00,final,Synthetic demo result
+LAB-00023,MRN1653815,Triglycerides,TG,0.0,mmol/L,0.0,1.5,2026-06-08T08:45,2026-06-08T16:00,final,Synthetic demo result
+LAB-00024,MRN1653815,Vitamin D,VITD,81.8,nmol/L,75,250,2026-09-02T12:45,2026-09-02T16:00,final,Synthetic demo result
+LAB-00025,MRN1513427,White cell count,WBC,10.2,10^9/L,4.0,11.0,2026-11-27T11:30,2026-11-27T16:00,final,Synthetic demo result
+LAB-00026,MRN1513427,Sodium,NA,140.7,mmol/L,135,145,2026-01-21T12:15,2026-01-21T16:00,final,Synthetic demo result
+LAB-00027,MRN1513427,Triglycerides,TG,0.3,mmol/L,0.0,1.5,2026-05-08T11:00,2026-05-08T16:00,final,Synthetic demo result
+LAB-00028,MRN1513427,Platelets,PLT,163.8,10^9/L,150,400,2026-09-21T10:30,2026-09-21T16:00,final,Synthetic demo result
+LAB-00029,MRN1513427,TSH,TSH,6.1,mIU/L,0.4,4.0,2026-01-01T15:30,2026-01-01T16:00,final,Synthetic demo result
+LAB-00030,MRN1513427,Creatinine,CRE,56.9,umol/L,45,90,2026-06-05T14:15,2026-06-05T16:00,final,Synthetic demo result
+LAB-00031,MRN1513427,LDL cholesterol,LDL,1.5,mmol/L,0.0,3.0,2026-06-12T11:30,2026-06-12T16:00,final,Synthetic demo result
+LAB-00032,MRN1513427,Vitamin D,VITD,79.2,nmol/L,75,250,2026-08-22T12:30,2026-08-22T16:00,final,Synthetic demo result
+LAB-00033,MRN8103552,Triglycerides,TG,1.4,mmol/L,0.0,1.5,2026-10-22T08:00,2026-10-22T16:00,final,Synthetic demo result
+LAB-00034,MRN8103552,HbA1c,HBA1C,4.7,%,4.0,5.6,2026-12-09T15:00,2026-12-09T16:00,final,Synthetic demo result
+LAB-00035,MRN8103552,Vitamin D,VITD,205.4,nmol/L,75,250,2026-11-11T12:15,2026-11-11T16:00,final,Synthetic demo result
+LAB-00036,MRN8103552,Platelets,PLT,158.9,10^9/L,150,400,2026-06-20T11:15,2026-06-20T16:00,final,Synthetic demo result
+LAB-00037,MRN8103552,White cell count,WBC,9.4,10^9/L,4.0,11.0,2026-04-10T15:15,2026-04-10T16:00,final,Synthetic demo result
+LAB-00038,MRN8103552,Creatinine,CRE,81.2,umol/L,45,90,2026-07-27T13:45,2026-07-27T16:00,final,Synthetic demo result
+LAB-00039,MRN8103552,Sodium,NA,137.2,mmol/L,135,145,2026-05-28T10:15,2026-05-28T16:00,final,Synthetic demo result
+LAB-00040,MRN8103552,Hemoglobin,HGB,13.1,g/dL,11.5,15.5,2026-11-20T08:30,2026-11-20T16:00,final,Synthetic demo result
+LAB-00041,MRN7722864,HbA1c,HBA1C,5.0,%,4.0,5.6,2026-07-24T13:30,2026-07-24T16:00,final,Synthetic demo result
+LAB-00042,MRN7722864,TSH,TSH,0.6,mIU/L,0.4,4.0,2026-12-25T13:00,2026-12-25T16:00,final,Synthetic demo result
+LAB-00043,MRN7722864,Creatinine,CRE,78.6,umol/L,60,110,2026-05-17T09:45,2026-05-17T16:00,final,Synthetic demo result
+LAB-00044,MRN7722864,Total cholesterol,CHOL,0.1,mmol/L,0.0,5.0,2026-03-04T14:15,2026-03-04T16:00,final,Synthetic demo result
+LAB-00045,MRN7722864,Potassium,K,4.5,mmol/L,3.5,5.0,2026-01-01T14:30,2026-01-01T16:00,final,Synthetic demo result
+LAB-00046,MRN7722864,Triglycerides,TG,0.1,mmol/L,0.0,1.5,2026-05-13T08:15,2026-05-13T16:00,final,Synthetic demo result
+LAB-00047,MRN7722864,HDL cholesterol,HDL,1.8,mmol/L,1.0,2.0,2026-10-14T11:45,2026-10-14T16:00,final,Synthetic demo result
+LAB-00048,MRN7722864,Hemoglobin,HGB,16.5,g/dL,13.5,17.5,2026-12-15T08:45,2026-12-15T16:00,final,Synthetic demo result
+LAB-00049,MRN5788598,HbA1c,HBA1C,5.2,%,4.0,5.6,2026-04-26T13:45,2026-04-26T16:00,final,Synthetic demo result
+LAB-00050,MRN5788598,Sodium,NA,130.6,mmol/L,135,145,2026-08-07T11:00,2026-08-07T16:00,final,Synthetic demo result
+LAB-00051,MRN5788598,TSH,TSH,2.9,mIU/L,0.4,4.0,2026-04-02T13:00,2026-04-02T16:00,final,Synthetic demo result
+LAB-00052,MRN5788598,Hemoglobin,HGB,15.1,g/dL,11.5,15.5,2026-03-11T10:00,2026-03-11T16:00,final,Synthetic demo result
+LAB-00053,MRN5788598,LDL cholesterol,LDL,1.0,mmol/L,0.0,3.0,2026-08-18T14:00,2026-08-18T16:00,final,Synthetic demo result
+LAB-00054,MRN5788598,White cell count,WBC,7.9,10^9/L,4.0,11.0,2026-09-22T11:00,2026-09-22T16:00,final,Synthetic demo result
+LAB-00055,MRN5788598,Triglycerides,TG,0.0,mmol/L,0.0,1.5,2026-06-06T12:15,2026-06-06T16:00,final,Synthetic demo result
+LAB-00056,MRN5788598,Platelets,PLT,355.8,10^9/L,150,400,2026-03-06T10:15,2026-03-06T16:00,final,Synthetic demo result
+LAB-00057,MRN8282080,Potassium,K,4.0,mmol/L,3.5,5.0,2026-11-17T12:15,2026-11-17T16:00,final,Synthetic demo result
+LAB-00058,MRN8282080,HbA1c,HBA1C,3.2,%,4.0,5.6,2026-12-02T09:30,2026-12-02T16:00,final,Synthetic demo result
+LAB-00059,MRN8282080,Hemoglobin,HGB,13.6,g/dL,13.5,17.5,2026-03-07T10:45,2026-03-07T16:00,final,Synthetic demo result
+LAB-00060,MRN8282080,White cell count,WBC,9.2,10^9/L,4.0,11.0,2026-06-28T09:30,2026-06-28T16:00,final,Synthetic demo result
+LAB-00061,MRN8282080,HDL cholesterol,HDL,1.1,mmol/L,1.0,2.0,2026-05-14T08:45,2026-05-14T16:00,final,Synthetic demo result
+LAB-00062,MRN8282080,Total cholesterol,CHOL,2.0,mmol/L,0.0,5.0,2026-09-26T11:15,2026-09-26T16:00,final,Synthetic demo result
+LAB-00063,MRN8282080,Platelets,PLT,240.6,10^9/L,150,400,2026-05-09T15:00,2026-05-09T16:00,final,Synthetic demo result
+LAB-00064,MRN8282080,Triglycerides,TG,0.2,mmol/L,0.0,1.5,2026-01-16T10:30,2026-01-16T16:00,final,Synthetic demo result
+LAB-00065,MRN8918376,HDL cholesterol,HDL,1.1,mmol/L,1.0,2.0,2026-06-26T14:15,2026-06-26T16:00,final,Synthetic demo result
+LAB-00066,MRN8918376,Sodium,NA,140.9,mmol/L,135,145,2026-11-03T08:00,2026-11-03T16:00,final,Synthetic demo result
+LAB-00067,MRN8918376,Triglycerides,TG,2.7,mmol/L,0.0,1.5,2026-04-07T10:30,2026-04-07T16:00,final,Synthetic demo result
+LAB-00068,MRN8918376,HbA1c,HBA1C,5.1,%,4.0,5.6,2026-10-26T08:00,2026-10-26T16:00,final,Synthetic demo result
+LAB-00069,MRN8918376,Total cholesterol,CHOL,1.2,mmol/L,0.0,5.0,2026-05-18T13:00,2026-05-18T16:00,final,Synthetic demo result
+LAB-00070,MRN8918376,Vitamin D,VITD,199.6,nmol/L,75,250,2026-10-12T09:30,2026-10-12T16:00,final,Synthetic demo result
+LAB-00071,MRN8918376,Hemoglobin,HGB,9.7,g/dL,11.5,15.5,2026-06-06T15:30,2026-06-06T16:00,final,Synthetic demo result
+LAB-00072,MRN8918376,Potassium,K,4.0,mmol/L,3.5,5.0,2026-02-02T09:45,2026-02-02T16:00,final,Synthetic demo result
+LAB-00073,MRN5077555,Platelets,PLT,318.7,10^9/L,150,400,2026-04-12T08:45,2026-04-12T16:00,final,Synthetic demo result
+LAB-00074,MRN5077555,LDL cholesterol,LDL,3.3,mmol/L,0.0,3.0,2026-02-27T13:15,2026-02-27T16:00,final,Synthetic demo result
+LAB-00075,MRN5077555,Sodium,NA,143.4,mmol/L,135,145,2026-03-07T14:45,2026-03-07T16:00,final,Synthetic demo result
+LAB-00076,MRN5077555,Vitamin D,VITD,207.5,nmol/L,75,250,2026-08-15T09:45,2026-08-15T16:00,final,Synthetic demo result
+LAB-00077,MRN5077555,TSH,TSH,1.4,mIU/L,0.4,4.0,2026-08-27T10:30,2026-08-27T16:00,final,Synthetic demo result
+LAB-00078,MRN5077555,Creatinine,CRE,54.4,umol/L,45,90,2026-10-02T08:00,2026-10-02T16:00,final,Synthetic demo result
+LAB-00079,MRN5077555,Triglycerides,TG,0.2,mmol/L,0.0,1.5,2026-11-27T12:30,2026-11-27T16:00,final,Synthetic demo result
+LAB-00080,MRN5077555,HbA1c,HBA1C,4.7,%,4.0,5.6,2026-02-02T15:15,2026-02-02T16:00,final,Synthetic demo result
+LAB-00081,MRN7372542,HbA1c,HBA1C,4.6,%,4.0,5.6,2026-08-12T10:15,2026-08-12T16:00,final,Synthetic demo result
+LAB-00082,MRN7372542,LDL cholesterol,LDL,0.8,mmol/L,0.0,3.0,2026-10-18T11:45,2026-10-18T16:00,final,Synthetic demo result
+LAB-00083,MRN7372542,Hemoglobin,HGB,17.2,g/dL,13.5,17.5,2026-07-21T11:00,2026-07-21T16:00,final,Synthetic demo result
+LAB-00084,MRN7372542,TSH,TSH,1.5,mIU/L,0.4,4.0,2026-05-10T13:00,2026-05-10T16:00,final,Synthetic demo result
+LAB-00085,MRN7372542,White cell count,WBC,4.1,10^9/L,4.0,11.0,2026-12-22T09:30,2026-12-22T16:00,final,Synthetic demo result
+LAB-00086,MRN7372542,Platelets,PLT,78.6,10^9/L,150,400,2026-11-07T13:15,2026-11-07T16:00,final,Synthetic demo result
+LAB-00087,MRN7372542,Sodium,NA,138.8,mmol/L,135,145,2026-04-10T12:30,2026-04-10T16:00,final,Synthetic demo result
+LAB-00088,MRN7372542,Potassium,K,3.0,mmol/L,3.5,5.0,2026-01-21T12:15,2026-01-21T16:00,final,Synthetic demo result
+LAB-00089,MRN5910013,HbA1c,HBA1C,5.3,%,4.0,5.6,2026-01-07T08:00,2026-01-07T16:00,final,Synthetic demo result
+LAB-00090,MRN5910013,Potassium,K,4.9,mmol/L,3.5,5.0,2026-07-21T13:15,2026-07-21T16:00,final,Synthetic demo result
+LAB-00091,MRN5910013,TSH,TSH,3.4,mIU/L,0.4,4.0,2026-09-27T14:30,2026-09-27T16:00,final,Synthetic demo result
+LAB-00092,MRN5910013,Triglycerides,TG,2.3,mmol/L,0.0,1.5,2026-12-27T09:15,2026-12-27T16:00,final,Synthetic demo result
+LAB-00093,MRN5910013,Platelets,PLT,180.1,10^9/L,150,400,2026-09-08T14:45,2026-09-08T16:00,final,Synthetic demo result
+LAB-00094,MRN5910013,Hemoglobin,HGB,14.5,g/dL,13.5,17.5,2026-09-21T09:45,2026-09-21T16:00,final,Synthetic demo result
+LAB-00095,MRN5910013,Sodium,NA,137.4,mmol/L,135,145,2026-07-22T08:00,2026-07-22T16:00,final,Synthetic demo result
+LAB-00096,MRN5910013,Vitamin D,VITD,272.2,nmol/L,75,250,2026-05-06T08:45,2026-05-06T16:00,final,Synthetic demo result
+LAB-00097,MRN2149441,Hemoglobin,HGB,14.5,g/dL,11.5,15.5,2026-10-06T11:45,2026-10-06T16:00,final,Synthetic demo result
+LAB-00098,MRN2149441,Creatinine,CRE,78.8,umol/L,45,90,2026-12-02T09:30,2026-12-02T16:00,final,Synthetic demo result
+LAB-00099,MRN2149441,Platelets,PLT,525.8,10^9/L,150,400,2026-12-04T10:00,2026-12-04T16:00,final,Synthetic demo result
+LAB-00100,MRN2149441,Triglycerides,TG,2.0,mmol/L,0.0,1.5,2026-08-07T12:45,2026-08-07T16:00,final,Synthetic demo result
+LAB-00101,MRN2149441,HbA1c,HBA1C,4.3,%,4.0,5.6,2026-08-25T15:30,2026-08-25T16:00,final,Synthetic demo result
+LAB-00102,MRN2149441,Total cholesterol,CHOL,1.2,mmol/L,0.0,5.0,2026-07-19T12:30,2026-07-19T16:00,final,Synthetic demo result
+LAB-00103,MRN2149441,Potassium,K,4.1,mmol/L,3.5,5.0,2026-11-11T11:15,2026-11-11T16:00,final,Synthetic demo result
+LAB-00104,MRN2149441,Sodium,NA,137.9,mmol/L,135,145,2026-03-16T10:00,2026-03-16T16:00,final,Synthetic demo result
+LAB-00105,MRN4922156,Vitamin D,VITD,1.9,nmol/L,75,250,2026-09-15T14:15,2026-09-15T16:00,final,Synthetic demo result
+LAB-00106,MRN4922156,TSH,TSH,0.9,mIU/L,0.4,4.0,2026-05-06T08:00,2026-05-06T16:00,final,Synthetic demo result
+LAB-00107,MRN4922156,Potassium,K,3.8,mmol/L,3.5,5.0,2026-10-13T10:30,2026-10-13T16:00,final,Synthetic demo result
+LAB-00108,MRN4922156,HbA1c,HBA1C,5.5,%,4.0,5.6,2026-10-25T12:45,2026-10-25T16:00,final,Synthetic demo result
+LAB-00109,MRN4922156,Total cholesterol,CHOL,2.2,mmol/L,0.0,5.0,2026-12-20T09:30,2026-12-20T16:00,final,Synthetic demo result
+LAB-00110,MRN4922156,Triglycerides,TG,0.4,mmol/L,0.0,1.5,2026-07-09T15:00,2026-07-09T16:00,final,Synthetic demo result
+LAB-00111,MRN4922156,Creatinine,CRE,114.5,umol/L,60,110,2026-11-07T12:30,2026-11-07T16:00,final,Synthetic demo result
+LAB-00112,MRN4922156,Hemoglobin,HGB,15.4,g/dL,13.5,17.5,2026-09-05T09:30,2026-09-05T16:00,final,Synthetic demo result
+LAB-00113,MRN6535190,Hemoglobin,HGB,12.4,g/dL,11.5,15.5,2026-07-27T14:30,2026-07-27T16:00,final,Synthetic demo result
+LAB-00114,MRN6535190,TSH,TSH,3.7,mIU/L,0.4,4.0,2026-03-07T08:00,2026-03-07T16:00,final,Synthetic demo result
+LAB-00115,MRN6535190,White cell count,WBC,9.2,10^9/L,4.0,11.0,2026-01-06T09:45,2026-01-06T16:00,final,Synthetic demo result
+LAB-00116,MRN6535190,LDL cholesterol,LDL,0.0,mmol/L,0.0,3.0,2026-06-04T14:15,2026-06-04T16:00,final,Synthetic demo result
+LAB-00117,MRN6535190,Total cholesterol,CHOL,6.7,mmol/L,0.0,5.0,2026-11-12T12:15,2026-11-12T16:00,final,Synthetic demo result
+LAB-00118,MRN6535190,Platelets,PLT,233.3,10^9/L,150,400,2026-06-17T15:15,2026-06-17T16:00,final,Synthetic demo result
+LAB-00119,MRN6535190,HbA1c,HBA1C,5.1,%,4.0,5.6,2026-06-24T08:45,2026-06-24T16:00,final,Synthetic demo result
+LAB-00120,MRN6535190,Triglycerides,TG,0.2,mmol/L,0.0,1.5,2026-01-19T14:30,2026-01-19T16:00,final,Synthetic demo result
+LAB-00121,MRN2504419,Total cholesterol,CHOL,2.1,mmol/L,0.0,5.0,2026-02-26T08:00,2026-02-26T16:00,final,Synthetic demo result
+LAB-00122,MRN2504419,LDL cholesterol,LDL,2.4,mmol/L,0.0,3.0,2026-12-27T09:45,2026-12-27T16:00,final,Synthetic demo result
+LAB-00123,MRN2504419,Platelets,PLT,150.0,10^9/L,150,400,2026-07-21T11:15,2026-07-21T16:00,final,Synthetic demo result
+LAB-00124,MRN2504419,Creatinine,CRE,125.1,umol/L,60,110,2026-03-15T12:00,2026-03-15T16:00,final,Synthetic demo result
+LAB-00125,MRN2504419,White cell count,WBC,5.9,10^9/L,4.0,11.0,2026-12-03T12:15,2026-12-03T16:00,final,Synthetic demo result
+LAB-00126,MRN2504419,Sodium,NA,130.7,mmol/L,135,145,2026-08-01T13:45,2026-08-01T16:00,final,Synthetic demo result
+LAB-00127,MRN2504419,Hemoglobin,HGB,13.9,g/dL,13.5,17.5,2026-05-13T15:00,2026-05-13T16:00,final,Synthetic demo result
+LAB-00128,MRN2504419,Potassium,K,4.9,mmol/L,3.5,5.0,2026-07-23T14:15,2026-07-23T16:00,final,Synthetic demo result
+LAB-00129,MRN4761258,HDL cholesterol,HDL,1.1,mmol/L,1.0,2.0,2026-02-24T15:45,2026-02-24T16:00,final,Synthetic demo result
+LAB-00130,MRN4761258,Vitamin D,VITD,0.0,nmol/L,75,250,2026-09-11T10:15,2026-09-11T16:00,final,Synthetic demo result
+LAB-00131,MRN4761258,Platelets,PLT,342.2,10^9/L,150,400,2026-12-24T08:15,2026-12-24T16:00,final,Synthetic demo result
+LAB-00132,MRN4761258,Sodium,NA,146.3,mmol/L,135,145,2026-05-23T13:15,2026-05-23T16:00,final,Synthetic demo result
+LAB-00133,MRN4761258,Total cholesterol,CHOL,4.2,mmol/L,0.0,5.0,2026-12-03T10:30,2026-12-03T16:00,final,Synthetic demo result
+LAB-00134,MRN4761258,Hemoglobin,HGB,14.1,g/dL,11.5,15.5,2026-11-13T12:30,2026-11-13T16:00,final,Synthetic demo result
+LAB-00135,MRN4761258,HbA1c,HBA1C,4.5,%,4.0,5.6,2026-01-13T13:00,2026-01-13T16:00,final,Synthetic demo result
+LAB-00136,MRN4761258,TSH,TSH,1.3,mIU/L,0.4,4.0,2026-02-27T15:45,2026-02-27T16:00,final,Synthetic demo result
+LAB-00137,MRN6745952,Triglycerides,TG,0.9,mmol/L,0.0,1.5,2026-08-28T12:45,2026-08-28T16:00,final,Synthetic demo result
+LAB-00138,MRN6745952,Creatinine,CRE,96.3,umol/L,45,90,2026-01-01T08:30,2026-01-01T16:00,final,Synthetic demo result
+LAB-00139,MRN6745952,LDL cholesterol,LDL,1.5,mmol/L,0.0,3.0,2026-08-05T09:45,2026-08-05T16:00,final,Synthetic demo result
+LAB-00140,MRN6745952,Hemoglobin,HGB,12.4,g/dL,11.5,15.5,2026-08-28T12:15,2026-08-28T16:00,final,Synthetic demo result
+LAB-00141,MRN6745952,Sodium,NA,129.3,mmol/L,135,145,2026-08-27T09:30,2026-08-27T16:00,final,Synthetic demo result
+LAB-00142,MRN6745952,Potassium,K,4.2,mmol/L,3.5,5.0,2026-11-27T08:15,2026-11-27T16:00,final,Synthetic demo result
+LAB-00143,MRN6745952,Total cholesterol,CHOL,5.9,mmol/L,0.0,5.0,2026-12-18T15:30,2026-12-18T16:00,final,Synthetic demo result
+LAB-00144,MRN6745952,HbA1c,HBA1C,4.0,%,4.0,5.6,2026-05-18T09:15,2026-05-18T16:00,final,Synthetic demo result
+LAB-00145,MRN8633079,Platelets,PLT,303.8,10^9/L,150,400,2026-09-20T14:00,2026-09-20T16:00,final,Synthetic demo result
+LAB-00146,MRN8633079,Vitamin D,VITD,130.8,nmol/L,75,250,2026-03-21T12:45,2026-03-21T16:00,final,Synthetic demo result
+LAB-00147,MRN8633079,Potassium,K,3.7,mmol/L,3.5,5.0,2026-02-15T10:00,2026-02-15T16:00,final,Synthetic demo result
+LAB-00148,MRN8633079,HDL cholesterol,HDL,1.2,mmol/L,1.0,2.0,2026-08-24T09:30,2026-08-24T16:00,final,Synthetic demo result
+LAB-00149,MRN8633079,White cell count,WBC,15.2,10^9/L,4.0,11.0,2026-07-28T08:00,2026-07-28T16:00,final,Synthetic demo result
+LAB-00150,MRN8633079,Creatinine,CRE,60.3,umol/L,45,90,2026-12-23T14:45,2026-12-23T16:00,final,Synthetic demo result
+LAB-00151,MRN8633079,LDL cholesterol,LDL,0.5,mmol/L,0.0,3.0,2026-07-22T13:30,2026-07-22T16:00,final,Synthetic demo result
+LAB-00152,MRN8633079,Triglycerides,TG,0.9,mmol/L,0.0,1.5,2026-12-03T14:00,2026-12-03T16:00,final,Synthetic demo result
+LAB-00153,MRN2086586,Creatinine,CRE,83.5,umol/L,45,90,2026-08-05T08:00,2026-08-05T16:00,final,Synthetic demo result
+LAB-00154,MRN2086586,Vitamin D,VITD,21.9,nmol/L,75,250,2026-10-09T09:00,2026-10-09T16:00,final,Synthetic demo result
+LAB-00155,MRN2086586,Platelets,PLT,161.9,10^9/L,150,400,2026-02-19T12:45,2026-02-19T16:00,final,Synthetic demo result
+LAB-00156,MRN2086586,Total cholesterol,CHOL,0.0,mmol/L,0.0,5.0,2026-11-09T15:45,2026-11-09T16:00,final,Synthetic demo result
+LAB-00157,MRN2086586,Sodium,NA,140.3,mmol/L,135,145,2026-08-04T11:30,2026-08-04T16:00,final,Synthetic demo result
+LAB-00158,MRN2086586,HDL cholesterol,HDL,1.6,mmol/L,1.0,2.0,2026-02-01T10:45,2026-02-01T16:00,final,Synthetic demo result
+LAB-00159,MRN2086586,LDL cholesterol,LDL,2.9,mmol/L,0.0,3.0,2026-10-20T09:15,2026-10-20T16:00,final,Synthetic demo result
+LAB-00160,MRN2086586,Triglycerides,TG,0.1,mmol/L,0.0,1.5,2026-08-16T15:45,2026-08-16T16:00,final,Synthetic demo result
+LAB-00161,MRN3401652,TSH,TSH,4.9,mIU/L,0.4,4.0,2026-06-19T13:30,2026-06-19T16:00,final,Synthetic demo result
+LAB-00162,MRN3401652,HDL cholesterol,HDL,1.3,mmol/L,1.0,2.0,2026-04-23T08:45,2026-04-23T16:00,final,Synthetic demo result
+LAB-00163,MRN3401652,White cell count,WBC,12.2,10^9/L,4.0,11.0,2026-12-13T13:30,2026-12-13T16:00,final,Synthetic demo result
+LAB-00164,MRN3401652,Sodium,NA,135.8,mmol/L,135,145,2026-04-05T15:00,2026-04-05T16:00,final,Synthetic demo result
+LAB-00165,MRN3401652,Triglycerides,TG,1.3,mmol/L,0.0,1.5,2026-11-12T09:30,2026-11-12T16:00,final,Synthetic demo result
+LAB-00166,MRN3401652,Creatinine,CRE,109.1,umol/L,60,110,2026-06-08T08:30,2026-06-08T16:00,final,Synthetic demo result
+LAB-00167,MRN3401652,Potassium,K,5.4,mmol/L,3.5,5.0,2026-09-18T08:30,2026-09-18T16:00,final,Synthetic demo result
+LAB-00168,MRN3401652,Platelets,PLT,342.9,10^9/L,150,400,2026-02-18T13:00,2026-02-18T16:00,final,Synthetic demo result
+LAB-00169,MRN6724089,HDL cholesterol,HDL,1.4,mmol/L,1.0,2.0,2026-01-24T15:15,2026-01-24T16:00,final,Synthetic demo result
+LAB-00170,MRN6724089,Creatinine,CRE,77.8,umol/L,45,90,2026-05-02T15:00,2026-05-02T16:00,final,Synthetic demo result
+LAB-00171,MRN6724089,Vitamin D,VITD,184.8,nmol/L,75,250,2026-03-14T11:15,2026-03-14T16:00,final,Synthetic demo result
+LAB-00172,MRN6724089,Sodium,NA,144.7,mmol/L,135,145,2026-04-14T11:15,2026-04-14T16:00,final,Synthetic demo result
+LAB-00173,MRN6724089,White cell count,WBC,1.5,10^9/L,4.0,11.0,2026-02-16T08:00,2026-02-16T16:00,final,Synthetic demo result
+LAB-00174,MRN6724089,Hemoglobin,HGB,14.4,g/dL,11.5,15.5,2026-06-12T15:15,2026-06-12T16:00,final,Synthetic demo result
+LAB-00175,MRN6724089,Total cholesterol,CHOL,1.1,mmol/L,0.0,5.0,2026-06-15T15:30,2026-06-15T16:00,final,Synthetic demo result
+LAB-00176,MRN6724089,TSH,TSH,3.7,mIU/L,0.4,4.0,2026-11-17T09:30,2026-11-17T16:00,final,Synthetic demo result
+LAB-00177,MRN7649154,Platelets,PLT,284.5,10^9/L,150,400,2026-06-10T10:15,2026-06-10T16:00,final,Synthetic demo result
+LAB-00178,MRN7649154,LDL cholesterol,LDL,3.0,mmol/L,0.0,3.0,2026-02-03T15:15,2026-02-03T16:00,final,Synthetic demo result
+LAB-00179,MRN7649154,Hemoglobin,HGB,16.0,g/dL,13.5,17.5,2026-11-17T15:30,2026-11-17T16:00,final,Synthetic demo result
+LAB-00180,MRN7649154,TSH,TSH,3.5,mIU/L,0.4,4.0,2026-01-20T13:45,2026-01-20T16:00,final,Synthetic demo result
+LAB-00181,MRN7649154,Sodium,NA,135.1,mmol/L,135,145,2026-04-16T08:00,2026-04-16T16:00,final,Synthetic demo result
+LAB-00182,MRN7649154,Total cholesterol,CHOL,1.3,mmol/L,0.0,5.0,2026-04-03T09:00,2026-04-03T16:00,final,Synthetic demo result
+LAB-00183,MRN7649154,HDL cholesterol,HDL,1.9,mmol/L,1.0,2.0,2026-10-02T10:45,2026-10-02T16:00,final,Synthetic demo result
+LAB-00184,MRN7649154,HbA1c,HBA1C,4.2,%,4.0,5.6,2026-02-28T08:15,2026-02-28T16:00,final,Synthetic demo result
+LAB-00185,MRN5958610,Hemoglobin,HGB,14.0,g/dL,13.5,17.5,2026-05-01T10:30,2026-05-01T16:00,final,Synthetic demo result
+LAB-00186,MRN5958610,Creatinine,CRE,92.8,umol/L,60,110,2026-11-10T15:00,2026-11-10T16:00,final,Synthetic demo result
+LAB-00187,MRN5958610,Vitamin D,VITD,14.9,nmol/L,75,250,2026-05-14T09:45,2026-05-14T16:00,final,Synthetic demo result
+LAB-00188,MRN5958610,Total cholesterol,CHOL,1.8,mmol/L,0.0,5.0,2026-04-19T10:15,2026-04-19T16:00,final,Synthetic demo result
+LAB-00189,MRN5958610,Triglycerides,TG,1.4,mmol/L,0.0,1.5,2026-05-14T14:30,2026-05-14T16:00,final,Synthetic demo result
+LAB-00190,MRN5958610,TSH,TSH,3.1,mIU/L,0.4,4.0,2026-02-26T15:30,2026-02-26T16:00,final,Synthetic demo result
+LAB-00191,MRN5958610,Potassium,K,5.0,mmol/L,3.5,5.0,2026-01-09T11:30,2026-01-09T16:00,final,Synthetic demo result
+LAB-00192,MRN5958610,White cell count,WBC,10.5,10^9/L,4.0,11.0,2026-09-22T12:45,2026-09-22T16:00,final,Synthetic demo result
+LAB-00193,MRN6621856,Sodium,NA,136.0,mmol/L,135,145,2026-12-23T14:15,2026-12-23T16:00,final,Synthetic demo result
+LAB-00194,MRN6621856,White cell count,WBC,9.6,10^9/L,4.0,11.0,2026-04-07T14:30,2026-04-07T16:00,final,Synthetic demo result
+LAB-00195,MRN6621856,Triglycerides,TG,0.4,mmol/L,0.0,1.5,2026-02-03T14:00,2026-02-03T16:00,final,Synthetic demo result
+LAB-00196,MRN6621856,Hemoglobin,HGB,13.7,g/dL,13.5,17.5,2026-06-19T13:15,2026-06-19T16:00,final,Synthetic demo result
+LAB-00197,MRN6621856,LDL cholesterol,LDL,2.0,mmol/L,0.0,3.0,2026-11-12T13:45,2026-11-12T16:00,final,Synthetic demo result
+LAB-00198,MRN6621856,TSH,TSH,1.2,mIU/L,0.4,4.0,2026-04-08T13:30,2026-04-08T16:00,final,Synthetic demo result
+LAB-00199,MRN6621856,Platelets,PLT,282.0,10^9/L,150,400,2026-09-10T10:30,2026-09-10T16:00,final,Synthetic demo result
+LAB-00200,MRN6621856,Creatinine,CRE,94.2,umol/L,60,110,2026-08-10T15:30,2026-08-10T16:00,final,Synthetic demo result
+LAB-00201,MRN6188634,Hemoglobin,HGB,13.2,g/dL,11.5,15.5,2026-09-04T10:00,2026-09-04T16:00,final,Synthetic demo result
+LAB-00202,MRN6188634,Vitamin D,VITD,245.3,nmol/L,75,250,2026-06-01T09:30,2026-06-01T16:00,final,Synthetic demo result
+LAB-00203,MRN6188634,Platelets,PLT,353.6,10^9/L,150,400,2026-08-25T15:45,2026-08-25T16:00,final,Synthetic demo result
+LAB-00204,MRN6188634,White cell count,WBC,7.4,10^9/L,4.0,11.0,2026-07-07T13:15,2026-07-07T16:00,final,Synthetic demo result
+LAB-00205,MRN6188634,HDL cholesterol,HDL,1.9,mmol/L,1.0,2.0,2026-10-27T12:15,2026-10-27T16:00,final,Synthetic demo result
+LAB-00206,MRN6188634,Creatinine,CRE,78.8,umol/L,45,90,2026-09-26T08:30,2026-09-26T16:00,final,Synthetic demo result
+LAB-00207,MRN6188634,LDL cholesterol,LDL,1.3,mmol/L,0.0,3.0,2026-10-16T10:45,2026-10-16T16:00,final,Synthetic demo result
+LAB-00208,MRN6188634,Sodium,NA,142.9,mmol/L,135,145,2026-01-15T08:30,2026-01-15T16:00,final,Synthetic demo result
+LAB-00209,MRN4164431,Triglycerides,TG,1.1,mmol/L,0.0,1.5,2026-09-13T14:45,2026-09-13T16:00,final,Synthetic demo result
+LAB-00210,MRN4164431,LDL cholesterol,LDL,0.0,mmol/L,0.0,3.0,2026-06-03T11:30,2026-06-03T16:00,final,Synthetic demo result
+LAB-00211,MRN4164431,White cell count,WBC,13.4,10^9/L,4.0,11.0,2026-10-16T08:15,2026-10-16T16:00,final,Synthetic demo result
+LAB-00212,MRN4164431,Vitamin D,VITD,307.4,nmol/L,75,250,2026-08-23T11:30,2026-08-23T16:00,final,Synthetic demo result
+LAB-00213,MRN4164431,HbA1c,HBA1C,4.9,%,4.0,5.6,2026-05-24T08:45,2026-05-24T16:00,final,Synthetic demo result
+LAB-00214,MRN4164431,Potassium,K,4.5,mmol/L,3.5,5.0,2026-06-01T10:45,2026-06-01T16:00,final,Synthetic demo result
+LAB-00215,MRN4164431,TSH,TSH,2.5,mIU/L,0.4,4.0,2026-09-15T12:15,2026-09-15T16:00,final,Synthetic demo result
+LAB-00216,MRN4164431,Total cholesterol,CHOL,1.8,mmol/L,0.0,5.0,2026-03-26T15:30,2026-03-26T16:00,final,Synthetic demo result
+LAB-00217,MRN1130638,Hemoglobin,HGB,16.9,g/dL,11.5,15.5,2026-07-09T09:00,2026-07-09T16:00,final,Synthetic demo result
+LAB-00218,MRN1130638,HDL cholesterol,HDL,1.3,mmol/L,1.0,2.0,2026-05-26T08:00,2026-05-26T16:00,final,Synthetic demo result
+LAB-00219,MRN1130638,Vitamin D,VITD,124.5,nmol/L,75,250,2026-02-23T08:30,2026-02-23T16:00,final,Synthetic demo result
+LAB-00220,MRN1130638,Sodium,NA,136.6,mmol/L,135,145,2026-12-07T10:45,2026-12-07T16:00,final,Synthetic demo result
+LAB-00221,MRN1130638,Platelets,PLT,165.1,10^9/L,150,400,2026-02-06T10:00,2026-02-06T16:00,final,Synthetic demo result
+LAB-00222,MRN1130638,Potassium,K,4.4,mmol/L,3.5,5.0,2026-07-26T09:45,2026-07-26T16:00,final,Synthetic demo result
+LAB-00223,MRN1130638,Creatinine,CRE,72.4,umol/L,45,90,2026-12-06T14:15,2026-12-06T16:00,final,Synthetic demo result
+LAB-00224,MRN1130638,TSH,TSH,3.6,mIU/L,0.4,4.0,2026-02-08T11:00,2026-02-08T16:00,final,Synthetic demo result
+LAB-00225,MRN3272645,Triglycerides,TG,0.7,mmol/L,0.0,1.5,2026-05-21T10:30,2026-05-21T16:00,final,Synthetic demo result
+LAB-00226,MRN3272645,LDL cholesterol,LDL,2.3,mmol/L,0.0,3.0,2026-10-09T08:45,2026-10-09T16:00,final,Synthetic demo result
+LAB-00227,MRN3272645,Vitamin D,VITD,309.8,nmol/L,75,250,2026-12-11T15:45,2026-12-11T16:00,final,Synthetic demo result
+LAB-00228,MRN3272645,HDL cholesterol,HDL,1.6,mmol/L,1.0,2.0,2026-06-15T08:00,2026-06-15T16:00,final,Synthetic demo result
+LAB-00229,MRN3272645,HbA1c,HBA1C,3.8,%,4.0,5.6,2026-05-21T13:00,2026-05-21T16:00,final,Synthetic demo result
+LAB-00230,MRN3272645,Potassium,K,4.2,mmol/L,3.5,5.0,2026-07-13T09:15,2026-07-13T16:00,final,Synthetic demo result
+LAB-00231,MRN3272645,Creatinine,CRE,73.2,umol/L,60,110,2026-03-24T10:00,2026-03-24T16:00,final,Synthetic demo result
+LAB-00232,MRN3272645,Sodium,NA,145.0,mmol/L,135,145,2026-01-07T15:15,2026-01-07T16:00,final,Synthetic demo result
+LAB-00233,MRN9471754,Creatinine,CRE,65.3,umol/L,60,110,2026-02-17T12:30,2026-02-17T16:00,final,Synthetic demo result
+LAB-00234,MRN9471754,Potassium,K,5.9,mmol/L,3.5,5.0,2026-02-01T11:15,2026-02-01T16:00,final,Synthetic demo result
+LAB-00235,MRN9471754,Total cholesterol,CHOL,1.6,mmol/L,0.0,5.0,2026-06-05T15:00,2026-06-05T16:00,final,Synthetic demo result
+LAB-00236,MRN9471754,Hemoglobin,HGB,13.9,g/dL,13.5,17.5,2026-08-19T10:45,2026-08-19T16:00,final,Synthetic demo result
+LAB-00237,MRN9471754,HbA1c,HBA1C,4.5,%,4.0,5.6,2026-05-02T11:15,2026-05-02T16:00,final,Synthetic demo result
+LAB-00238,MRN9471754,TSH,TSH,3.9,mIU/L,0.4,4.0,2026-03-24T09:00,2026-03-24T16:00,final,Synthetic demo result
+LAB-00239,MRN9471754,LDL cholesterol,LDL,2.7,mmol/L,0.0,3.0,2026-01-13T15:15,2026-01-13T16:00,final,Synthetic demo result
+LAB-00240,MRN9471754,White cell count,WBC,8.0,10^9/L,4.0,11.0,2026-11-06T11:45,2026-11-06T16:00,final,Synthetic demo result
+LAB-00241,MRN3071685,LDL cholesterol,LDL,0.2,mmol/L,0.0,3.0,2026-06-05T08:45,2026-06-05T16:00,final,Synthetic demo result
+LAB-00242,MRN3071685,Triglycerides,TG,0.3,mmol/L,0.0,1.5,2026-08-17T15:30,2026-08-17T16:00,final,Synthetic demo result
+LAB-00243,MRN3071685,TSH,TSH,1.3,mIU/L,0.4,4.0,2026-12-25T12:45,2026-12-25T16:00,final,Synthetic demo result
+LAB-00244,MRN3071685,Platelets,PLT,168.4,10^9/L,150,400,2026-07-07T15:45,2026-07-07T16:00,final,Synthetic demo result
+LAB-00245,MRN3071685,White cell count,WBC,8.9,10^9/L,4.0,11.0,2026-12-06T09:00,2026-12-06T16:00,final,Synthetic demo result
+LAB-00246,MRN3071685,Sodium,NA,135.1,mmol/L,135,145,2026-10-05T14:45,2026-10-05T16:00,final,Synthetic demo result
+LAB-00247,MRN3071685,HbA1c,HBA1C,4.2,%,4.0,5.6,2026-07-01T10:45,2026-07-01T16:00,final,Synthetic demo result
+LAB-00248,MRN3071685,HDL cholesterol,HDL,1.1,mmol/L,1.0,2.0,2026-02-06T09:15,2026-02-06T16:00,final,Synthetic demo result
+LAB-00249,MRN6198195,HDL cholesterol,HDL,1.8,mmol/L,1.0,2.0,2026-11-28T14:45,2026-11-28T16:00,final,Synthetic demo result
+LAB-00250,MRN6198195,Platelets,PLT,216.8,10^9/L,150,400,2026-07-16T09:00,2026-07-16T16:00,final,Synthetic demo result
+LAB-00251,MRN6198195,Potassium,K,4.9,mmol/L,3.5,5.0,2026-07-03T12:15,2026-07-03T16:00,final,Synthetic demo result
+LAB-00252,MRN6198195,TSH,TSH,3.4,mIU/L,0.4,4.0,2026-12-21T08:45,2026-12-21T16:00,final,Synthetic demo result
+LAB-00253,MRN6198195,Vitamin D,VITD,137.6,nmol/L,75,250,2026-02-13T10:30,2026-02-13T16:00,final,Synthetic demo result
+LAB-00254,MRN6198195,Hemoglobin,HGB,15.1,g/dL,13.5,17.5,2026-10-09T14:45,2026-10-09T16:00,final,Synthetic demo result
+LAB-00255,MRN6198195,White cell count,WBC,6.4,10^9/L,4.0,11.0,2026-06-14T15:45,2026-06-14T16:00,final,Synthetic demo result
+LAB-00256,MRN6198195,Sodium,NA,140.5,mmol/L,135,145,2026-11-23T08:15,2026-11-23T16:00,final,Synthetic demo result
+LAB-00257,MRN1848019,LDL cholesterol,LDL,2.8,mmol/L,0.0,3.0,2026-12-20T11:45,2026-12-20T16:00,final,Synthetic demo result
+LAB-00258,MRN1848019,Creatinine,CRE,64.8,umol/L,45,90,2026-10-14T13:15,2026-10-14T16:00,final,Synthetic demo result
+LAB-00259,MRN1848019,HDL cholesterol,HDL,1.9,mmol/L,1.0,2.0,2026-06-16T11:45,2026-06-16T16:00,final,Synthetic demo result
+LAB-00260,MRN1848019,Triglycerides,TG,2.3,mmol/L,0.0,1.5,2026-04-18T15:15,2026-04-18T16:00,final,Synthetic demo result
+LAB-00261,MRN1848019,Total cholesterol,CHOL,0.0,mmol/L,0.0,5.0,2026-07-03T08:30,2026-07-03T16:00,final,Synthetic demo result
+LAB-00262,MRN1848019,Potassium,K,2.8,mmol/L,3.5,5.0,2026-11-05T13:30,2026-11-05T16:00,final,Synthetic demo result
+LAB-00263,MRN1848019,TSH,TSH,2.4,mIU/L,0.4,4.0,2026-08-19T11:45,2026-08-19T16:00,final,Synthetic demo result
+LAB-00264,MRN1848019,White cell count,WBC,12.3,10^9/L,4.0,11.0,2026-11-12T11:45,2026-11-12T16:00,final,Synthetic demo result
+LAB-00265,MRN5456202,Creatinine,CRE,47.9,umol/L,45,90,2026-09-27T12:15,2026-09-27T16:00,final,Synthetic demo result
+LAB-00266,MRN5456202,White cell count,WBC,3.3,10^9/L,4.0,11.0,2026-03-02T08:30,2026-03-02T16:00,final,Synthetic demo result
+LAB-00267,MRN5456202,Vitamin D,VITD,180.3,nmol/L,75,250,2026-12-27T14:00,2026-12-27T16:00,final,Synthetic demo result
+LAB-00268,MRN5456202,Potassium,K,4.9,mmol/L,3.5,5.0,2026-03-17T11:45,2026-03-17T16:00,final,Synthetic demo result
+LAB-00269,MRN5456202,Total cholesterol,CHOL,0.0,mmol/L,0.0,5.0,2026-04-22T12:45,2026-04-22T16:00,final,Synthetic demo result
+LAB-00270,MRN5456202,Platelets,PLT,122.5,10^9/L,150,400,2026-01-03T15:45,2026-01-03T16:00,final,Synthetic demo result
+LAB-00271,MRN5456202,Triglycerides,TG,1.3,mmol/L,0.0,1.5,2026-02-15T09:45,2026-02-15T16:00,final,Synthetic demo result
+LAB-00272,MRN5456202,Hemoglobin,HGB,14.3,g/dL,11.5,15.5,2026-02-22T12:45,2026-02-22T16:00,final,Synthetic demo result
+LAB-00273,MRN6496551,HDL cholesterol,HDL,1.9,mmol/L,1.0,2.0,2026-05-14T13:45,2026-05-14T16:00,final,Synthetic demo result
+LAB-00274,MRN6496551,Creatinine,CRE,37.7,umol/L,60,110,2026-07-14T13:30,2026-07-14T16:00,final,Synthetic demo result
+LAB-00275,MRN6496551,TSH,TSH,0.7,mIU/L,0.4,4.0,2026-02-11T11:00,2026-02-11T16:00,final,Synthetic demo result
+LAB-00276,MRN6496551,LDL cholesterol,LDL,4.4,mmol/L,0.0,3.0,2026-02-10T11:30,2026-02-10T16:00,final,Synthetic demo result
+LAB-00277,MRN6496551,White cell count,WBC,8.4,10^9/L,4.0,11.0,2026-08-05T15:45,2026-08-05T16:00,final,Synthetic demo result
+LAB-00278,MRN6496551,Hemoglobin,HGB,16.5,g/dL,13.5,17.5,2026-12-18T13:15,2026-12-18T16:00,final,Synthetic demo result
+LAB-00279,MRN6496551,Platelets,PLT,435.3,10^9/L,150,400,2026-02-07T09:00,2026-02-07T16:00,final,Synthetic demo result
+LAB-00280,MRN6496551,Triglycerides,TG,0.4,mmol/L,0.0,1.5,2026-03-02T15:15,2026-03-02T16:00,final,Synthetic demo result
+LAB-00281,MRN1890897,Creatinine,CRE,77.1,umol/L,60,110,2026-06-23T11:45,2026-06-23T16:00,final,Synthetic demo result
+LAB-00282,MRN1890897,Platelets,PLT,223.2,10^9/L,150,400,2026-11-06T11:00,2026-11-06T16:00,final,Synthetic demo result
+LAB-00283,MRN1890897,HbA1c,HBA1C,4.1,%,4.0,5.6,2026-02-03T08:45,2026-02-03T16:00,final,Synthetic demo result
+LAB-00284,MRN1890897,Sodium,NA,133.8,mmol/L,135,145,2026-07-24T10:15,2026-07-24T16:00,final,Synthetic demo result
+LAB-00285,MRN1890897,White cell count,WBC,6.2,10^9/L,4.0,11.0,2026-06-15T13:00,2026-06-15T16:00,final,Synthetic demo result
+LAB-00286,MRN1890897,Vitamin D,VITD,104.1,nmol/L,75,250,2026-01-04T09:15,2026-01-04T16:00,final,Synthetic demo result
+LAB-00287,MRN1890897,TSH,TSH,4.9,mIU/L,0.4,4.0,2026-11-10T12:00,2026-11-10T16:00,final,Synthetic demo result
+LAB-00288,MRN1890897,Total cholesterol,CHOL,0.7,mmol/L,0.0,5.0,2026-04-17T12:15,2026-04-17T16:00,final,Synthetic demo result
+LAB-00289,MRN9959381,Hemoglobin,HGB,11.1,g/dL,11.5,15.5,2026-06-14T09:00,2026-06-14T16:00,final,Synthetic demo result
+LAB-00290,MRN9959381,Triglycerides,TG,2.6,mmol/L,0.0,1.5,2026-01-14T12:30,2026-01-14T16:00,final,Synthetic demo result
+LAB-00291,MRN9959381,White cell count,WBC,9.6,10^9/L,4.0,11.0,2026-10-07T15:15,2026-10-07T16:00,final,Synthetic demo result
+LAB-00292,MRN9959381,Potassium,K,3.8,mmol/L,3.5,5.0,2026-11-28T14:15,2026-11-28T16:00,final,Synthetic demo result
+LAB-00293,MRN9959381,Vitamin D,VITD,185.3,nmol/L,75,250,2026-06-03T11:15,2026-06-03T16:00,final,Synthetic demo result
+LAB-00294,MRN9959381,HbA1c,HBA1C,4.7,%,4.0,5.6,2026-05-17T14:30,2026-05-17T16:00,final,Synthetic demo result
+LAB-00295,MRN9959381,HDL cholesterol,HDL,1.4,mmol/L,1.0,2.0,2026-10-07T12:30,2026-10-07T16:00,final,Synthetic demo result
+LAB-00296,MRN9959381,LDL cholesterol,LDL,2.2,mmol/L,0.0,3.0,2026-03-01T09:45,2026-03-01T16:00,final,Synthetic demo result
+LAB-00297,MRN5785501,White cell count,WBC,7.2,10^9/L,4.0,11.0,2026-08-12T12:15,2026-08-12T16:00,final,Synthetic demo result
+LAB-00298,MRN5785501,Creatinine,CRE,89.4,umol/L,45,90,2026-10-14T13:30,2026-10-14T16:00,final,Synthetic demo result
+LAB-00299,MRN5785501,Sodium,NA,138.7,mmol/L,135,145,2026-03-07T12:30,2026-03-07T16:00,final,Synthetic demo result
+LAB-00300,MRN5785501,Potassium,K,4.5,mmol/L,3.5,5.0,2026-08-13T08:45,2026-08-13T16:00,final,Synthetic demo result
+LAB-00301,MRN5785501,HbA1c,HBA1C,3.3,%,4.0,5.6,2026-09-23T10:30,2026-09-23T16:00,final,Synthetic demo result
+LAB-00302,MRN5785501,Hemoglobin,HGB,15.2,g/dL,11.5,15.5,2026-12-15T12:15,2026-12-15T16:00,final,Synthetic demo result
+LAB-00303,MRN5785501,Vitamin D,VITD,180.4,nmol/L,75,250,2026-05-05T11:00,2026-05-05T16:00,final,Synthetic demo result
+LAB-00304,MRN5785501,HDL cholesterol,HDL,1.6,mmol/L,1.0,2.0,2026-04-08T13:00,2026-04-08T16:00,final,Synthetic demo result
+LAB-00305,MRN3835478,Sodium,NA,143.1,mmol/L,135,145,2026-01-17T09:30,2026-01-17T16:00,final,Synthetic demo result
+LAB-00306,MRN3835478,Platelets,PLT,254.2,10^9/L,150,400,2026-11-20T11:30,2026-11-20T16:00,final,Synthetic demo result
+LAB-00307,MRN3835478,HbA1c,HBA1C,4.3,%,4.0,5.6,2026-11-25T11:15,2026-11-25T16:00,final,Synthetic demo result
+LAB-00308,MRN3835478,TSH,TSH,1.1,mIU/L,0.4,4.0,2026-06-27T13:00,2026-06-27T16:00,final,Synthetic demo result
+LAB-00309,MRN3835478,Hemoglobin,HGB,13.5,g/dL,11.5,15.5,2026-11-08T13:30,2026-11-08T16:00,final,Synthetic demo result
+LAB-00310,MRN3835478,HDL cholesterol,HDL,1.1,mmol/L,1.0,2.0,2026-07-17T11:15,2026-07-17T16:00,final,Synthetic demo result
+LAB-00311,MRN3835478,Potassium,K,3.7,mmol/L,3.5,5.0,2026-12-09T09:15,2026-12-09T16:00,final,Synthetic demo result
+LAB-00312,MRN3835478,White cell count,WBC,10.9,10^9/L,4.0,11.0,2026-10-22T09:00,2026-10-22T16:00,final,Synthetic demo result
+LAB-00313,MRN5485710,HbA1c,HBA1C,4.6,%,4.0,5.6,2026-06-13T08:00,2026-06-13T16:00,final,Synthetic demo result
+LAB-00314,MRN5485710,Platelets,PLT,425.3,10^9/L,150,400,2026-09-12T11:15,2026-09-12T16:00,final,Synthetic demo result
+LAB-00315,MRN5485710,Triglycerides,TG,1.2,mmol/L,0.0,1.5,2026-06-20T15:30,2026-06-20T16:00,final,Synthetic demo result
+LAB-00316,MRN5485710,Potassium,K,4.5,mmol/L,3.5,5.0,2026-10-08T09:00,2026-10-08T16:00,final,Synthetic demo result
+LAB-00317,MRN5485710,Hemoglobin,HGB,17.2,g/dL,11.5,15.5,2026-01-11T09:15,2026-01-11T16:00,final,Synthetic demo result
+LAB-00318,MRN5485710,Creatinine,CRE,87.1,umol/L,45,90,2026-12-25T12:30,2026-12-25T16:00,final,Synthetic demo result
+LAB-00319,MRN5485710,Total cholesterol,CHOL,3.7,mmol/L,0.0,5.0,2026-02-13T11:30,2026-02-13T16:00,final,Synthetic demo result
+LAB-00320,MRN5485710,LDL cholesterol,LDL,0.5,mmol/L,0.0,3.0,2026-11-02T12:15,2026-11-02T16:00,final,Synthetic demo result
+LAB-00321,MRN9464988,Vitamin D,VITD,189.9,nmol/L,75,250,2026-11-22T14:00,2026-11-22T16:00,final,Synthetic demo result
+LAB-00322,MRN9464988,Hemoglobin,HGB,10.5,g/dL,11.5,15.5,2026-03-20T12:30,2026-03-20T16:00,final,Synthetic demo result
+LAB-00323,MRN9464988,HbA1c,HBA1C,4.1,%,4.0,5.6,2026-07-03T09:30,2026-07-03T16:00,final,Synthetic demo result
+LAB-00324,MRN9464988,Total cholesterol,CHOL,1.1,mmol/L,0.0,5.0,2026-04-01T11:15,2026-04-01T16:00,final,Synthetic demo result
+LAB-00325,MRN9464988,LDL cholesterol,LDL,1.2,mmol/L,0.0,3.0,2026-04-01T09:45,2026-04-01T16:00,final,Synthetic demo result
+LAB-00326,MRN9464988,HDL cholesterol,HDL,1.4,mmol/L,1.0,2.0,2026-02-01T15:30,2026-02-01T16:00,final,Synthetic demo result
+LAB-00327,MRN9464988,Sodium,NA,148.9,mmol/L,135,145,2026-09-06T09:15,2026-09-06T16:00,final,Synthetic demo result
+LAB-00328,MRN9464988,Potassium,K,3.7,mmol/L,3.5,5.0,2026-03-24T09:30,2026-03-24T16:00,final,Synthetic demo result
+LAB-00329,MRN2281531,Triglycerides,TG,1.2,mmol/L,0.0,1.5,2026-03-07T15:15,2026-03-07T16:00,final,Synthetic demo result
+LAB-00330,MRN2281531,Hemoglobin,HGB,14.1,g/dL,13.5,17.5,2026-09-20T10:00,2026-09-20T16:00,final,Synthetic demo result
+LAB-00331,MRN2281531,White cell count,WBC,5.4,10^9/L,4.0,11.0,2026-04-10T13:30,2026-04-10T16:00,final,Synthetic demo result
+LAB-00332,MRN2281531,Potassium,K,3.7,mmol/L,3.5,5.0,2026-01-16T09:45,2026-01-16T16:00,final,Synthetic demo result
+LAB-00333,MRN2281531,Total cholesterol,CHOL,4.4,mmol/L,0.0,5.0,2026-11-25T15:00,2026-11-25T16:00,final,Synthetic demo result
+LAB-00334,MRN2281531,Vitamin D,VITD,52.0,nmol/L,75,250,2026-01-03T08:30,2026-01-03T16:00,final,Synthetic demo result
+LAB-00335,MRN2281531,LDL cholesterol,LDL,1.2,mmol/L,0.0,3.0,2026-06-19T10:00,2026-06-19T16:00,final,Synthetic demo result
+LAB-00336,MRN2281531,Creatinine,CRE,47.9,umol/L,60,110,2026-06-15T08:15,2026-06-15T16:00,final,Synthetic demo result
+LAB-00337,MRN4866275,Potassium,K,3.6,mmol/L,3.5,5.0,2026-08-20T14:45,2026-08-20T16:00,final,Synthetic demo result
+LAB-00338,MRN4866275,Hemoglobin,HGB,13.6,g/dL,13.5,17.5,2026-09-15T15:45,2026-09-15T16:00,final,Synthetic demo result
+LAB-00339,MRN4866275,Total cholesterol,CHOL,7.2,mmol/L,0.0,5.0,2026-03-21T14:15,2026-03-21T16:00,final,Synthetic demo result
+LAB-00340,MRN4866275,Creatinine,CRE,136.7,umol/L,60,110,2026-01-18T10:15,2026-01-18T16:00,final,Synthetic demo result
+LAB-00341,MRN4866275,Triglycerides,TG,0.1,mmol/L,0.0,1.5,2026-07-07T14:00,2026-07-07T16:00,final,Synthetic demo result
+LAB-00342,MRN4866275,Platelets,PLT,436.1,10^9/L,150,400,2026-06-25T09:00,2026-06-25T16:00,final,Synthetic demo result
+LAB-00343,MRN4866275,TSH,TSH,1.6,mIU/L,0.4,4.0,2026-06-10T14:30,2026-06-10T16:00,final,Synthetic demo result
+LAB-00344,MRN4866275,HDL cholesterol,HDL,1.9,mmol/L,1.0,2.0,2026-12-03T09:30,2026-12-03T16:00,final,Synthetic demo result
+LAB-00345,MRN6967869,Total cholesterol,CHOL,0.2,mmol/L,0.0,5.0,2026-02-26T15:00,2026-02-26T16:00,final,Synthetic demo result
+LAB-00346,MRN6967869,Potassium,K,4.1,mmol/L,3.5,5.0,2026-06-14T12:30,2026-06-14T16:00,final,Synthetic demo result
+LAB-00347,MRN6967869,Vitamin D,VITD,173.3,nmol/L,75,250,2026-12-27T10:45,2026-12-27T16:00,final,Synthetic demo result
+LAB-00348,MRN6967869,Sodium,NA,143.6,mmol/L,135,145,2026-01-10T13:30,2026-01-10T16:00,final,Synthetic demo result
+LAB-00349,MRN6967869,HDL cholesterol,HDL,1.4,mmol/L,1.0,2.0,2026-11-07T08:00,2026-11-07T16:00,final,Synthetic demo result
+LAB-00350,MRN6967869,Triglycerides,TG,0.6,mmol/L,0.0,1.5,2026-07-07T14:45,2026-07-07T16:00,final,Synthetic demo result
+LAB-00351,MRN6967869,LDL cholesterol,LDL,2.0,mmol/L,0.0,3.0,2026-02-08T15:15,2026-02-08T16:00,final,Synthetic demo result
+LAB-00352,MRN6967869,Platelets,PLT,288.8,10^9/L,150,400,2026-12-05T12:00,2026-12-05T16:00,final,Synthetic demo result
+LAB-00353,MRN4754121,Platelets,PLT,81.3,10^9/L,150,400,2026-02-02T10:45,2026-02-02T16:00,final,Synthetic demo result
+LAB-00354,MRN4754121,Vitamin D,VITD,102.6,nmol/L,75,250,2026-05-18T09:15,2026-05-18T16:00,final,Synthetic demo result
+LAB-00355,MRN4754121,Triglycerides,TG,0.9,mmol/L,0.0,1.5,2026-06-15T12:00,2026-06-15T16:00,final,Synthetic demo result
+LAB-00356,MRN4754121,White cell count,WBC,9.7,10^9/L,4.0,11.0,2026-04-21T14:45,2026-04-21T16:00,final,Synthetic demo result
+LAB-00357,MRN4754121,HbA1c,HBA1C,4.2,%,4.0,5.6,2026-12-01T10:15,2026-12-01T16:00,final,Synthetic demo result
+LAB-00358,MRN4754121,Hemoglobin,HGB,13.3,g/dL,11.5,15.5,2026-08-05T14:45,2026-08-05T16:00,final,Synthetic demo result
+LAB-00359,MRN4754121,LDL cholesterol,LDL,1.5,mmol/L,0.0,3.0,2026-02-09T11:15,2026-02-09T16:00,final,Synthetic demo result
+LAB-00360,MRN4754121,Sodium,NA,137.6,mmol/L,135,145,2026-09-07T10:45,2026-09-07T16:00,final,Synthetic demo result
+LAB-00361,MRN7780518,Platelets,PLT,180.3,10^9/L,150,400,2026-02-06T14:15,2026-02-06T16:00,final,Synthetic demo result
+LAB-00362,MRN7780518,Potassium,K,4.1,mmol/L,3.5,5.0,2026-05-04T08:30,2026-05-04T16:00,final,Synthetic demo result
+LAB-00363,MRN7780518,Vitamin D,VITD,237.5,nmol/L,75,250,2026-03-12T14:15,2026-03-12T16:00,final,Synthetic demo result
+LAB-00364,MRN7780518,TSH,TSH,2.7,mIU/L,0.4,4.0,2026-02-20T11:30,2026-02-20T16:00,final,Synthetic demo result
+LAB-00365,MRN7780518,HbA1c,HBA1C,4.0,%,4.0,5.6,2026-02-21T08:00,2026-02-21T16:00,final,Synthetic demo result
+LAB-00366,MRN7780518,Sodium,NA,139.1,mmol/L,135,145,2026-10-23T13:00,2026-10-23T16:00,final,Synthetic demo result
+LAB-00367,MRN7780518,LDL cholesterol,LDL,1.3,mmol/L,0.0,3.0,2026-04-04T13:00,2026-04-04T16:00,final,Synthetic demo result
+LAB-00368,MRN7780518,Triglycerides,TG,0.0,mmol/L,0.0,1.5,2026-03-15T12:45,2026-03-15T16:00,final,Synthetic demo result
+LAB-00369,MRN3211408,Vitamin D,VITD,325.0,nmol/L,75,250,2026-09-04T13:15,2026-09-04T16:00,final,Synthetic demo result
+LAB-00370,MRN3211408,TSH,TSH,4.7,mIU/L,0.4,4.0,2026-02-20T14:00,2026-02-20T16:00,final,Synthetic demo result
+LAB-00371,MRN3211408,LDL cholesterol,LDL,0.7,mmol/L,0.0,3.0,2026-05-09T08:45,2026-05-09T16:00,final,Synthetic demo result
+LAB-00372,MRN3211408,HDL cholesterol,HDL,0.7,mmol/L,1.0,2.0,2026-09-08T12:00,2026-09-08T16:00,final,Synthetic demo result
+LAB-00373,MRN3211408,Creatinine,CRE,77.3,umol/L,60,110,2026-02-08T14:15,2026-02-08T16:00,final,Synthetic demo result
+LAB-00374,MRN3211408,Total cholesterol,CHOL,0.4,mmol/L,0.0,5.0,2026-08-10T08:30,2026-08-10T16:00,final,Synthetic demo result
+LAB-00375,MRN3211408,Platelets,PLT,240.7,10^9/L,150,400,2026-07-05T12:00,2026-07-05T16:00,final,Synthetic demo result
+LAB-00376,MRN3211408,Triglycerides,TG,1.2,mmol/L,0.0,1.5,2026-10-04T14:15,2026-10-04T16:00,final,Synthetic demo result
+LAB-00377,MRN1026947,Sodium,NA,137.4,mmol/L,135,145,2026-03-01T09:15,2026-03-01T16:00,final,Synthetic demo result
+LAB-00378,MRN1026947,Hemoglobin,HGB,15.4,g/dL,11.5,15.5,2026-11-04T10:45,2026-11-04T16:00,final,Synthetic demo result
+LAB-00379,MRN1026947,Total cholesterol,CHOL,0.1,mmol/L,0.0,5.0,2026-08-12T09:00,2026-08-12T16:00,final,Synthetic demo result
+LAB-00380,MRN1026947,LDL cholesterol,LDL,1.1,mmol/L,0.0,3.0,2026-06-06T08:45,2026-06-06T16:00,final,Synthetic demo result
+LAB-00381,MRN1026947,Triglycerides,TG,0.7,mmol/L,0.0,1.5,2026-11-15T12:45,2026-11-15T16:00,final,Synthetic demo result
+LAB-00382,MRN1026947,HbA1c,HBA1C,4.7,%,4.0,5.6,2026-11-21T11:30,2026-11-21T16:00,final,Synthetic demo result
+LAB-00383,MRN1026947,Potassium,K,4.8,mmol/L,3.5,5.0,2026-12-04T14:45,2026-12-04T16:00,final,Synthetic demo result
+LAB-00384,MRN1026947,HDL cholesterol,HDL,1.7,mmol/L,1.0,2.0,2026-03-12T12:00,2026-03-12T16:00,final,Synthetic demo result
+LAB-00385,MRN9098058,Hemoglobin,HGB,10.0,g/dL,11.5,15.5,2026-05-19T13:30,2026-05-19T16:00,final,Synthetic demo result
+LAB-00386,MRN9098058,White cell count,WBC,3.0,10^9/L,4.0,11.0,2026-05-15T15:45,2026-05-15T16:00,final,Synthetic demo result
+LAB-00387,MRN9098058,HbA1c,HBA1C,4.2,%,4.0,5.6,2026-10-20T12:15,2026-10-20T16:00,final,Synthetic demo result
+LAB-00388,MRN9098058,Sodium,NA,135.4,mmol/L,135,145,2026-10-13T15:45,2026-10-13T16:00,final,Synthetic demo result
+LAB-00389,MRN9098058,Vitamin D,VITD,106.3,nmol/L,75,250,2026-09-13T08:00,2026-09-13T16:00,final,Synthetic demo result
+LAB-00390,MRN9098058,Triglycerides,TG,2.1,mmol/L,0.0,1.5,2026-07-14T11:00,2026-07-14T16:00,final,Synthetic demo result
+LAB-00391,MRN9098058,Platelets,PLT,25.3,10^9/L,150,400,2026-09-23T08:45,2026-09-23T16:00,final,Synthetic demo result
+LAB-00392,MRN9098058,Creatinine,CRE,67.3,umol/L,45,90,2026-04-19T13:00,2026-04-19T16:00,final,Synthetic demo result
+LAB-00393,MRN4507550,Total cholesterol,CHOL,2.9,mmol/L,0.0,5.0,2026-12-01T08:15,2026-12-01T16:00,final,Synthetic demo result
+LAB-00394,MRN4507550,HbA1c,HBA1C,4.4,%,4.0,5.6,2026-09-20T08:45,2026-09-20T16:00,final,Synthetic demo result
+LAB-00395,MRN4507550,Platelets,PLT,210.7,10^9/L,150,400,2026-03-03T10:45,2026-03-03T16:00,final,Synthetic demo result
+LAB-00396,MRN4507550,Sodium,NA,140.3,mmol/L,135,145,2026-11-23T13:45,2026-11-23T16:00,final,Synthetic demo result
+LAB-00397,MRN4507550,TSH,TSH,3.9,mIU/L,0.4,4.0,2026-02-09T09:00,2026-02-09T16:00,final,Synthetic demo result
+LAB-00398,MRN4507550,LDL cholesterol,LDL,2.2,mmol/L,0.0,3.0,2026-02-04T09:30,2026-02-04T16:00,final,Synthetic demo result
+LAB-00399,MRN4507550,Potassium,K,4.8,mmol/L,3.5,5.0,2026-05-21T14:15,2026-05-21T16:00,final,Synthetic demo result
+LAB-00400,MRN4507550,Vitamin D,VITD,115.1,nmol/L,75,250,2026-10-14T10:45,2026-10-14T16:00,final,Synthetic demo result
+LAB-00401,MRN5786897,LDL cholesterol,LDL,2.2,mmol/L,0.0,3.0,2026-03-06T15:15,2026-03-06T16:00,final,Synthetic demo result
+LAB-00402,MRN5786897,Total cholesterol,CHOL,3.6,mmol/L,0.0,5.0,2026-01-26T13:30,2026-01-26T16:00,final,Synthetic demo result
+LAB-00403,MRN5786897,Triglycerides,TG,0.1,mmol/L,0.0,1.5,2026-10-22T09:45,2026-10-22T16:00,final,Synthetic demo result
+LAB-00404,MRN5786897,Sodium,NA,144.0,mmol/L,135,145,2026-02-18T15:15,2026-02-18T16:00,final,Synthetic demo result
+LAB-00405,MRN5786897,Potassium,K,3.9,mmol/L,3.5,5.0,2026-11-01T15:15,2026-11-01T16:00,final,Synthetic demo result
+LAB-00406,MRN5786897,Vitamin D,VITD,173.1,nmol/L,75,250,2026-10-28T11:30,2026-10-28T16:00,final,Synthetic demo result
+LAB-00407,MRN5786897,Platelets,PLT,246.2,10^9/L,150,400,2026-01-03T11:30,2026-01-03T16:00,final,Synthetic demo result
+LAB-00408,MRN5786897,White cell count,WBC,11.5,10^9/L,4.0,11.0,2026-08-28T08:30,2026-08-28T16:00,final,Synthetic demo result
+LAB-00409,MRN5380135,HbA1c,HBA1C,5.0,%,4.0,5.6,2026-11-14T10:15,2026-11-14T16:00,final,Synthetic demo result
+LAB-00410,MRN5380135,Platelets,PLT,285.8,10^9/L,150,400,2026-11-18T13:45,2026-11-18T16:00,final,Synthetic demo result
+LAB-00411,MRN5380135,Hemoglobin,HGB,15.3,g/dL,11.5,15.5,2026-05-02T08:30,2026-05-02T16:00,final,Synthetic demo result
+LAB-00412,MRN5380135,Triglycerides,TG,0.0,mmol/L,0.0,1.5,2026-05-22T11:30,2026-05-22T16:00,final,Synthetic demo result
+LAB-00413,MRN5380135,Vitamin D,VITD,161.9,nmol/L,75,250,2026-08-23T14:00,2026-08-23T16:00,final,Synthetic demo result
+LAB-00414,MRN5380135,HDL cholesterol,HDL,1.4,mmol/L,1.0,2.0,2026-10-09T13:30,2026-10-09T16:00,final,Synthetic demo result
+LAB-00415,MRN5380135,LDL cholesterol,LDL,0.8,mmol/L,0.0,3.0,2026-01-27T13:30,2026-01-27T16:00,final,Synthetic demo result
+LAB-00416,MRN5380135,Creatinine,CRE,75.7,umol/L,45,90,2026-02-07T10:15,2026-02-07T16:00,final,Synthetic demo result
+LAB-00417,MRN5946826,HDL cholesterol,HDL,1.5,mmol/L,1.0,2.0,2026-04-15T11:30,2026-04-15T16:00,final,Synthetic demo result
+LAB-00418,MRN5946826,LDL cholesterol,LDL,0.6,mmol/L,0.0,3.0,2026-06-12T09:00,2026-06-12T16:00,final,Synthetic demo result
+LAB-00419,MRN5946826,Creatinine,CRE,65.5,umol/L,45,90,2026-02-10T09:45,2026-02-10T16:00,final,Synthetic demo result
+LAB-00420,MRN5946826,Total cholesterol,CHOL,3.0,mmol/L,0.0,5.0,2026-01-25T12:45,2026-01-25T16:00,final,Synthetic demo result
+LAB-00421,MRN5946826,Triglycerides,TG,0.4,mmol/L,0.0,1.5,2026-01-21T14:45,2026-01-21T16:00,final,Synthetic demo result
+LAB-00422,MRN5946826,TSH,TSH,1.9,mIU/L,0.4,4.0,2026-10-03T12:30,2026-10-03T16:00,final,Synthetic demo result
+LAB-00423,MRN5946826,Hemoglobin,HGB,12.2,g/dL,11.5,15.5,2026-03-25T08:30,2026-03-25T16:00,final,Synthetic demo result
+LAB-00424,MRN5946826,White cell count,WBC,4.4,10^9/L,4.0,11.0,2026-11-18T15:15,2026-11-18T16:00,final,Synthetic demo result
+LAB-00425,MRN8190582,LDL cholesterol,LDL,2.9,mmol/L,0.0,3.0,2026-08-08T14:30,2026-08-08T16:00,final,Synthetic demo result
+LAB-00426,MRN8190582,Vitamin D,VITD,94.3,nmol/L,75,250,2026-05-22T11:15,2026-05-22T16:00,final,Synthetic demo result
+LAB-00427,MRN8190582,White cell count,WBC,5.9,10^9/L,4.0,11.0,2026-05-16T08:30,2026-05-16T16:00,final,Synthetic demo result
+LAB-00428,MRN8190582,Triglycerides,TG,1.2,mmol/L,0.0,1.5,2026-04-22T15:15,2026-04-22T16:00,final,Synthetic demo result
+LAB-00429,MRN8190582,Platelets,PLT,262.8,10^9/L,150,400,2026-11-16T09:00,2026-11-16T16:00,final,Synthetic demo result
+LAB-00430,MRN8190582,HDL cholesterol,HDL,1.1,mmol/L,1.0,2.0,2026-06-23T09:15,2026-06-23T16:00,final,Synthetic demo result
+LAB-00431,MRN8190582,Creatinine,CRE,89.5,umol/L,45,90,2026-03-28T11:30,2026-03-28T16:00,final,Synthetic demo result
+LAB-00432,MRN8190582,HbA1c,HBA1C,4.2,%,4.0,5.6,2026-02-24T10:00,2026-02-24T16:00,final,Synthetic demo result
+LAB-00433,MRN2004696,LDL cholesterol,LDL,0.5,mmol/L,0.0,3.0,2026-04-10T14:00,2026-04-10T16:00,final,Synthetic demo result
+LAB-00434,MRN2004696,Total cholesterol,CHOL,2.0,mmol/L,0.0,5.0,2026-09-14T10:30,2026-09-14T16:00,final,Synthetic demo result
+LAB-00435,MRN2004696,Triglycerides,TG,0.0,mmol/L,0.0,1.5,2026-01-01T10:30,2026-01-01T16:00,final,Synthetic demo result
+LAB-00436,MRN2004696,Sodium,NA,139.9,mmol/L,135,145,2026-07-05T09:15,2026-07-05T16:00,final,Synthetic demo result
+LAB-00437,MRN2004696,Creatinine,CRE,101.1,umol/L,45,90,2026-08-25T08:30,2026-08-25T16:00,final,Synthetic demo result
+LAB-00438,MRN2004696,HDL cholesterol,HDL,1.2,mmol/L,1.0,2.0,2026-12-14T08:45,2026-12-14T16:00,final,Synthetic demo result
+LAB-00439,MRN2004696,TSH,TSH,2.1,mIU/L,0.4,4.0,2026-12-02T12:15,2026-12-02T16:00,final,Synthetic demo result
+LAB-00440,MRN2004696,Potassium,K,4.6,mmol/L,3.5,5.0,2026-02-27T10:45,2026-02-27T16:00,final,Synthetic demo result
+LAB-00441,MRN3990682,Total cholesterol,CHOL,2.3,mmol/L,0.0,5.0,2026-04-23T09:45,2026-04-23T16:00,final,Synthetic demo result
+LAB-00442,MRN3990682,LDL cholesterol,LDL,3.7,mmol/L,0.0,3.0,2026-11-19T09:00,2026-11-19T16:00,final,Synthetic demo result
+LAB-00443,MRN3990682,Platelets,PLT,152.5,10^9/L,150,400,2026-11-01T12:00,2026-11-01T16:00,final,Synthetic demo result
+LAB-00444,MRN3990682,Vitamin D,VITD,2.7,nmol/L,75,250,2026-07-11T11:15,2026-07-11T16:00,final,Synthetic demo result
+LAB-00445,MRN3990682,Potassium,K,4.8,mmol/L,3.5,5.0,2026-06-19T10:00,2026-06-19T16:00,final,Synthetic demo result
+LAB-00446,MRN3990682,Creatinine,CRE,81.6,umol/L,60,110,2026-08-22T13:45,2026-08-22T16:00,final,Synthetic demo result
+LAB-00447,MRN3990682,HDL cholesterol,HDL,1.1,mmol/L,1.0,2.0,2026-01-14T09:00,2026-01-14T16:00,final,Synthetic demo result
+LAB-00448,MRN3990682,Sodium,NA,148.0,mmol/L,135,145,2026-01-19T08:15,2026-01-19T16:00,final,Synthetic demo result
+LAB-00449,MRN2204057,Triglycerides,TG,0.7,mmol/L,0.0,1.5,2026-04-11T13:30,2026-04-11T16:00,final,Synthetic demo result
+LAB-00450,MRN2204057,Total cholesterol,CHOL,4.0,mmol/L,0.0,5.0,2026-11-15T10:30,2026-11-15T16:00,final,Synthetic demo result
+LAB-00451,MRN2204057,Potassium,K,4.1,mmol/L,3.5,5.0,2026-12-22T13:30,2026-12-22T16:00,final,Synthetic demo result
+LAB-00452,MRN2204057,Platelets,PLT,473.2,10^9/L,150,400,2026-07-09T08:45,2026-07-09T16:00,final,Synthetic demo result
+LAB-00453,MRN2204057,Sodium,NA,143.1,mmol/L,135,145,2026-05-01T11:45,2026-05-01T16:00,final,Synthetic demo result
+LAB-00454,MRN2204057,Creatinine,CRE,89.9,umol/L,60,110,2026-04-03T15:45,2026-04-03T16:00,final,Synthetic demo result
+LAB-00455,MRN2204057,LDL cholesterol,LDL,1.9,mmol/L,0.0,3.0,2026-02-03T09:00,2026-02-03T16:00,final,Synthetic demo result
+LAB-00456,MRN2204057,TSH,TSH,1.7,mIU/L,0.4,4.0,2026-01-13T08:30,2026-01-13T16:00,final,Synthetic demo result
+LAB-00457,MRN4740525,TSH,TSH,5.4,mIU/L,0.4,4.0,2026-02-01T15:45,2026-02-01T16:00,final,Synthetic demo result
+LAB-00458,MRN4740525,LDL cholesterol,LDL,2.7,mmol/L,0.0,3.0,2026-11-28T12:30,2026-11-28T16:00,final,Synthetic demo result
+LAB-00459,MRN4740525,Sodium,NA,136.1,mmol/L,135,145,2026-05-23T14:00,2026-05-23T16:00,final,Synthetic demo result
+LAB-00460,MRN4740525,Vitamin D,VITD,219.3,nmol/L,75,250,2026-07-10T12:45,2026-07-10T16:00,final,Synthetic demo result
+LAB-00461,MRN4740525,Triglycerides,TG,0.8,mmol/L,0.0,1.5,2026-11-09T10:15,2026-11-09T16:00,final,Synthetic demo result
+LAB-00462,MRN4740525,Total cholesterol,CHOL,4.9,mmol/L,0.0,5.0,2026-02-28T08:30,2026-02-28T16:00,final,Synthetic demo result
+LAB-00463,MRN4740525,Platelets,PLT,105.8,10^9/L,150,400,2026-02-21T14:00,2026-02-21T16:00,final,Synthetic demo result
+LAB-00464,MRN4740525,HbA1c,HBA1C,6.4,%,4.0,5.6,2026-06-27T09:45,2026-06-27T16:00,final,Synthetic demo result
+LAB-00465,MRN6880478,HbA1c,HBA1C,5.3,%,4.0,5.6,2026-08-27T08:15,2026-08-27T16:00,final,Synthetic demo result
+LAB-00466,MRN6880478,Platelets,PLT,263.2,10^9/L,150,400,2026-07-24T11:15,2026-07-24T16:00,final,Synthetic demo result
+LAB-00467,MRN6880478,Total cholesterol,CHOL,7.3,mmol/L,0.0,5.0,2026-05-14T12:15,2026-05-14T16:00,final,Synthetic demo result
+LAB-00468,MRN6880478,Hemoglobin,HGB,13.1,g/dL,11.5,15.5,2026-01-06T09:00,2026-01-06T16:00,final,Synthetic demo result
+LAB-00469,MRN6880478,White cell count,WBC,10.6,10^9/L,4.0,11.0,2026-07-14T15:45,2026-07-14T16:00,final,Synthetic demo result
+LAB-00470,MRN6880478,LDL cholesterol,LDL,2.6,mmol/L,0.0,3.0,2026-09-09T09:30,2026-09-09T16:00,final,Synthetic demo result
+LAB-00471,MRN6880478,Vitamin D,VITD,105.3,nmol/L,75,250,2026-11-25T11:00,2026-11-25T16:00,final,Synthetic demo result
+LAB-00472,MRN6880478,Creatinine,CRE,66.0,umol/L,45,90,2026-08-17T10:15,2026-08-17T16:00,final,Synthetic demo result
+LAB-00473,MRN2120944,White cell count,WBC,4.4,10^9/L,4.0,11.0,2026-12-08T13:30,2026-12-08T16:00,final,Synthetic demo result
+LAB-00474,MRN2120944,TSH,TSH,0.6,mIU/L,0.4,4.0,2026-12-04T11:45,2026-12-04T16:00,final,Synthetic demo result
+LAB-00475,MRN2120944,Hemoglobin,HGB,15.8,g/dL,13.5,17.5,2026-12-09T14:30,2026-12-09T16:00,final,Synthetic demo result
+LAB-00476,MRN2120944,HbA1c,HBA1C,5.0,%,4.0,5.6,2026-10-15T09:00,2026-10-15T16:00,final,Synthetic demo result
+LAB-00477,MRN2120944,Triglycerides,TG,0.0,mmol/L,0.0,1.5,2026-01-11T09:45,2026-01-11T16:00,final,Synthetic demo result
+LAB-00478,MRN2120944,Creatinine,CRE,105.8,umol/L,60,110,2026-08-12T12:45,2026-08-12T16:00,final,Synthetic demo result
+LAB-00479,MRN2120944,HDL cholesterol,HDL,1.3,mmol/L,1.0,2.0,2026-06-06T10:00,2026-06-06T16:00,final,Synthetic demo result
+LAB-00480,MRN2120944,Total cholesterol,CHOL,1.1,mmol/L,0.0,5.0,2026-09-12T14:15,2026-09-12T16:00,final,Synthetic demo result
+LAB-00481,MRN4041133,TSH,TSH,0.6,mIU/L,0.4,4.0,2026-11-09T08:15,2026-11-09T16:00,final,Synthetic demo result
+LAB-00482,MRN4041133,Creatinine,CRE,92.8,umol/L,60,110,2026-11-13T11:30,2026-11-13T16:00,final,Synthetic demo result
+LAB-00483,MRN4041133,HbA1c,HBA1C,5.9,%,4.0,5.6,2026-11-21T10:00,2026-11-21T16:00,final,Synthetic demo result
+LAB-00484,MRN4041133,Total cholesterol,CHOL,0.5,mmol/L,0.0,5.0,2026-02-26T14:45,2026-02-26T16:00,final,Synthetic demo result
+LAB-00485,MRN4041133,Potassium,K,4.8,mmol/L,3.5,5.0,2026-11-14T12:15,2026-11-14T16:00,final,Synthetic demo result
+LAB-00486,MRN4041133,Sodium,NA,137.5,mmol/L,135,145,2026-10-10T13:30,2026-10-10T16:00,final,Synthetic demo result
+LAB-00487,MRN4041133,LDL cholesterol,LDL,1.5,mmol/L,0.0,3.0,2026-05-08T11:00,2026-05-08T16:00,final,Synthetic demo result
+LAB-00488,MRN4041133,Platelets,PLT,211.1,10^9/L,150,400,2026-02-11T10:30,2026-02-11T16:00,final,Synthetic demo result
+LAB-00489,MRN3191941,Creatinine,CRE,61.7,umol/L,45,90,2026-09-23T11:45,2026-09-23T16:00,final,Synthetic demo result
+LAB-00490,MRN3191941,Total cholesterol,CHOL,2.1,mmol/L,0.0,5.0,2026-08-02T09:45,2026-08-02T16:00,final,Synthetic demo result
+LAB-00491,MRN3191941,Sodium,NA,143.4,mmol/L,135,145,2026-08-27T10:00,2026-08-27T16:00,final,Synthetic demo result
+LAB-00492,MRN3191941,Vitamin D,VITD,35.3,nmol/L,75,250,2026-01-19T15:45,2026-01-19T16:00,final,Synthetic demo result
+LAB-00493,MRN3191941,Triglycerides,TG,0.0,mmol/L,0.0,1.5,2026-11-01T08:15,2026-11-01T16:00,final,Synthetic demo result
+LAB-00494,MRN3191941,HbA1c,HBA1C,3.4,%,4.0,5.6,2026-06-08T14:15,2026-06-08T16:00,final,Synthetic demo result
+LAB-00495,MRN3191941,Potassium,K,4.4,mmol/L,3.5,5.0,2026-04-15T09:15,2026-04-15T16:00,final,Synthetic demo result
+LAB-00496,MRN3191941,HDL cholesterol,HDL,2.6,mmol/L,1.0,2.0,2026-03-12T14:15,2026-03-12T16:00,final,Synthetic demo result
+LAB-00497,MRN3286930,HDL cholesterol,HDL,1.3,mmol/L,1.0,2.0,2026-01-11T13:45,2026-01-11T16:00,final,Synthetic demo result
+LAB-00498,MRN3286930,Triglycerides,TG,0.6,mmol/L,0.0,1.5,2026-06-04T13:15,2026-06-04T16:00,final,Synthetic demo result
+LAB-00499,MRN3286930,Potassium,K,4.4,mmol/L,3.5,5.0,2026-04-20T12:45,2026-04-20T16:00,final,Synthetic demo result
+LAB-00500,MRN3286930,Platelets,PLT,376.3,10^9/L,150,400,2026-12-21T09:00,2026-12-21T16:00,final,Synthetic demo result
+LAB-00501,MRN3286930,Sodium,NA,144.1,mmol/L,135,145,2026-01-11T13:45,2026-01-11T16:00,final,Synthetic demo result
+LAB-00502,MRN3286930,White cell count,WBC,10.0,10^9/L,4.0,11.0,2026-04-17T08:30,2026-04-17T16:00,final,Synthetic demo result
+LAB-00503,MRN3286930,TSH,TSH,1.0,mIU/L,0.4,4.0,2026-12-15T11:15,2026-12-15T16:00,final,Synthetic demo result
+LAB-00504,MRN3286930,HbA1c,HBA1C,4.8,%,4.0,5.6,2026-09-11T11:15,2026-09-11T16:00,final,Synthetic demo result
+LAB-00505,MRN4416732,Total cholesterol,CHOL,0.1,mmol/L,0.0,5.0,2026-12-03T14:30,2026-12-03T16:00,final,Synthetic demo result
+LAB-00506,MRN4416732,Creatinine,CRE,56.1,umol/L,45,90,2026-04-01T14:30,2026-04-01T16:00,final,Synthetic demo result
+LAB-00507,MRN4416732,HbA1c,HBA1C,3.6,%,4.0,5.6,2026-10-09T11:45,2026-10-09T16:00,final,Synthetic demo result
+LAB-00508,MRN4416732,Potassium,K,4.3,mmol/L,3.5,5.0,2026-05-21T11:30,2026-05-21T16:00,final,Synthetic demo result
+LAB-00509,MRN4416732,Vitamin D,VITD,234.1,nmol/L,75,250,2026-06-27T11:00,2026-06-27T16:00,final,Synthetic demo result
+LAB-00510,MRN4416732,Sodium,NA,144.7,mmol/L,135,145,2026-02-27T14:45,2026-02-27T16:00,final,Synthetic demo result
+LAB-00511,MRN4416732,White cell count,WBC,7.9,10^9/L,4.0,11.0,2026-08-19T15:45,2026-08-19T16:00,final,Synthetic demo result
+LAB-00512,MRN4416732,Hemoglobin,HGB,16.1,g/dL,11.5,15.5,2026-05-03T08:00,2026-05-03T16:00,final,Synthetic demo result
+LAB-00513,MRN5470279,White cell count,WBC,14.6,10^9/L,4.0,11.0,2026-10-03T12:45,2026-10-03T16:00,final,Synthetic demo result
+LAB-00514,MRN5470279,Creatinine,CRE,75.9,umol/L,60,110,2026-01-27T08:15,2026-01-27T16:00,final,Synthetic demo result
+LAB-00515,MRN5470279,Total cholesterol,CHOL,3.1,mmol/L,0.0,5.0,2026-05-24T13:00,2026-05-24T16:00,final,Synthetic demo result
+LAB-00516,MRN5470279,Sodium,NA,143.2,mmol/L,135,145,2026-04-13T13:45,2026-04-13T16:00,final,Synthetic demo result
+LAB-00517,MRN5470279,Vitamin D,VITD,137.5,nmol/L,75,250,2026-01-16T12:45,2026-01-16T16:00,final,Synthetic demo result
+LAB-00518,MRN5470279,Hemoglobin,HGB,16.6,g/dL,13.5,17.5,2026-03-09T13:45,2026-03-09T16:00,final,Synthetic demo result
+LAB-00519,MRN5470279,HDL cholesterol,HDL,1.1,mmol/L,1.0,2.0,2026-12-20T12:00,2026-12-20T16:00,final,Synthetic demo result
+LAB-00520,MRN5470279,Potassium,K,4.0,mmol/L,3.5,5.0,2026-05-11T14:45,2026-05-11T16:00,final,Synthetic demo result
+LAB-00521,MRN2829564,Hemoglobin,HGB,14.9,g/dL,13.5,17.5,2026-03-02T12:30,2026-03-02T16:00,final,Synthetic demo result
+LAB-00522,MRN2829564,White cell count,WBC,1.0,10^9/L,4.0,11.0,2026-01-09T11:30,2026-01-09T16:00,final,Synthetic demo result
+LAB-00523,MRN2829564,Potassium,K,4.8,mmol/L,3.5,5.0,2026-08-12T13:00,2026-08-12T16:00,final,Synthetic demo result
+LAB-00524,MRN2829564,Platelets,PLT,279.5,10^9/L,150,400,2026-09-17T13:15,2026-09-17T16:00,final,Synthetic demo result
+LAB-00525,MRN2829564,LDL cholesterol,LDL,0.0,mmol/L,0.0,3.0,2026-02-25T15:00,2026-02-25T16:00,final,Synthetic demo result
+LAB-00526,MRN2829564,Sodium,NA,140.4,mmol/L,135,145,2026-03-21T10:30,2026-03-21T16:00,final,Synthetic demo result
+LAB-00527,MRN2829564,Creatinine,CRE,64.8,umol/L,60,110,2026-08-06T11:15,2026-08-06T16:00,final,Synthetic demo result
+LAB-00528,MRN2829564,Total cholesterol,CHOL,2.4,mmol/L,0.0,5.0,2026-03-13T11:15,2026-03-13T16:00,final,Synthetic demo result
+LAB-00529,MRN6437018,Creatinine,CRE,61.1,umol/L,60,110,2026-04-24T10:45,2026-04-24T16:00,final,Synthetic demo result
+LAB-00530,MRN6437018,LDL cholesterol,LDL,0.5,mmol/L,0.0,3.0,2026-11-17T15:30,2026-11-17T16:00,final,Synthetic demo result
+LAB-00531,MRN6437018,Potassium,K,4.9,mmol/L,3.5,5.0,2026-04-28T14:00,2026-04-28T16:00,final,Synthetic demo result
+LAB-00532,MRN6437018,TSH,TSH,4.3,mIU/L,0.4,4.0,2026-12-04T11:45,2026-12-04T16:00,final,Synthetic demo result
+LAB-00533,MRN6437018,White cell count,WBC,10.5,10^9/L,4.0,11.0,2026-08-19T08:15,2026-08-19T16:00,final,Synthetic demo result
+LAB-00534,MRN6437018,HDL cholesterol,HDL,2.4,mmol/L,1.0,2.0,2026-01-21T09:00,2026-01-21T16:00,final,Synthetic demo result
+LAB-00535,MRN6437018,Hemoglobin,HGB,16.7,g/dL,13.5,17.5,2026-08-03T09:30,2026-08-03T16:00,final,Synthetic demo result
+LAB-00536,MRN6437018,Platelets,PLT,325.8,10^9/L,150,400,2026-10-27T08:00,2026-10-27T16:00,final,Synthetic demo result
+LAB-00537,MRN7317829,TSH,TSH,1.3,mIU/L,0.4,4.0,2026-11-11T11:30,2026-11-11T16:00,final,Synthetic demo result
+LAB-00538,MRN7317829,HDL cholesterol,HDL,1.8,mmol/L,1.0,2.0,2026-01-03T12:30,2026-01-03T16:00,final,Synthetic demo result
+LAB-00539,MRN7317829,HbA1c,HBA1C,4.4,%,4.0,5.6,2026-06-06T10:30,2026-06-06T16:00,final,Synthetic demo result
+LAB-00540,MRN7317829,Platelets,PLT,271.8,10^9/L,150,400,2026-11-22T10:00,2026-11-22T16:00,final,Synthetic demo result
+LAB-00541,MRN7317829,Triglycerides,TG,2.2,mmol/L,0.0,1.5,2026-05-13T10:00,2026-05-13T16:00,final,Synthetic demo result
+LAB-00542,MRN7317829,Hemoglobin,HGB,12.9,g/dL,13.5,17.5,2026-08-28T14:30,2026-08-28T16:00,final,Synthetic demo result
+LAB-00543,MRN7317829,Vitamin D,VITD,191.1,nmol/L,75,250,2026-03-28T08:15,2026-03-28T16:00,final,Synthetic demo result
+LAB-00544,MRN7317829,LDL cholesterol,LDL,0.6,mmol/L,0.0,3.0,2026-09-13T11:15,2026-09-13T16:00,final,Synthetic demo result
+LAB-00545,MRN6690189,HDL cholesterol,HDL,0.5,mmol/L,1.0,2.0,2026-05-08T10:45,2026-05-08T16:00,final,Synthetic demo result
+LAB-00546,MRN6690189,HbA1c,HBA1C,4.5,%,4.0,5.6,2026-09-05T14:15,2026-09-05T16:00,final,Synthetic demo result
+LAB-00547,MRN6690189,Hemoglobin,HGB,14.6,g/dL,11.5,15.5,2026-10-22T13:00,2026-10-22T16:00,final,Synthetic demo result
+LAB-00548,MRN6690189,Vitamin D,VITD,115.1,nmol/L,75,250,2026-07-22T11:45,2026-07-22T16:00,final,Synthetic demo result
+LAB-00549,MRN6690189,Platelets,PLT,169.0,10^9/L,150,400,2026-12-16T11:30,2026-12-16T16:00,final,Synthetic demo result
+LAB-00550,MRN6690189,Sodium,NA,139.4,mmol/L,135,145,2026-10-01T08:45,2026-10-01T16:00,final,Synthetic demo result
+LAB-00551,MRN6690189,Total cholesterol,CHOL,2.7,mmol/L,0.0,5.0,2026-06-03T11:15,2026-06-03T16:00,final,Synthetic demo result
+LAB-00552,MRN6690189,Triglycerides,TG,0.3,mmol/L,0.0,1.5,2026-12-20T10:15,2026-12-20T16:00,final,Synthetic demo result
+LAB-00553,MRN1528842,Total cholesterol,CHOL,1.8,mmol/L,0.0,5.0,2026-06-12T11:45,2026-06-12T16:00,final,Synthetic demo result
+LAB-00554,MRN1528842,LDL cholesterol,LDL,1.7,mmol/L,0.0,3.0,2026-03-14T11:30,2026-03-14T16:00,final,Synthetic demo result
+LAB-00555,MRN1528842,TSH,TSH,0.0,mIU/L,0.4,4.0,2026-12-09T12:30,2026-12-09T16:00,final,Synthetic demo result
+LAB-00556,MRN1528842,Vitamin D,VITD,218.9,nmol/L,75,250,2026-10-18T09:15,2026-10-18T16:00,final,Synthetic demo result
+LAB-00557,MRN1528842,White cell count,WBC,4.4,10^9/L,4.0,11.0,2026-09-16T10:00,2026-09-16T16:00,final,Synthetic demo result
+LAB-00558,MRN1528842,Creatinine,CRE,69.1,umol/L,60,110,2026-01-25T08:00,2026-01-25T16:00,final,Synthetic demo result
+LAB-00559,MRN1528842,HbA1c,HBA1C,4.4,%,4.0,5.6,2026-06-03T10:30,2026-06-03T16:00,final,Synthetic demo result
+LAB-00560,MRN1528842,HDL cholesterol,HDL,1.6,mmol/L,1.0,2.0,2026-10-28T14:15,2026-10-28T16:00,final,Synthetic demo result
+LAB-00561,MRN5786689,Vitamin D,VITD,354.1,nmol/L,75,250,2026-07-15T11:30,2026-07-15T16:00,final,Synthetic demo result
+LAB-00562,MRN5786689,Hemoglobin,HGB,16.0,g/dL,13.5,17.5,2026-10-25T10:00,2026-10-25T16:00,final,Synthetic demo result
+LAB-00563,MRN5786689,Total cholesterol,CHOL,0.5,mmol/L,0.0,5.0,2026-08-27T13:45,2026-08-27T16:00,final,Synthetic demo result
+LAB-00564,MRN5786689,HbA1c,HBA1C,4.5,%,4.0,5.6,2026-07-05T08:00,2026-07-05T16:00,final,Synthetic demo result
+LAB-00565,MRN5786689,Sodium,NA,138.7,mmol/L,135,145,2026-04-15T09:15,2026-04-15T16:00,final,Synthetic demo result
+LAB-00566,MRN5786689,White cell count,WBC,7.5,10^9/L,4.0,11.0,2026-08-02T09:15,2026-08-02T16:00,final,Synthetic demo result
+LAB-00567,MRN5786689,HDL cholesterol,HDL,0.7,mmol/L,1.0,2.0,2026-11-25T08:15,2026-11-25T16:00,final,Synthetic demo result
+LAB-00568,MRN5786689,Creatinine,CRE,92.1,umol/L,60,110,2026-03-11T12:00,2026-03-11T16:00,final,Synthetic demo result
+LAB-00569,MRN2865367,Platelets,PLT,162.0,10^9/L,150,400,2026-12-03T12:30,2026-12-03T16:00,final,Synthetic demo result
+LAB-00570,MRN2865367,Triglycerides,TG,1.4,mmol/L,0.0,1.5,2026-11-15T13:15,2026-11-15T16:00,final,Synthetic demo result
+LAB-00571,MRN2865367,HbA1c,HBA1C,4.3,%,4.0,5.6,2026-07-15T08:30,2026-07-15T16:00,final,Synthetic demo result
+LAB-00572,MRN2865367,White cell count,WBC,5.1,10^9/L,4.0,11.0,2026-04-02T14:00,2026-04-02T16:00,final,Synthetic demo result
+LAB-00573,MRN2865367,Total cholesterol,CHOL,5.7,mmol/L,0.0,5.0,2026-04-10T11:30,2026-04-10T16:00,final,Synthetic demo result
+LAB-00574,MRN2865367,TSH,TSH,1.0,mIU/L,0.4,4.0,2026-12-23T08:15,2026-12-23T16:00,final,Synthetic demo result
+LAB-00575,MRN2865367,Creatinine,CRE,57.2,umol/L,45,90,2026-03-19T08:00,2026-03-19T16:00,final,Synthetic demo result
+LAB-00576,MRN2865367,Hemoglobin,HGB,9.1,g/dL,11.5,15.5,2026-10-13T10:45,2026-10-13T16:00,final,Synthetic demo result
+LAB-00577,MRN5517481,White cell count,WBC,7.1,10^9/L,4.0,11.0,2026-05-07T15:15,2026-05-07T16:00,final,Synthetic demo result
+LAB-00578,MRN5517481,HDL cholesterol,HDL,1.3,mmol/L,1.0,2.0,2026-01-15T09:15,2026-01-15T16:00,final,Synthetic demo result
+LAB-00579,MRN5517481,Hemoglobin,HGB,15.5,g/dL,11.5,15.5,2026-07-18T09:45,2026-07-18T16:00,final,Synthetic demo result
+LAB-00580,MRN5517481,LDL cholesterol,LDL,1.7,mmol/L,0.0,3.0,2026-02-21T08:30,2026-02-21T16:00,final,Synthetic demo result
+LAB-00581,MRN5517481,HbA1c,HBA1C,3.2,%,4.0,5.6,2026-01-02T13:15,2026-01-02T16:00,final,Synthetic demo result
+LAB-00582,MRN5517481,Vitamin D,VITD,217.0,nmol/L,75,250,2026-04-21T09:00,2026-04-21T16:00,final,Synthetic demo result
+LAB-00583,MRN5517481,Total cholesterol,CHOL,4.7,mmol/L,0.0,5.0,2026-06-23T08:30,2026-06-23T16:00,final,Synthetic demo result
+LAB-00584,MRN5517481,Creatinine,CRE,85.6,umol/L,45,90,2026-05-05T08:45,2026-05-05T16:00,final,Synthetic demo result
+LAB-00585,MRN9711533,White cell count,WBC,8.5,10^9/L,4.0,11.0,2026-09-11T13:30,2026-09-11T16:00,final,Synthetic demo result
+LAB-00586,MRN9711533,Potassium,K,5.3,mmol/L,3.5,5.0,2026-01-24T09:45,2026-01-24T16:00,final,Synthetic demo result
+LAB-00587,MRN9711533,TSH,TSH,1.0,mIU/L,0.4,4.0,2026-05-14T11:30,2026-05-14T16:00,final,Synthetic demo result
+LAB-00588,MRN9711533,HDL cholesterol,HDL,1.2,mmol/L,1.0,2.0,2026-04-05T12:45,2026-04-05T16:00,final,Synthetic demo result
+LAB-00589,MRN9711533,Platelets,PLT,196.2,10^9/L,150,400,2026-01-21T10:30,2026-01-21T16:00,final,Synthetic demo result
+LAB-00590,MRN9711533,Vitamin D,VITD,156.5,nmol/L,75,250,2026-09-08T10:15,2026-09-08T16:00,final,Synthetic demo result
+LAB-00591,MRN9711533,LDL cholesterol,LDL,0.6,mmol/L,0.0,3.0,2026-08-10T10:15,2026-08-10T16:00,final,Synthetic demo result
+LAB-00592,MRN9711533,Sodium,NA,143.1,mmol/L,135,145,2026-06-07T10:15,2026-06-07T16:00,final,Synthetic demo result
+LAB-00593,MRN4519516,Total cholesterol,CHOL,1.0,mmol/L,0.0,5.0,2026-01-21T14:45,2026-01-21T16:00,final,Synthetic demo result
+LAB-00594,MRN4519516,Creatinine,CRE,55.2,umol/L,60,110,2026-06-07T08:00,2026-06-07T16:00,final,Synthetic demo result
+LAB-00595,MRN4519516,Vitamin D,VITD,192.8,nmol/L,75,250,2026-01-14T14:45,2026-01-14T16:00,final,Synthetic demo result
+LAB-00596,MRN4519516,Sodium,NA,136.3,mmol/L,135,145,2026-02-22T15:45,2026-02-22T16:00,final,Synthetic demo result
+LAB-00597,MRN4519516,Hemoglobin,HGB,17.4,g/dL,13.5,17.5,2026-10-27T11:15,2026-10-27T16:00,final,Synthetic demo result
+LAB-00598,MRN4519516,Platelets,PLT,360.0,10^9/L,150,400,2026-01-02T12:30,2026-01-02T16:00,final,Synthetic demo result
+LAB-00599,MRN4519516,White cell count,WBC,4.4,10^9/L,4.0,11.0,2026-12-06T13:15,2026-12-06T16:00,final,Synthetic demo result
+LAB-00600,MRN4519516,HbA1c,HBA1C,4.7,%,4.0,5.6,2026-12-03T11:45,2026-12-03T16:00,final,Synthetic demo result
+LAB-00601,MRN8300121,Platelets,PLT,360.8,10^9/L,150,400,2026-07-11T15:45,2026-07-11T16:00,final,Synthetic demo result
+LAB-00602,MRN8300121,White cell count,WBC,6.9,10^9/L,4.0,11.0,2026-01-14T14:30,2026-01-14T16:00,final,Synthetic demo result
+LAB-00603,MRN8300121,Hemoglobin,HGB,15.2,g/dL,13.5,17.5,2026-04-09T10:15,2026-04-09T16:00,final,Synthetic demo result
+LAB-00604,MRN8300121,Triglycerides,TG,1.3,mmol/L,0.0,1.5,2026-03-16T15:30,2026-03-16T16:00,final,Synthetic demo result
+LAB-00605,MRN8300121,TSH,TSH,1.4,mIU/L,0.4,4.0,2026-12-14T10:45,2026-12-14T16:00,final,Synthetic demo result
+LAB-00606,MRN8300121,Sodium,NA,139.9,mmol/L,135,145,2026-12-12T09:00,2026-12-12T16:00,final,Synthetic demo result
+LAB-00607,MRN8300121,LDL cholesterol,LDL,0.4,mmol/L,0.0,3.0,2026-04-07T10:00,2026-04-07T16:00,final,Synthetic demo result
+LAB-00608,MRN8300121,Creatinine,CRE,77.8,umol/L,60,110,2026-03-02T14:30,2026-03-02T16:00,final,Synthetic demo result
+LAB-00609,MRN6427261,LDL cholesterol,LDL,0.8,mmol/L,0.0,3.0,2026-12-17T14:00,2026-12-17T16:00,final,Synthetic demo result
+LAB-00610,MRN6427261,TSH,TSH,2.5,mIU/L,0.4,4.0,2026-12-16T14:30,2026-12-16T16:00,final,Synthetic demo result
+LAB-00611,MRN6427261,Hemoglobin,HGB,14.8,g/dL,13.5,17.5,2026-06-28T09:00,2026-06-28T16:00,final,Synthetic demo result
+LAB-00612,MRN6427261,Creatinine,CRE,45.5,umol/L,60,110,2026-08-10T12:15,2026-08-10T16:00,final,Synthetic demo result
+LAB-00613,MRN6427261,Sodium,NA,137.6,mmol/L,135,145,2026-01-25T08:45,2026-01-25T16:00,final,Synthetic demo result
+LAB-00614,MRN6427261,Triglycerides,TG,0.4,mmol/L,0.0,1.5,2026-07-01T08:15,2026-07-01T16:00,final,Synthetic demo result
+LAB-00615,MRN6427261,HDL cholesterol,HDL,1.2,mmol/L,1.0,2.0,2026-05-19T09:30,2026-05-19T16:00,final,Synthetic demo result
+LAB-00616,MRN6427261,Potassium,K,5.0,mmol/L,3.5,5.0,2026-09-04T09:45,2026-09-04T16:00,final,Synthetic demo result
+LAB-00617,MRN2549981,Platelets,PLT,347.7,10^9/L,150,400,2026-10-10T09:15,2026-10-10T16:00,final,Synthetic demo result
+LAB-00618,MRN2549981,Triglycerides,TG,0.6,mmol/L,0.0,1.5,2026-11-09T14:00,2026-11-09T16:00,final,Synthetic demo result
+LAB-00619,MRN2549981,HDL cholesterol,HDL,1.2,mmol/L,1.0,2.0,2026-07-22T10:30,2026-07-22T16:00,final,Synthetic demo result
+LAB-00620,MRN2549981,Total cholesterol,CHOL,6.6,mmol/L,0.0,5.0,2026-06-02T15:15,2026-06-02T16:00,final,Synthetic demo result
+LAB-00621,MRN2549981,TSH,TSH,1.7,mIU/L,0.4,4.0,2026-09-22T14:00,2026-09-22T16:00,final,Synthetic demo result
+LAB-00622,MRN2549981,Hemoglobin,HGB,11.7,g/dL,11.5,15.5,2026-03-03T13:00,2026-03-03T16:00,final,Synthetic demo result
+LAB-00623,MRN2549981,Creatinine,CRE,53.6,umol/L,45,90,2026-04-15T13:15,2026-04-15T16:00,final,Synthetic demo result
+LAB-00624,MRN2549981,Potassium,K,5.0,mmol/L,3.5,5.0,2026-12-20T13:00,2026-12-20T16:00,final,Synthetic demo result
+LAB-00625,MRN7544476,White cell count,WBC,10.0,10^9/L,4.0,11.0,2026-12-14T13:30,2026-12-14T16:00,final,Synthetic demo result
+LAB-00626,MRN7544476,TSH,TSH,2.1,mIU/L,0.4,4.0,2026-05-08T09:30,2026-05-08T16:00,final,Synthetic demo result
+LAB-00627,MRN7544476,Potassium,K,5.2,mmol/L,3.5,5.0,2026-03-09T12:30,2026-03-09T16:00,final,Synthetic demo result
+LAB-00628,MRN7544476,Hemoglobin,HGB,16.5,g/dL,13.5,17.5,2026-10-05T12:15,2026-10-05T16:00,final,Synthetic demo result
+LAB-00629,MRN7544476,Vitamin D,VITD,208.6,nmol/L,75,250,2026-05-23T10:45,2026-05-23T16:00,final,Synthetic demo result
+LAB-00630,MRN7544476,HbA1c,HBA1C,4.1,%,4.0,5.6,2026-02-13T14:15,2026-02-13T16:00,final,Synthetic demo result
+LAB-00631,MRN7544476,Total cholesterol,CHOL,1.0,mmol/L,0.0,5.0,2026-06-24T09:00,2026-06-24T16:00,final,Synthetic demo result
+LAB-00632,MRN7544476,Sodium,NA,150.3,mmol/L,135,145,2026-03-09T10:15,2026-03-09T16:00,final,Synthetic demo result
+LAB-00633,MRN5384332,HbA1c,HBA1C,5.6,%,4.0,5.6,2026-09-21T08:45,2026-09-21T16:00,final,Synthetic demo result
+LAB-00634,MRN5384332,LDL cholesterol,LDL,3.6,mmol/L,0.0,3.0,2026-11-23T13:00,2026-11-23T16:00,final,Synthetic demo result
+LAB-00635,MRN5384332,Potassium,K,4.9,mmol/L,3.5,5.0,2026-09-22T12:00,2026-09-22T16:00,final,Synthetic demo result
+LAB-00636,MRN5384332,Total cholesterol,CHOL,0.8,mmol/L,0.0,5.0,2026-10-01T13:00,2026-10-01T16:00,final,Synthetic demo result
+LAB-00637,MRN5384332,Platelets,PLT,289.6,10^9/L,150,400,2026-03-11T10:30,2026-03-11T16:00,final,Synthetic demo result
+LAB-00638,MRN5384332,Creatinine,CRE,102.8,umol/L,60,110,2026-07-01T14:15,2026-07-01T16:00,final,Synthetic demo result
+LAB-00639,MRN5384332,HDL cholesterol,HDL,1.7,mmol/L,1.0,2.0,2026-03-27T13:30,2026-03-27T16:00,final,Synthetic demo result
+LAB-00640,MRN5384332,Sodium,NA,139.9,mmol/L,135,145,2026-09-02T14:00,2026-09-02T16:00,final,Synthetic demo result
+LAB-00641,MRN4434505,Platelets,PLT,253.3,10^9/L,150,400,2026-11-19T08:30,2026-11-19T16:00,final,Synthetic demo result
+LAB-00642,MRN4434505,TSH,TSH,2.5,mIU/L,0.4,4.0,2026-02-01T08:15,2026-02-01T16:00,final,Synthetic demo result
+LAB-00643,MRN4434505,Creatinine,CRE,98.8,umol/L,60,110,2026-07-07T11:15,2026-07-07T16:00,final,Synthetic demo result
+LAB-00644,MRN4434505,HbA1c,HBA1C,4.7,%,4.0,5.6,2026-04-02T08:00,2026-04-02T16:00,final,Synthetic demo result
+LAB-00645,MRN4434505,Total cholesterol,CHOL,3.1,mmol/L,0.0,5.0,2026-11-24T15:15,2026-11-24T16:00,final,Synthetic demo result
+LAB-00646,MRN4434505,White cell count,WBC,13.9,10^9/L,4.0,11.0,2026-03-26T15:30,2026-03-26T16:00,final,Synthetic demo result
+LAB-00647,MRN4434505,HDL cholesterol,HDL,1.7,mmol/L,1.0,2.0,2026-03-23T11:30,2026-03-23T16:00,final,Synthetic demo result
+LAB-00648,MRN4434505,LDL cholesterol,LDL,1.5,mmol/L,0.0,3.0,2026-11-04T14:15,2026-11-04T16:00,final,Synthetic demo result
+LAB-00649,MRN2054202,Triglycerides,TG,1.4,mmol/L,0.0,1.5,2026-08-24T08:30,2026-08-24T16:00,final,Synthetic demo result
+LAB-00650,MRN2054202,Potassium,K,4.0,mmol/L,3.5,5.0,2026-04-27T11:30,2026-04-27T16:00,final,Synthetic demo result
+LAB-00651,MRN2054202,Vitamin D,VITD,119.5,nmol/L,75,250,2026-10-16T15:45,2026-10-16T16:00,final,Synthetic demo result
+LAB-00652,MRN2054202,LDL cholesterol,LDL,1.2,mmol/L,0.0,3.0,2026-02-16T15:00,2026-02-16T16:00,final,Synthetic demo result
+LAB-00653,MRN2054202,Creatinine,CRE,97.6,umol/L,60,110,2026-03-04T15:30,2026-03-04T16:00,final,Synthetic demo result
+LAB-00654,MRN2054202,Sodium,NA,142.2,mmol/L,135,145,2026-06-16T11:00,2026-06-16T16:00,final,Synthetic demo result
+LAB-00655,MRN2054202,Total cholesterol,CHOL,3.5,mmol/L,0.0,5.0,2026-10-21T10:45,2026-10-21T16:00,final,Synthetic demo result
+LAB-00656,MRN2054202,Platelets,PLT,269.0,10^9/L,150,400,2026-03-21T09:15,2026-03-21T16:00,final,Synthetic demo result
+LAB-00657,MRN5425760,HbA1c,HBA1C,4.3,%,4.0,5.6,2026-12-10T15:00,2026-12-10T16:00,final,Synthetic demo result
+LAB-00658,MRN5425760,TSH,TSH,3.6,mIU/L,0.4,4.0,2026-11-25T11:15,2026-11-25T16:00,final,Synthetic demo result
+LAB-00659,MRN5425760,Creatinine,CRE,99.1,umol/L,60,110,2026-01-09T09:45,2026-01-09T16:00,final,Synthetic demo result
+LAB-00660,MRN5425760,Platelets,PLT,159.4,10^9/L,150,400,2026-07-14T14:15,2026-07-14T16:00,final,Synthetic demo result
+LAB-00661,MRN5425760,LDL cholesterol,LDL,0.9,mmol/L,0.0,3.0,2026-01-13T09:00,2026-01-13T16:00,final,Synthetic demo result
+LAB-00662,MRN5425760,Potassium,K,4.7,mmol/L,3.5,5.0,2026-04-19T14:00,2026-04-19T16:00,final,Synthetic demo result
+LAB-00663,MRN5425760,Triglycerides,TG,0.1,mmol/L,0.0,1.5,2026-01-13T10:30,2026-01-13T16:00,final,Synthetic demo result
+LAB-00664,MRN5425760,Hemoglobin,HGB,19.2,g/dL,13.5,17.5,2026-09-21T10:00,2026-09-21T16:00,final,Synthetic demo result
+LAB-00665,MRN8090318,LDL cholesterol,LDL,1.7,mmol/L,0.0,3.0,2026-06-06T14:15,2026-06-06T16:00,final,Synthetic demo result
+LAB-00666,MRN8090318,Total cholesterol,CHOL,0.9,mmol/L,0.0,5.0,2026-08-08T10:00,2026-08-08T16:00,final,Synthetic demo result
+LAB-00667,MRN8090318,Vitamin D,VITD,240.0,nmol/L,75,250,2026-01-25T12:15,2026-01-25T16:00,final,Synthetic demo result
+LAB-00668,MRN8090318,HbA1c,HBA1C,4.7,%,4.0,5.6,2026-11-02T15:15,2026-11-02T16:00,final,Synthetic demo result
+LAB-00669,MRN8090318,TSH,TSH,0.8,mIU/L,0.4,4.0,2026-05-14T09:45,2026-05-14T16:00,final,Synthetic demo result
+LAB-00670,MRN8090318,Triglycerides,TG,0.2,mmol/L,0.0,1.5,2026-05-06T10:30,2026-05-06T16:00,final,Synthetic demo result
+LAB-00671,MRN8090318,Platelets,PLT,385.2,10^9/L,150,400,2026-03-05T11:15,2026-03-05T16:00,final,Synthetic demo result
+LAB-00672,MRN8090318,Sodium,NA,143.8,mmol/L,135,145,2026-02-11T10:30,2026-02-11T16:00,final,Synthetic demo result
+LAB-00673,MRN1264017,Creatinine,CRE,55.2,umol/L,45,90,2026-10-22T15:15,2026-10-22T16:00,final,Synthetic demo result
+LAB-00674,MRN1264017,Potassium,K,4.3,mmol/L,3.5,5.0,2026-04-03T11:00,2026-04-03T16:00,final,Synthetic demo result
+LAB-00675,MRN1264017,TSH,TSH,1.1,mIU/L,0.4,4.0,2026-09-11T14:30,2026-09-11T16:00,final,Synthetic demo result
+LAB-00676,MRN1264017,Total cholesterol,CHOL,0.6,mmol/L,0.0,5.0,2026-10-20T13:30,2026-10-20T16:00,final,Synthetic demo result
+LAB-00677,MRN1264017,HbA1c,HBA1C,5.4,%,4.0,5.6,2026-03-02T15:30,2026-03-02T16:00,final,Synthetic demo result
+LAB-00678,MRN1264017,Hemoglobin,HGB,15.3,g/dL,11.5,15.5,2026-06-20T14:15,2026-06-20T16:00,final,Synthetic demo result
+LAB-00679,MRN1264017,Triglycerides,TG,0.7,mmol/L,0.0,1.5,2026-03-19T09:45,2026-03-19T16:00,final,Synthetic demo result
+LAB-00680,MRN1264017,LDL cholesterol,LDL,1.6,mmol/L,0.0,3.0,2026-09-05T12:15,2026-09-05T16:00,final,Synthetic demo result
+LAB-00681,MRN2449721,Total cholesterol,CHOL,3.1,mmol/L,0.0,5.0,2026-07-20T08:45,2026-07-20T16:00,final,Synthetic demo result
+LAB-00682,MRN2449721,Sodium,NA,136.8,mmol/L,135,145,2026-09-10T10:30,2026-09-10T16:00,final,Synthetic demo result
+LAB-00683,MRN2449721,Vitamin D,VITD,230.3,nmol/L,75,250,2026-05-19T15:45,2026-05-19T16:00,final,Synthetic demo result
+LAB-00684,MRN2449721,Triglycerides,TG,1.0,mmol/L,0.0,1.5,2026-12-18T13:30,2026-12-18T16:00,final,Synthetic demo result
+LAB-00685,MRN2449721,Potassium,K,5.2,mmol/L,3.5,5.0,2026-04-28T09:30,2026-04-28T16:00,final,Synthetic demo result
+LAB-00686,MRN2449721,HDL cholesterol,HDL,1.4,mmol/L,1.0,2.0,2026-11-03T08:30,2026-11-03T16:00,final,Synthetic demo result
+LAB-00687,MRN2449721,Hemoglobin,HGB,14.6,g/dL,11.5,15.5,2026-02-20T11:15,2026-02-20T16:00,final,Synthetic demo result
+LAB-00688,MRN2449721,LDL cholesterol,LDL,0.0,mmol/L,0.0,3.0,2026-11-26T13:45,2026-11-26T16:00,final,Synthetic demo result
+LAB-00689,MRN1326286,Vitamin D,VITD,181.7,nmol/L,75,250,2026-12-26T12:45,2026-12-26T16:00,final,Synthetic demo result
+LAB-00690,MRN1326286,Total cholesterol,CHOL,0.0,mmol/L,0.0,5.0,2026-08-14T15:30,2026-08-14T16:00,final,Synthetic demo result
+LAB-00691,MRN1326286,Creatinine,CRE,94.7,umol/L,60,110,2026-06-24T08:30,2026-06-24T16:00,final,Synthetic demo result
+LAB-00692,MRN1326286,TSH,TSH,1.0,mIU/L,0.4,4.0,2026-09-24T15:30,2026-09-24T16:00,final,Synthetic demo result
+LAB-00693,MRN1326286,Triglycerides,TG,0.7,mmol/L,0.0,1.5,2026-05-27T15:30,2026-05-27T16:00,final,Synthetic demo result
+LAB-00694,MRN1326286,HDL cholesterol,HDL,1.5,mmol/L,1.0,2.0,2026-07-12T13:30,2026-07-12T16:00,final,Synthetic demo result
+LAB-00695,MRN1326286,LDL cholesterol,LDL,0.3,mmol/L,0.0,3.0,2026-06-14T11:00,2026-06-14T16:00,final,Synthetic demo result
+LAB-00696,MRN1326286,Sodium,NA,135.5,mmol/L,135,145,2026-07-24T11:30,2026-07-24T16:00,final,Synthetic demo result
+LAB-00697,MRN7897906,Creatinine,CRE,68.3,umol/L,45,90,2026-04-18T10:15,2026-04-18T16:00,final,Synthetic demo result
+LAB-00698,MRN7897906,Sodium,NA,139.5,mmol/L,135,145,2026-09-17T12:00,2026-09-17T16:00,final,Synthetic demo result
+LAB-00699,MRN7897906,HbA1c,HBA1C,4.5,%,4.0,5.6,2026-11-15T10:45,2026-11-15T16:00,final,Synthetic demo result
+LAB-00700,MRN7897906,HDL cholesterol,HDL,1.8,mmol/L,1.0,2.0,2026-05-10T13:00,2026-05-10T16:00,final,Synthetic demo result
+LAB-00701,MRN7897906,Vitamin D,VITD,98.9,nmol/L,75,250,2026-07-07T09:45,2026-07-07T16:00,final,Synthetic demo result
+LAB-00702,MRN7897906,White cell count,WBC,10.4,10^9/L,4.0,11.0,2026-09-12T12:30,2026-09-12T16:00,final,Synthetic demo result
+LAB-00703,MRN7897906,Potassium,K,5.0,mmol/L,3.5,5.0,2026-05-09T10:15,2026-05-09T16:00,final,Synthetic demo result
+LAB-00704,MRN7897906,TSH,TSH,3.8,mIU/L,0.4,4.0,2026-12-28T15:45,2026-12-28T16:00,final,Synthetic demo result
+LAB-00705,MRN8633274,Sodium,NA,138.3,mmol/L,135,145,2026-08-21T15:45,2026-08-21T16:00,final,Synthetic demo result
+LAB-00706,MRN8633274,Platelets,PLT,124.9,10^9/L,150,400,2026-09-04T12:30,2026-09-04T16:00,final,Synthetic demo result
+LAB-00707,MRN8633274,HDL cholesterol,HDL,1.2,mmol/L,1.0,2.0,2026-08-21T13:30,2026-08-21T16:00,final,Synthetic demo result
+LAB-00708,MRN8633274,Potassium,K,4.8,mmol/L,3.5,5.0,2026-04-23T12:00,2026-04-23T16:00,final,Synthetic demo result
+LAB-00709,MRN8633274,White cell count,WBC,6.8,10^9/L,4.0,11.0,2026-09-07T14:00,2026-09-07T16:00,final,Synthetic demo result
+LAB-00710,MRN8633274,LDL cholesterol,LDL,0.6,mmol/L,0.0,3.0,2026-03-16T09:15,2026-03-16T16:00,final,Synthetic demo result
+LAB-00711,MRN8633274,Total cholesterol,CHOL,4.4,mmol/L,0.0,5.0,2026-08-13T14:45,2026-08-13T16:00,final,Synthetic demo result
+LAB-00712,MRN8633274,Creatinine,CRE,96.4,umol/L,60,110,2026-09-05T13:15,2026-09-05T16:00,final,Synthetic demo result
+LAB-00713,MRN8118693,HbA1c,HBA1C,5.3,%,4.0,5.6,2026-02-20T15:45,2026-02-20T16:00,final,Synthetic demo result
+LAB-00714,MRN8118693,Creatinine,CRE,83.6,umol/L,60,110,2026-01-01T12:30,2026-01-01T16:00,final,Synthetic demo result
+LAB-00715,MRN8118693,Sodium,NA,146.2,mmol/L,135,145,2026-10-06T12:15,2026-10-06T16:00,final,Synthetic demo result
+LAB-00716,MRN8118693,Total cholesterol,CHOL,3.3,mmol/L,0.0,5.0,2026-02-21T10:45,2026-02-21T16:00,final,Synthetic demo result
+LAB-00717,MRN8118693,Vitamin D,VITD,89.6,nmol/L,75,250,2026-03-09T10:45,2026-03-09T16:00,final,Synthetic demo result
+LAB-00718,MRN8118693,Platelets,PLT,444.2,10^9/L,150,400,2026-07-24T14:45,2026-07-24T16:00,final,Synthetic demo result
+LAB-00719,MRN8118693,HDL cholesterol,HDL,2.4,mmol/L,1.0,2.0,2026-02-16T08:30,2026-02-16T16:00,final,Synthetic demo result
+LAB-00720,MRN8118693,LDL cholesterol,LDL,2.3,mmol/L,0.0,3.0,2026-12-17T14:30,2026-12-17T16:00,final,Synthetic demo result
+LAB-00721,MRN8261861,White cell count,WBC,7.8,10^9/L,4.0,11.0,2026-05-09T14:30,2026-05-09T16:00,final,Synthetic demo result
+LAB-00722,MRN8261861,Creatinine,CRE,72.2,umol/L,45,90,2026-12-27T12:00,2026-12-27T16:00,final,Synthetic demo result
+LAB-00723,MRN8261861,TSH,TSH,3.5,mIU/L,0.4,4.0,2026-10-12T09:00,2026-10-12T16:00,final,Synthetic demo result
+LAB-00724,MRN8261861,HbA1c,HBA1C,4.5,%,4.0,5.6,2026-08-12T11:00,2026-08-12T16:00,final,Synthetic demo result
+LAB-00725,MRN8261861,Platelets,PLT,361.6,10^9/L,150,400,2026-09-11T12:00,2026-09-11T16:00,final,Synthetic demo result
+LAB-00726,MRN8261861,Potassium,K,4.5,mmol/L,3.5,5.0,2026-05-05T10:00,2026-05-05T16:00,final,Synthetic demo result
+LAB-00727,MRN8261861,HDL cholesterol,HDL,1.8,mmol/L,1.0,2.0,2026-06-05T12:45,2026-06-05T16:00,final,Synthetic demo result
+LAB-00728,MRN8261861,Sodium,NA,143.7,mmol/L,135,145,2026-11-28T11:45,2026-11-28T16:00,final,Synthetic demo result
+LAB-00729,MRN1470093,Sodium,NA,140.5,mmol/L,135,145,2026-02-23T09:45,2026-02-23T16:00,final,Synthetic demo result
+LAB-00730,MRN1470093,Triglycerides,TG,0.8,mmol/L,0.0,1.5,2026-04-13T15:15,2026-04-13T16:00,final,Synthetic demo result
+LAB-00731,MRN1470093,TSH,TSH,4.0,mIU/L,0.4,4.0,2026-03-14T09:00,2026-03-14T16:00,final,Synthetic demo result
+LAB-00732,MRN1470093,Potassium,K,5.1,mmol/L,3.5,5.0,2026-06-01T12:45,2026-06-01T16:00,final,Synthetic demo result
+LAB-00733,MRN1470093,Hemoglobin,HGB,13.6,g/dL,13.5,17.5,2026-10-21T10:00,2026-10-21T16:00,final,Synthetic demo result
+LAB-00734,MRN1470093,HbA1c,HBA1C,4.5,%,4.0,5.6,2026-02-22T11:00,2026-02-22T16:00,final,Synthetic demo result
+LAB-00735,MRN1470093,Total cholesterol,CHOL,4.0,mmol/L,0.0,5.0,2026-01-01T15:45,2026-01-01T16:00,final,Synthetic demo result
+LAB-00736,MRN1470093,Platelets,PLT,391.0,10^9/L,150,400,2026-07-06T14:45,2026-07-06T16:00,final,Synthetic demo result
+LAB-00737,MRN6449429,Vitamin D,VITD,139.5,nmol/L,75,250,2026-02-23T09:15,2026-02-23T16:00,final,Synthetic demo result
+LAB-00738,MRN6449429,LDL cholesterol,LDL,2.1,mmol/L,0.0,3.0,2026-04-21T13:00,2026-04-21T16:00,final,Synthetic demo result
+LAB-00739,MRN6449429,White cell count,WBC,11.8,10^9/L,4.0,11.0,2026-09-03T12:15,2026-09-03T16:00,final,Synthetic demo result
+LAB-00740,MRN6449429,HbA1c,HBA1C,5.4,%,4.0,5.6,2026-06-07T15:30,2026-06-07T16:00,final,Synthetic demo result
+LAB-00741,MRN6449429,Potassium,K,3.5,mmol/L,3.5,5.0,2026-04-12T15:00,2026-04-12T16:00,final,Synthetic demo result
+LAB-00742,MRN6449429,Platelets,PLT,232.4,10^9/L,150,400,2026-03-03T09:00,2026-03-03T16:00,final,Synthetic demo result
+LAB-00743,MRN6449429,Triglycerides,TG,0.1,mmol/L,0.0,1.5,2026-10-14T08:15,2026-10-14T16:00,final,Synthetic demo result
+LAB-00744,MRN6449429,TSH,TSH,1.9,mIU/L,0.4,4.0,2026-02-14T10:15,2026-02-14T16:00,final,Synthetic demo result
+LAB-00745,MRN1018404,HDL cholesterol,HDL,1.8,mmol/L,1.0,2.0,2026-12-14T10:00,2026-12-14T16:00,final,Synthetic demo result
+LAB-00746,MRN1018404,Hemoglobin,HGB,14.9,g/dL,11.5,15.5,2026-08-12T10:15,2026-08-12T16:00,final,Synthetic demo result
+LAB-00747,MRN1018404,White cell count,WBC,6.7,10^9/L,4.0,11.0,2026-12-27T13:30,2026-12-27T16:00,final,Synthetic demo result
+LAB-00748,MRN1018404,HbA1c,HBA1C,4.2,%,4.0,5.6,2026-06-26T15:00,2026-06-26T16:00,final,Synthetic demo result
+LAB-00749,MRN1018404,Sodium,NA,135.9,mmol/L,135,145,2026-12-18T15:00,2026-12-18T16:00,final,Synthetic demo result
+LAB-00750,MRN1018404,Platelets,PLT,355.7,10^9/L,150,400,2026-07-27T12:45,2026-07-27T16:00,final,Synthetic demo result
+LAB-00751,MRN1018404,LDL cholesterol,LDL,4.4,mmol/L,0.0,3.0,2026-11-08T10:45,2026-11-08T16:00,final,Synthetic demo result
+LAB-00752,MRN1018404,TSH,TSH,0.0,mIU/L,0.4,4.0,2026-02-15T13:00,2026-02-15T16:00,final,Synthetic demo result
+LAB-00753,MRN7098094,Creatinine,CRE,73.1,umol/L,60,110,2026-12-21T09:45,2026-12-21T16:00,final,Synthetic demo result
+LAB-00754,MRN7098094,White cell count,WBC,9.2,10^9/L,4.0,11.0,2026-12-27T11:45,2026-12-27T16:00,final,Synthetic demo result
+LAB-00755,MRN7098094,HbA1c,HBA1C,4.6,%,4.0,5.6,2026-02-01T12:45,2026-02-01T16:00,final,Synthetic demo result
+LAB-00756,MRN7098094,Sodium,NA,138.7,mmol/L,135,145,2026-09-14T12:00,2026-09-14T16:00,final,Synthetic demo result
+LAB-00757,MRN7098094,TSH,TSH,0.5,mIU/L,0.4,4.0,2026-02-28T11:30,2026-02-28T16:00,final,Synthetic demo result
+LAB-00758,MRN7098094,Platelets,PLT,151.2,10^9/L,150,400,2026-01-03T12:15,2026-01-03T16:00,final,Synthetic demo result
+LAB-00759,MRN7098094,HDL cholesterol,HDL,1.6,mmol/L,1.0,2.0,2026-01-22T15:00,2026-01-22T16:00,final,Synthetic demo result
+LAB-00760,MRN7098094,Potassium,K,4.9,mmol/L,3.5,5.0,2026-06-12T09:45,2026-06-12T16:00,final,Synthetic demo result
+LAB-00761,MRN1356774,Platelets,PLT,331.3,10^9/L,150,400,2026-09-08T08:00,2026-09-08T16:00,final,Synthetic demo result
+LAB-00762,MRN1356774,Potassium,K,3.5,mmol/L,3.5,5.0,2026-03-22T14:45,2026-03-22T16:00,final,Synthetic demo result
+LAB-00763,MRN1356774,Total cholesterol,CHOL,4.9,mmol/L,0.0,5.0,2026-12-12T13:30,2026-12-12T16:00,final,Synthetic demo result
+LAB-00764,MRN1356774,Hemoglobin,HGB,14.7,g/dL,13.5,17.5,2026-05-04T13:00,2026-05-04T16:00,final,Synthetic demo result
+LAB-00765,MRN1356774,HDL cholesterol,HDL,1.7,mmol/L,1.0,2.0,2026-12-09T13:15,2026-12-09T16:00,final,Synthetic demo result
+LAB-00766,MRN1356774,TSH,TSH,2.3,mIU/L,0.4,4.0,2026-09-02T13:45,2026-09-02T16:00,final,Synthetic demo result
+LAB-00767,MRN1356774,Sodium,NA,143.6,mmol/L,135,145,2026-02-10T13:15,2026-02-10T16:00,final,Synthetic demo result
+LAB-00768,MRN1356774,HbA1c,HBA1C,4.4,%,4.0,5.6,2026-09-18T09:45,2026-09-18T16:00,final,Synthetic demo result
+LAB-00769,MRN4405568,LDL cholesterol,LDL,1.6,mmol/L,0.0,3.0,2026-05-24T13:00,2026-05-24T16:00,final,Synthetic demo result
+LAB-00770,MRN4405568,Creatinine,CRE,102.3,umol/L,60,110,2026-09-02T12:00,2026-09-02T16:00,final,Synthetic demo result
+LAB-00771,MRN4405568,Platelets,PLT,161.6,10^9/L,150,400,2026-05-12T12:45,2026-05-12T16:00,final,Synthetic demo result
+LAB-00772,MRN4405568,HDL cholesterol,HDL,1.7,mmol/L,1.0,2.0,2026-07-23T14:45,2026-07-23T16:00,final,Synthetic demo result
+LAB-00773,MRN4405568,HbA1c,HBA1C,3.3,%,4.0,5.6,2026-11-19T11:15,2026-11-19T16:00,final,Synthetic demo result
+LAB-00774,MRN4405568,Vitamin D,VITD,52.4,nmol/L,75,250,2026-01-22T13:30,2026-01-22T16:00,final,Synthetic demo result
+LAB-00775,MRN4405568,Potassium,K,4.1,mmol/L,3.5,5.0,2026-11-13T10:45,2026-11-13T16:00,final,Synthetic demo result
+LAB-00776,MRN4405568,Triglycerides,TG,1.1,mmol/L,0.0,1.5,2026-01-03T13:30,2026-01-03T16:00,final,Synthetic demo result
+LAB-00777,MRN9412301,Potassium,K,4.0,mmol/L,3.5,5.0,2026-05-21T11:30,2026-05-21T16:00,final,Synthetic demo result
+LAB-00778,MRN9412301,Triglycerides,TG,1.2,mmol/L,0.0,1.5,2026-07-26T08:45,2026-07-26T16:00,final,Synthetic demo result
+LAB-00779,MRN9412301,TSH,TSH,0.5,mIU/L,0.4,4.0,2026-03-23T12:15,2026-03-23T16:00,final,Synthetic demo result
+LAB-00780,MRN9412301,Total cholesterol,CHOL,1.8,mmol/L,0.0,5.0,2026-07-02T13:15,2026-07-02T16:00,final,Synthetic demo result
+LAB-00781,MRN9412301,Vitamin D,VITD,216.6,nmol/L,75,250,2026-12-04T14:30,2026-12-04T16:00,final,Synthetic demo result
+LAB-00782,MRN9412301,HDL cholesterol,HDL,1.3,mmol/L,1.0,2.0,2026-01-16T11:00,2026-01-16T16:00,final,Synthetic demo result
+LAB-00783,MRN9412301,HbA1c,HBA1C,4.3,%,4.0,5.6,2026-09-07T12:45,2026-09-07T16:00,final,Synthetic demo result
+LAB-00784,MRN9412301,LDL cholesterol,LDL,0.8,mmol/L,0.0,3.0,2026-11-27T10:00,2026-11-27T16:00,final,Synthetic demo result
+LAB-00785,MRN8751084,LDL cholesterol,LDL,2.4,mmol/L,0.0,3.0,2026-08-20T08:30,2026-08-20T16:00,final,Synthetic demo result
+LAB-00786,MRN8751084,Total cholesterol,CHOL,3.6,mmol/L,0.0,5.0,2026-04-04T14:30,2026-04-04T16:00,final,Synthetic demo result
+LAB-00787,MRN8751084,Creatinine,CRE,77.7,umol/L,60,110,2026-09-16T13:45,2026-09-16T16:00,final,Synthetic demo result
+LAB-00788,MRN8751084,TSH,TSH,0.0,mIU/L,0.4,4.0,2026-03-16T13:15,2026-03-16T16:00,final,Synthetic demo result
+LAB-00789,MRN8751084,HDL cholesterol,HDL,1.4,mmol/L,1.0,2.0,2026-12-13T08:45,2026-12-13T16:00,final,Synthetic demo result
+LAB-00790,MRN8751084,Vitamin D,VITD,116.4,nmol/L,75,250,2026-02-16T11:00,2026-02-16T16:00,final,Synthetic demo result
+LAB-00791,MRN8751084,Sodium,NA,149.7,mmol/L,135,145,2026-02-07T13:30,2026-02-07T16:00,final,Synthetic demo result
+LAB-00792,MRN8751084,White cell count,WBC,3.0,10^9/L,4.0,11.0,2026-10-10T14:00,2026-10-10T16:00,final,Synthetic demo result
+LAB-00793,MRN7744689,LDL cholesterol,LDL,0.4,mmol/L,0.0,3.0,2026-05-28T10:30,2026-05-28T16:00,final,Synthetic demo result
+LAB-00794,MRN7744689,Total cholesterol,CHOL,1.6,mmol/L,0.0,5.0,2026-07-20T10:30,2026-07-20T16:00,final,Synthetic demo result
+LAB-00795,MRN7744689,HbA1c,HBA1C,5.2,%,4.0,5.6,2026-09-26T12:45,2026-09-26T16:00,final,Synthetic demo result
+LAB-00796,MRN7744689,Hemoglobin,HGB,12.8,g/dL,11.5,15.5,2026-06-14T13:30,2026-06-14T16:00,final,Synthetic demo result
+LAB-00797,MRN7744689,Vitamin D,VITD,269.8,nmol/L,75,250,2026-11-15T09:15,2026-11-15T16:00,final,Synthetic demo result
+LAB-00798,MRN7744689,HDL cholesterol,HDL,0.7,mmol/L,1.0,2.0,2026-08-26T11:15,2026-08-26T16:00,final,Synthetic demo result
+LAB-00799,MRN7744689,Sodium,NA,142.3,mmol/L,135,145,2026-01-15T08:45,2026-01-15T16:00,final,Synthetic demo result
+LAB-00800,MRN7744689,TSH,TSH,0.0,mIU/L,0.4,4.0,2026-12-22T10:30,2026-12-22T16:00,final,Synthetic demo result
+LAB-00801,MRN3612742,HbA1c,HBA1C,5.3,%,4.0,5.6,2026-11-08T12:00,2026-11-08T16:00,final,Synthetic demo result
+LAB-00802,MRN3612742,HDL cholesterol,HDL,1.7,mmol/L,1.0,2.0,2026-10-27T12:15,2026-10-27T16:00,final,Synthetic demo result
+LAB-00803,MRN3612742,Platelets,PLT,226.0,10^9/L,150,400,2026-05-13T13:00,2026-05-13T16:00,final,Synthetic demo result
+LAB-00804,MRN3612742,Hemoglobin,HGB,15.4,g/dL,11.5,15.5,2026-01-09T15:30,2026-01-09T16:00,final,Synthetic demo result
+LAB-00805,MRN3612742,White cell count,WBC,8.4,10^9/L,4.0,11.0,2026-09-16T13:00,2026-09-16T16:00,final,Synthetic demo result
+LAB-00806,MRN3612742,Sodium,NA,139.5,mmol/L,135,145,2026-10-12T09:30,2026-10-12T16:00,final,Synthetic demo result
+LAB-00807,MRN3612742,LDL cholesterol,LDL,0.7,mmol/L,0.0,3.0,2026-09-26T13:45,2026-09-26T16:00,final,Synthetic demo result
+LAB-00808,MRN3612742,TSH,TSH,1.6,mIU/L,0.4,4.0,2026-06-24T13:45,2026-06-24T16:00,final,Synthetic demo result
+LAB-00809,MRN9632672,Platelets,PLT,370.3,10^9/L,150,400,2026-08-02T09:00,2026-08-02T16:00,final,Synthetic demo result
+LAB-00810,MRN9632672,Vitamin D,VITD,159.2,nmol/L,75,250,2026-02-05T10:00,2026-02-05T16:00,final,Synthetic demo result
+LAB-00811,MRN9632672,HbA1c,HBA1C,5.2,%,4.0,5.6,2026-09-02T15:45,2026-09-02T16:00,final,Synthetic demo result
+LAB-00812,MRN9632672,Total cholesterol,CHOL,3.7,mmol/L,0.0,5.0,2026-02-05T11:30,2026-02-05T16:00,final,Synthetic demo result
+LAB-00813,MRN9632672,LDL cholesterol,LDL,1.8,mmol/L,0.0,3.0,2026-11-05T09:30,2026-11-05T16:00,final,Synthetic demo result
+LAB-00814,MRN9632672,Sodium,NA,144.2,mmol/L,135,145,2026-09-05T11:00,2026-09-05T16:00,final,Synthetic demo result
+LAB-00815,MRN9632672,Hemoglobin,HGB,14.9,g/dL,11.5,15.5,2026-01-15T11:45,2026-01-15T16:00,final,Synthetic demo result
+LAB-00816,MRN9632672,Creatinine,CRE,65.0,umol/L,45,90,2026-10-10T15:00,2026-10-10T16:00,final,Synthetic demo result
+LAB-00817,MRN7060774,Potassium,K,4.4,mmol/L,3.5,5.0,2026-05-05T13:15,2026-05-05T16:00,final,Synthetic demo result
+LAB-00818,MRN7060774,Vitamin D,VITD,154.0,nmol/L,75,250,2026-11-25T12:30,2026-11-25T16:00,final,Synthetic demo result
+LAB-00819,MRN7060774,Creatinine,CRE,99.5,umol/L,60,110,2026-10-17T13:30,2026-10-17T16:00,final,Synthetic demo result
+LAB-00820,MRN7060774,Sodium,NA,148.9,mmol/L,135,145,2026-06-10T15:45,2026-06-10T16:00,final,Synthetic demo result
+LAB-00821,MRN7060774,Hemoglobin,HGB,15.1,g/dL,13.5,17.5,2026-04-13T15:45,2026-04-13T16:00,final,Synthetic demo result
+LAB-00822,MRN7060774,White cell count,WBC,9.4,10^9/L,4.0,11.0,2026-04-18T13:00,2026-04-18T16:00,final,Synthetic demo result
+LAB-00823,MRN7060774,HDL cholesterol,HDL,1.6,mmol/L,1.0,2.0,2026-04-07T13:15,2026-04-07T16:00,final,Synthetic demo result
+LAB-00824,MRN7060774,LDL cholesterol,LDL,2.9,mmol/L,0.0,3.0,2026-10-13T11:45,2026-10-13T16:00,final,Synthetic demo result
+LAB-00825,MRN2050928,Total cholesterol,CHOL,4.4,mmol/L,0.0,5.0,2026-10-27T11:45,2026-10-27T16:00,final,Synthetic demo result
+LAB-00826,MRN2050928,White cell count,WBC,5.9,10^9/L,4.0,11.0,2026-07-27T13:00,2026-07-27T16:00,final,Synthetic demo result
+LAB-00827,MRN2050928,Hemoglobin,HGB,13.1,g/dL,11.5,15.5,2026-09-19T11:15,2026-09-19T16:00,final,Synthetic demo result
+LAB-00828,MRN2050928,HbA1c,HBA1C,4.3,%,4.0,5.6,2026-11-05T09:45,2026-11-05T16:00,final,Synthetic demo result
+LAB-00829,MRN2050928,Platelets,PLT,366.5,10^9/L,150,400,2026-01-23T08:15,2026-01-23T16:00,final,Synthetic demo result
+LAB-00830,MRN2050928,Creatinine,CRE,74.6,umol/L,45,90,2026-11-19T08:00,2026-11-19T16:00,final,Synthetic demo result
+LAB-00831,MRN2050928,LDL cholesterol,LDL,2.5,mmol/L,0.0,3.0,2026-08-08T10:15,2026-08-08T16:00,final,Synthetic demo result
+LAB-00832,MRN2050928,Triglycerides,TG,0.4,mmol/L,0.0,1.5,2026-07-22T15:00,2026-07-22T16:00,final,Synthetic demo result
+LAB-00833,MRN5956362,White cell count,WBC,9.2,10^9/L,4.0,11.0,2026-06-07T09:00,2026-06-07T16:00,final,Synthetic demo result
+LAB-00834,MRN5956362,Creatinine,CRE,93.4,umol/L,60,110,2026-02-13T10:30,2026-02-13T16:00,final,Synthetic demo result
+LAB-00835,MRN5956362,HbA1c,HBA1C,6.5,%,4.0,5.6,2026-09-24T09:15,2026-09-24T16:00,final,Synthetic demo result
+LAB-00836,MRN5956362,Triglycerides,TG,1.1,mmol/L,0.0,1.5,2026-03-15T10:15,2026-03-15T16:00,final,Synthetic demo result
+LAB-00837,MRN5956362,HDL cholesterol,HDL,1.2,mmol/L,1.0,2.0,2026-12-07T13:00,2026-12-07T16:00,final,Synthetic demo result
+LAB-00838,MRN5956362,Platelets,PLT,361.6,10^9/L,150,400,2026-03-04T12:00,2026-03-04T16:00,final,Synthetic demo result
+LAB-00839,MRN5956362,Potassium,K,5.5,mmol/L,3.5,5.0,2026-04-07T15:15,2026-04-07T16:00,final,Synthetic demo result
+LAB-00840,MRN5956362,Vitamin D,VITD,48.7,nmol/L,75,250,2026-06-09T11:45,2026-06-09T16:00,final,Synthetic demo result
+LAB-00841,MRN8240283,Creatinine,CRE,68.8,umol/L,60,110,2026-05-24T08:00,2026-05-24T16:00,final,Synthetic demo result
+LAB-00842,MRN8240283,Platelets,PLT,325.8,10^9/L,150,400,2026-01-06T08:45,2026-01-06T16:00,final,Synthetic demo result
+LAB-00843,MRN8240283,Vitamin D,VITD,184.3,nmol/L,75,250,2026-11-17T14:45,2026-11-17T16:00,final,Synthetic demo result
+LAB-00844,MRN8240283,Hemoglobin,HGB,18.8,g/dL,13.5,17.5,2026-04-15T14:30,2026-04-15T16:00,final,Synthetic demo result
+LAB-00845,MRN8240283,Potassium,K,4.2,mmol/L,3.5,5.0,2026-10-16T09:30,2026-10-16T16:00,final,Synthetic demo result
+LAB-00846,MRN8240283,White cell count,WBC,5.2,10^9/L,4.0,11.0,2026-07-14T13:00,2026-07-14T16:00,final,Synthetic demo result
+LAB-00847,MRN8240283,HDL cholesterol,HDL,0.9,mmol/L,1.0,2.0,2026-11-10T14:30,2026-11-10T16:00,final,Synthetic demo result
+LAB-00848,MRN8240283,Total cholesterol,CHOL,2.2,mmol/L,0.0,5.0,2026-07-27T13:15,2026-07-27T16:00,final,Synthetic demo result
+LAB-00849,MRN1157510,Potassium,K,3.9,mmol/L,3.5,5.0,2026-03-11T11:00,2026-03-11T16:00,final,Synthetic demo result
+LAB-00850,MRN1157510,Total cholesterol,CHOL,3.4,mmol/L,0.0,5.0,2026-01-03T10:00,2026-01-03T16:00,final,Synthetic demo result
+LAB-00851,MRN1157510,Creatinine,CRE,35.0,umol/L,45,90,2026-07-17T12:15,2026-07-17T16:00,final,Synthetic demo result
+LAB-00852,MRN1157510,White cell count,WBC,7.6,10^9/L,4.0,11.0,2026-01-28T14:15,2026-01-28T16:00,final,Synthetic demo result
+LAB-00853,MRN1157510,TSH,TSH,3.1,mIU/L,0.4,4.0,2026-03-21T09:00,2026-03-21T16:00,final,Synthetic demo result
+LAB-00854,MRN1157510,Triglycerides,TG,1.0,mmol/L,0.0,1.5,2026-03-08T10:00,2026-03-08T16:00,final,Synthetic demo result
+LAB-00855,MRN1157510,Sodium,NA,142.7,mmol/L,135,145,2026-11-13T14:30,2026-11-13T16:00,final,Synthetic demo result
+LAB-00856,MRN1157510,HDL cholesterol,HDL,1.2,mmol/L,1.0,2.0,2026-09-13T15:30,2026-09-13T16:00,final,Synthetic demo result
+LAB-00857,MRN8476427,Sodium,NA,144.7,mmol/L,135,145,2026-01-12T15:00,2026-01-12T16:00,final,Synthetic demo result
+LAB-00858,MRN8476427,Creatinine,CRE,83.8,umol/L,45,90,2026-08-17T08:30,2026-08-17T16:00,final,Synthetic demo result
+LAB-00859,MRN8476427,Total cholesterol,CHOL,4.8,mmol/L,0.0,5.0,2026-11-02T08:45,2026-11-02T16:00,final,Synthetic demo result
+LAB-00860,MRN8476427,Triglycerides,TG,1.2,mmol/L,0.0,1.5,2026-01-26T12:30,2026-01-26T16:00,final,Synthetic demo result
+LAB-00861,MRN8476427,Potassium,K,3.5,mmol/L,3.5,5.0,2026-12-06T11:30,2026-12-06T16:00,final,Synthetic demo result
+LAB-00862,MRN8476427,TSH,TSH,1.4,mIU/L,0.4,4.0,2026-10-02T12:15,2026-10-02T16:00,final,Synthetic demo result
+LAB-00863,MRN8476427,White cell count,WBC,9.0,10^9/L,4.0,11.0,2026-01-07T12:00,2026-01-07T16:00,final,Synthetic demo result
+LAB-00864,MRN8476427,HDL cholesterol,HDL,2.5,mmol/L,1.0,2.0,2026-12-03T09:30,2026-12-03T16:00,final,Synthetic demo result
+LAB-00865,MRN8780095,HbA1c,HBA1C,5.4,%,4.0,5.6,2026-09-22T08:00,2026-09-22T16:00,final,Synthetic demo result
+LAB-00866,MRN8780095,Triglycerides,TG,0.6,mmol/L,0.0,1.5,2026-12-10T12:15,2026-12-10T16:00,final,Synthetic demo result
+LAB-00867,MRN8780095,Vitamin D,VITD,91.9,nmol/L,75,250,2026-07-08T11:15,2026-07-08T16:00,final,Synthetic demo result
+LAB-00868,MRN8780095,Total cholesterol,CHOL,3.6,mmol/L,0.0,5.0,2026-08-04T13:45,2026-08-04T16:00,final,Synthetic demo result
+LAB-00869,MRN8780095,Platelets,PLT,242.6,10^9/L,150,400,2026-04-12T11:45,2026-04-12T16:00,final,Synthetic demo result
+LAB-00870,MRN8780095,TSH,TSH,2.1,mIU/L,0.4,4.0,2026-10-15T14:00,2026-10-15T16:00,final,Synthetic demo result
+LAB-00871,MRN8780095,Creatinine,CRE,64.0,umol/L,60,110,2026-07-15T08:00,2026-07-15T16:00,final,Synthetic demo result
+LAB-00872,MRN8780095,LDL cholesterol,LDL,1.1,mmol/L,0.0,3.0,2026-07-26T10:00,2026-07-26T16:00,final,Synthetic demo result
+LAB-00873,MRN6911861,LDL cholesterol,LDL,3.5,mmol/L,0.0,3.0,2026-10-19T10:00,2026-10-19T16:00,final,Synthetic demo result
+LAB-00874,MRN6911861,Triglycerides,TG,0.7,mmol/L,0.0,1.5,2026-05-16T08:45,2026-05-16T16:00,final,Synthetic demo result
+LAB-00875,MRN6911861,TSH,TSH,3.0,mIU/L,0.4,4.0,2026-06-16T10:15,2026-06-16T16:00,final,Synthetic demo result
+LAB-00876,MRN6911861,Creatinine,CRE,94.9,umol/L,60,110,2026-01-18T12:00,2026-01-18T16:00,final,Synthetic demo result
+LAB-00877,MRN6911861,HbA1c,HBA1C,5.5,%,4.0,5.6,2026-01-06T15:45,2026-01-06T16:00,final,Synthetic demo result
+LAB-00878,MRN6911861,Potassium,K,3.6,mmol/L,3.5,5.0,2026-08-27T08:30,2026-08-27T16:00,final,Synthetic demo result
+LAB-00879,MRN6911861,Hemoglobin,HGB,13.5,g/dL,13.5,17.5,2026-08-05T15:00,2026-08-05T16:00,final,Synthetic demo result
+LAB-00880,MRN6911861,HDL cholesterol,HDL,1.7,mmol/L,1.0,2.0,2026-12-12T15:15,2026-12-12T16:00,final,Synthetic demo result
+LAB-00881,MRN7639298,Hemoglobin,HGB,15.1,g/dL,11.5,15.5,2026-12-17T11:45,2026-12-17T16:00,final,Synthetic demo result
+LAB-00882,MRN7639298,Sodium,NA,146.2,mmol/L,135,145,2026-05-26T08:15,2026-05-26T16:00,final,Synthetic demo result
+LAB-00883,MRN7639298,Vitamin D,VITD,142.7,nmol/L,75,250,2026-04-22T08:45,2026-04-22T16:00,final,Synthetic demo result
+LAB-00884,MRN7639298,HDL cholesterol,HDL,1.5,mmol/L,1.0,2.0,2026-06-17T09:15,2026-06-17T16:00,final,Synthetic demo result
+LAB-00885,MRN7639298,Triglycerides,TG,0.3,mmol/L,0.0,1.5,2026-11-12T09:30,2026-11-12T16:00,final,Synthetic demo result
+LAB-00886,MRN7639298,TSH,TSH,5.5,mIU/L,0.4,4.0,2026-01-20T10:15,2026-01-20T16:00,final,Synthetic demo result
+LAB-00887,MRN7639298,HbA1c,HBA1C,4.9,%,4.0,5.6,2026-11-09T08:45,2026-11-09T16:00,final,Synthetic demo result
+LAB-00888,MRN7639298,LDL cholesterol,LDL,2.2,mmol/L,0.0,3.0,2026-09-20T12:30,2026-09-20T16:00,final,Synthetic demo result
+LAB-00889,MRN5636145,Potassium,K,4.2,mmol/L,3.5,5.0,2026-09-11T13:00,2026-09-11T16:00,final,Synthetic demo result
+LAB-00890,MRN5636145,HDL cholesterol,HDL,0.5,mmol/L,1.0,2.0,2026-09-25T12:30,2026-09-25T16:00,final,Synthetic demo result
+LAB-00891,MRN5636145,LDL cholesterol,LDL,1.4,mmol/L,0.0,3.0,2026-11-01T08:30,2026-11-01T16:00,final,Synthetic demo result
+LAB-00892,MRN5636145,Vitamin D,VITD,234.9,nmol/L,75,250,2026-08-19T09:00,2026-08-19T16:00,final,Synthetic demo result
+LAB-00893,MRN5636145,Triglycerides,TG,1.1,mmol/L,0.0,1.5,2026-09-20T10:30,2026-09-20T16:00,final,Synthetic demo result
+LAB-00894,MRN5636145,Creatinine,CRE,92.1,umol/L,60,110,2026-03-13T15:45,2026-03-13T16:00,final,Synthetic demo result
+LAB-00895,MRN5636145,HbA1c,HBA1C,5.1,%,4.0,5.6,2026-02-27T14:45,2026-02-27T16:00,final,Synthetic demo result
+LAB-00896,MRN5636145,Sodium,NA,136.8,mmol/L,135,145,2026-09-19T13:30,2026-09-19T16:00,final,Synthetic demo result
+LAB-00897,MRN1734291,Triglycerides,TG,1.4,mmol/L,0.0,1.5,2026-06-01T11:00,2026-06-01T16:00,final,Synthetic demo result
+LAB-00898,MRN1734291,LDL cholesterol,LDL,2.8,mmol/L,0.0,3.0,2026-10-10T10:30,2026-10-10T16:00,final,Synthetic demo result
+LAB-00899,MRN1734291,Sodium,NA,135.3,mmol/L,135,145,2026-01-16T12:30,2026-01-16T16:00,final,Synthetic demo result
+LAB-00900,MRN1734291,Total cholesterol,CHOL,4.6,mmol/L,0.0,5.0,2026-08-17T08:45,2026-08-17T16:00,final,Synthetic demo result
+LAB-00901,MRN1734291,Vitamin D,VITD,93.8,nmol/L,75,250,2026-11-15T12:00,2026-11-15T16:00,final,Synthetic demo result
+LAB-00902,MRN1734291,Potassium,K,4.6,mmol/L,3.5,5.0,2026-07-24T11:00,2026-07-24T16:00,final,Synthetic demo result
+LAB-00903,MRN1734291,HbA1c,HBA1C,5.5,%,4.0,5.6,2026-08-16T11:00,2026-08-16T16:00,final,Synthetic demo result
+LAB-00904,MRN1734291,HDL cholesterol,HDL,1.4,mmol/L,1.0,2.0,2026-09-20T12:00,2026-09-20T16:00,final,Synthetic demo result
+LAB-00905,MRN1176672,Creatinine,CRE,74.5,umol/L,60,110,2026-09-14T09:45,2026-09-14T16:00,final,Synthetic demo result
+LAB-00906,MRN1176672,HDL cholesterol,HDL,1.5,mmol/L,1.0,2.0,2026-07-18T15:30,2026-07-18T16:00,final,Synthetic demo result
+LAB-00907,MRN1176672,Hemoglobin,HGB,15.0,g/dL,13.5,17.5,2026-06-16T08:15,2026-06-16T16:00,final,Synthetic demo result
+LAB-00908,MRN1176672,LDL cholesterol,LDL,2.4,mmol/L,0.0,3.0,2026-08-21T10:30,2026-08-21T16:00,final,Synthetic demo result
+LAB-00909,MRN1176672,Triglycerides,TG,0.8,mmol/L,0.0,1.5,2026-06-25T09:45,2026-06-25T16:00,final,Synthetic demo result
+LAB-00910,MRN1176672,Vitamin D,VITD,63.8,nmol/L,75,250,2026-02-07T13:30,2026-02-07T16:00,final,Synthetic demo result
+LAB-00911,MRN1176672,Platelets,PLT,319.4,10^9/L,150,400,2026-09-27T11:00,2026-09-27T16:00,final,Synthetic demo result
+LAB-00912,MRN1176672,Total cholesterol,CHOL,6.0,mmol/L,0.0,5.0,2026-10-23T15:45,2026-10-23T16:00,final,Synthetic demo result
+LAB-00913,MRN3640295,Sodium,NA,136.2,mmol/L,135,145,2026-02-08T14:30,2026-02-08T16:00,final,Synthetic demo result
+LAB-00914,MRN3640295,Triglycerides,TG,1.0,mmol/L,0.0,1.5,2026-12-28T13:00,2026-12-28T16:00,final,Synthetic demo result
+LAB-00915,MRN3640295,Total cholesterol,CHOL,0.0,mmol/L,0.0,5.0,2026-09-23T15:45,2026-09-23T16:00,final,Synthetic demo result
+LAB-00916,MRN3640295,Platelets,PLT,342.1,10^9/L,150,400,2026-04-09T09:30,2026-04-09T16:00,final,Synthetic demo result
+LAB-00917,MRN3640295,TSH,TSH,2.1,mIU/L,0.4,4.0,2026-02-17T08:30,2026-02-17T16:00,final,Synthetic demo result
+LAB-00918,MRN3640295,Vitamin D,VITD,90.7,nmol/L,75,250,2026-05-25T15:00,2026-05-25T16:00,final,Synthetic demo result
+LAB-00919,MRN3640295,Potassium,K,4.1,mmol/L,3.5,5.0,2026-11-25T11:00,2026-11-25T16:00,final,Synthetic demo result
+LAB-00920,MRN3640295,Hemoglobin,HGB,14.6,g/dL,11.5,15.5,2026-02-08T12:00,2026-02-08T16:00,final,Synthetic demo result
+LAB-00921,MRN2346467,Potassium,K,4.3,mmol/L,3.5,5.0,2026-04-14T12:15,2026-04-14T16:00,final,Synthetic demo result
+LAB-00922,MRN2346467,HbA1c,HBA1C,4.3,%,4.0,5.6,2026-12-13T15:15,2026-12-13T16:00,final,Synthetic demo result
+LAB-00923,MRN2346467,White cell count,WBC,3.0,10^9/L,4.0,11.0,2026-08-15T14:00,2026-08-15T16:00,final,Synthetic demo result
+LAB-00924,MRN2346467,Creatinine,CRE,31.3,umol/L,45,90,2026-12-24T14:00,2026-12-24T16:00,final,Synthetic demo result
+LAB-00925,MRN2346467,Vitamin D,VITD,192.3,nmol/L,75,250,2026-05-06T09:30,2026-05-06T16:00,final,Synthetic demo result
+LAB-00926,MRN2346467,Sodium,NA,138.0,mmol/L,135,145,2026-07-05T12:15,2026-07-05T16:00,final,Synthetic demo result
+LAB-00927,MRN2346467,Total cholesterol,CHOL,4.6,mmol/L,0.0,5.0,2026-07-08T11:45,2026-07-08T16:00,final,Synthetic demo result
+LAB-00928,MRN2346467,Platelets,PLT,242.3,10^9/L,150,400,2026-05-18T10:00,2026-05-18T16:00,final,Synthetic demo result
+LAB-00929,MRN8455195,Total cholesterol,CHOL,0.6,mmol/L,0.0,5.0,2026-08-07T15:30,2026-08-07T16:00,final,Synthetic demo result
+LAB-00930,MRN8455195,HbA1c,HBA1C,4.3,%,4.0,5.6,2026-05-27T11:15,2026-05-27T16:00,final,Synthetic demo result
+LAB-00931,MRN8455195,Vitamin D,VITD,203.8,nmol/L,75,250,2026-12-14T09:30,2026-12-14T16:00,final,Synthetic demo result
+LAB-00932,MRN8455195,HDL cholesterol,HDL,0.9,mmol/L,1.0,2.0,2026-11-05T13:00,2026-11-05T16:00,final,Synthetic demo result
+LAB-00933,MRN8455195,Triglycerides,TG,0.4,mmol/L,0.0,1.5,2026-06-11T09:15,2026-06-11T16:00,final,Synthetic demo result
+LAB-00934,MRN8455195,White cell count,WBC,10.8,10^9/L,4.0,11.0,2026-04-20T15:15,2026-04-20T16:00,final,Synthetic demo result
+LAB-00935,MRN8455195,LDL cholesterol,LDL,2.7,mmol/L,0.0,3.0,2026-06-13T13:45,2026-06-13T16:00,final,Synthetic demo result
+LAB-00936,MRN8455195,Platelets,PLT,161.9,10^9/L,150,400,2026-04-26T12:30,2026-04-26T16:00,final,Synthetic demo result
+LAB-00937,MRN4945142,Vitamin D,VITD,153.4,nmol/L,75,250,2026-05-02T14:00,2026-05-02T16:00,final,Synthetic demo result
+LAB-00938,MRN4945142,Sodium,NA,150.6,mmol/L,135,145,2026-12-11T13:30,2026-12-11T16:00,final,Synthetic demo result
+LAB-00939,MRN4945142,Triglycerides,TG,1.1,mmol/L,0.0,1.5,2026-11-11T08:45,2026-11-11T16:00,final,Synthetic demo result
+LAB-00940,MRN4945142,Potassium,K,3.7,mmol/L,3.5,5.0,2026-09-15T14:45,2026-09-15T16:00,final,Synthetic demo result
+LAB-00941,MRN4945142,Creatinine,CRE,45.0,umol/L,45,90,2026-10-05T13:00,2026-10-05T16:00,final,Synthetic demo result
+LAB-00942,MRN4945142,Hemoglobin,HGB,15.5,g/dL,11.5,15.5,2026-07-04T11:45,2026-07-04T16:00,final,Synthetic demo result
+LAB-00943,MRN4945142,LDL cholesterol,LDL,0.5,mmol/L,0.0,3.0,2026-03-27T12:30,2026-03-27T16:00,final,Synthetic demo result
+LAB-00944,MRN4945142,HbA1c,HBA1C,5.4,%,4.0,5.6,2026-08-17T08:15,2026-08-17T16:00,final,Synthetic demo result
+LAB-00945,MRN7107407,TSH,TSH,1.8,mIU/L,0.4,4.0,2026-11-09T12:30,2026-11-09T16:00,final,Synthetic demo result
+LAB-00946,MRN7107407,Hemoglobin,HGB,15.6,g/dL,13.5,17.5,2026-01-11T10:15,2026-01-11T16:00,final,Synthetic demo result
+LAB-00947,MRN7107407,LDL cholesterol,LDL,1.7,mmol/L,0.0,3.0,2026-08-08T08:15,2026-08-08T16:00,final,Synthetic demo result
+LAB-00948,MRN7107407,HDL cholesterol,HDL,2.3,mmol/L,1.0,2.0,2026-10-04T10:30,2026-10-04T16:00,final,Synthetic demo result
+LAB-00949,MRN7107407,Potassium,K,4.5,mmol/L,3.5,5.0,2026-11-14T08:30,2026-11-14T16:00,final,Synthetic demo result
+LAB-00950,MRN7107407,Sodium,NA,138.7,mmol/L,135,145,2026-05-03T11:15,2026-05-03T16:00,final,Synthetic demo result
+LAB-00951,MRN7107407,Triglycerides,TG,1.2,mmol/L,0.0,1.5,2026-06-11T13:30,2026-06-11T16:00,final,Synthetic demo result
+LAB-00952,MRN7107407,White cell count,WBC,10.5,10^9/L,4.0,11.0,2026-03-06T14:00,2026-03-06T16:00,final,Synthetic demo result
+LAB-00953,MRN9525090,Sodium,NA,139.8,mmol/L,135,145,2026-10-20T08:00,2026-10-20T16:00,final,Synthetic demo result
+LAB-00954,MRN9525090,White cell count,WBC,6.8,10^9/L,4.0,11.0,2026-12-01T14:15,2026-12-01T16:00,final,Synthetic demo result
+LAB-00955,MRN9525090,Potassium,K,4.3,mmol/L,3.5,5.0,2026-02-20T12:30,2026-02-20T16:00,final,Synthetic demo result
+LAB-00956,MRN9525090,Hemoglobin,HGB,14.6,g/dL,11.5,15.5,2026-07-28T12:00,2026-07-28T16:00,final,Synthetic demo result
+LAB-00957,MRN9525090,HbA1c,HBA1C,5.7,%,4.0,5.6,2026-03-21T10:45,2026-03-21T16:00,final,Synthetic demo result
+LAB-00958,MRN9525090,LDL cholesterol,LDL,0.1,mmol/L,0.0,3.0,2026-06-11T12:45,2026-06-11T16:00,final,Synthetic demo result
+LAB-00959,MRN9525090,Total cholesterol,CHOL,1.5,mmol/L,0.0,5.0,2026-12-07T13:45,2026-12-07T16:00,final,Synthetic demo result
+LAB-00960,MRN9525090,HDL cholesterol,HDL,2.6,mmol/L,1.0,2.0,2026-06-21T08:00,2026-06-21T16:00,final,Synthetic demo result
+LAB-00961,MRN8493074,Total cholesterol,CHOL,1.4,mmol/L,0.0,5.0,2026-01-13T09:00,2026-01-13T16:00,final,Synthetic demo result
+LAB-00962,MRN8493074,Platelets,PLT,50.4,10^9/L,150,400,2026-10-14T08:15,2026-10-14T16:00,final,Synthetic demo result
+LAB-00963,MRN8493074,HDL cholesterol,HDL,2.0,mmol/L,1.0,2.0,2026-12-10T12:30,2026-12-10T16:00,final,Synthetic demo result
+LAB-00964,MRN8493074,Potassium,K,4.8,mmol/L,3.5,5.0,2026-12-21T13:15,2026-12-21T16:00,final,Synthetic demo result
+LAB-00965,MRN8493074,LDL cholesterol,LDL,2.3,mmol/L,0.0,3.0,2026-12-16T13:15,2026-12-16T16:00,final,Synthetic demo result
+LAB-00966,MRN8493074,Sodium,NA,144.0,mmol/L,135,145,2026-05-01T13:00,2026-05-01T16:00,final,Synthetic demo result
+LAB-00967,MRN8493074,HbA1c,HBA1C,5.4,%,4.0,5.6,2026-01-12T12:30,2026-01-12T16:00,final,Synthetic demo result
+LAB-00968,MRN8493074,Vitamin D,VITD,249.8,nmol/L,75,250,2026-05-09T08:45,2026-05-09T16:00,final,Synthetic demo result
+LAB-00969,MRN7156299,Sodium,NA,138.7,mmol/L,135,145,2026-04-17T09:00,2026-04-17T16:00,final,Synthetic demo result
+LAB-00970,MRN7156299,Hemoglobin,HGB,17.3,g/dL,13.5,17.5,2026-01-25T12:00,2026-01-25T16:00,final,Synthetic demo result
+LAB-00971,MRN7156299,Creatinine,CRE,80.5,umol/L,60,110,2026-05-13T15:30,2026-05-13T16:00,final,Synthetic demo result
+LAB-00972,MRN7156299,HbA1c,HBA1C,5.5,%,4.0,5.6,2026-11-19T09:15,2026-11-19T16:00,final,Synthetic demo result
+LAB-00973,MRN7156299,TSH,TSH,5.3,mIU/L,0.4,4.0,2026-10-14T15:00,2026-10-14T16:00,final,Synthetic demo result
+LAB-00974,MRN7156299,Platelets,PLT,428.6,10^9/L,150,400,2026-06-02T08:30,2026-06-02T16:00,final,Synthetic demo result
+LAB-00975,MRN7156299,White cell count,WBC,9.9,10^9/L,4.0,11.0,2026-04-11T15:30,2026-04-11T16:00,final,Synthetic demo result
+LAB-00976,MRN7156299,Triglycerides,TG,0.0,mmol/L,0.0,1.5,2026-06-25T13:30,2026-06-25T16:00,final,Synthetic demo result
+LAB-00977,MRN6919858,HbA1c,HBA1C,4.9,%,4.0,5.6,2026-05-21T13:45,2026-05-21T16:00,final,Synthetic demo result
+LAB-00978,MRN6919858,TSH,TSH,0.9,mIU/L,0.4,4.0,2026-05-15T12:15,2026-05-15T16:00,final,Synthetic demo result
+LAB-00979,MRN6919858,LDL cholesterol,LDL,3.0,mmol/L,0.0,3.0,2026-08-18T09:45,2026-08-18T16:00,final,Synthetic demo result
+LAB-00980,MRN6919858,Creatinine,CRE,72.2,umol/L,45,90,2026-08-09T14:00,2026-08-09T16:00,final,Synthetic demo result
+LAB-00981,MRN6919858,Total cholesterol,CHOL,1.7,mmol/L,0.0,5.0,2026-09-19T15:15,2026-09-19T16:00,final,Synthetic demo result
+LAB-00982,MRN6919858,Sodium,NA,141.7,mmol/L,135,145,2026-05-11T14:30,2026-05-11T16:00,final,Synthetic demo result
+LAB-00983,MRN6919858,Triglycerides,TG,1.4,mmol/L,0.0,1.5,2026-09-12T14:00,2026-09-12T16:00,final,Synthetic demo result
+LAB-00984,MRN6919858,White cell count,WBC,6.6,10^9/L,4.0,11.0,2026-04-23T12:15,2026-04-23T16:00,final,Synthetic demo result
+LAB-00985,MRN5974087,Hemoglobin,HGB,13.7,g/dL,13.5,17.5,2026-07-17T13:45,2026-07-17T16:00,final,Synthetic demo result
+LAB-00986,MRN5974087,Triglycerides,TG,0.0,mmol/L,0.0,1.5,2026-01-17T15:15,2026-01-17T16:00,final,Synthetic demo result
+LAB-00987,MRN5974087,Creatinine,CRE,79.1,umol/L,60,110,2026-01-12T12:15,2026-01-12T16:00,final,Synthetic demo result
+LAB-00988,MRN5974087,Sodium,NA,138.4,mmol/L,135,145,2026-01-09T08:45,2026-01-09T16:00,final,Synthetic demo result
+LAB-00989,MRN5974087,LDL cholesterol,LDL,4.4,mmol/L,0.0,3.0,2026-03-23T09:00,2026-03-23T16:00,final,Synthetic demo result
+LAB-00990,MRN5974087,White cell count,WBC,9.1,10^9/L,4.0,11.0,2026-07-05T12:30,2026-07-05T16:00,final,Synthetic demo result
+LAB-00991,MRN5974087,Potassium,K,4.3,mmol/L,3.5,5.0,2026-02-20T11:30,2026-02-20T16:00,final,Synthetic demo result
+LAB-00992,MRN5974087,HDL cholesterol,HDL,1.6,mmol/L,1.0,2.0,2026-06-24T14:30,2026-06-24T16:00,final,Synthetic demo result
+LAB-00993,MRN3841708,Triglycerides,TG,0.7,mmol/L,0.0,1.5,2026-10-27T13:00,2026-10-27T16:00,final,Synthetic demo result
+LAB-00994,MRN3841708,White cell count,WBC,4.9,10^9/L,4.0,11.0,2026-09-24T08:45,2026-09-24T16:00,final,Synthetic demo result
+LAB-00995,MRN3841708,HDL cholesterol,HDL,1.8,mmol/L,1.0,2.0,2026-08-02T11:15,2026-08-02T16:00,final,Synthetic demo result
+LAB-00996,MRN3841708,Potassium,K,4.2,mmol/L,3.5,5.0,2026-11-15T14:30,2026-11-15T16:00,final,Synthetic demo result
+LAB-00997,MRN3841708,LDL cholesterol,LDL,1.8,mmol/L,0.0,3.0,2026-06-19T13:45,2026-06-19T16:00,final,Synthetic demo result
+LAB-00998,MRN3841708,HbA1c,HBA1C,4.2,%,4.0,5.6,2026-08-25T08:15,2026-08-25T16:00,final,Synthetic demo result
+LAB-00999,MRN3841708,Total cholesterol,CHOL,0.0,mmol/L,0.0,5.0,2026-10-06T12:00,2026-10-06T16:00,final,Synthetic demo result
+LAB-01000,MRN3841708,TSH,TSH,3.1,mIU/L,0.4,4.0,2026-06-17T13:00,2026-06-17T16:00,final,Synthetic demo result
+LAB-01001,MRN5085420,Sodium,NA,144.8,mmol/L,135,145,2026-11-17T09:30,2026-11-17T16:00,final,Synthetic demo result
+LAB-01002,MRN5085420,Triglycerides,TG,0.1,mmol/L,0.0,1.5,2026-01-10T11:00,2026-01-10T16:00,final,Synthetic demo result
+LAB-01003,MRN5085420,Total cholesterol,CHOL,8.6,mmol/L,0.0,5.0,2026-10-12T09:30,2026-10-12T16:00,final,Synthetic demo result
+LAB-01004,MRN5085420,TSH,TSH,1.8,mIU/L,0.4,4.0,2026-08-24T13:45,2026-08-24T16:00,final,Synthetic demo result
+LAB-01005,MRN5085420,Hemoglobin,HGB,14.8,g/dL,11.5,15.5,2026-02-10T12:00,2026-02-10T16:00,final,Synthetic demo result
+LAB-01006,MRN5085420,HDL cholesterol,HDL,1.5,mmol/L,1.0,2.0,2026-11-11T11:30,2026-11-11T16:00,final,Synthetic demo result
+LAB-01007,MRN5085420,LDL cholesterol,LDL,2.6,mmol/L,0.0,3.0,2026-07-08T15:45,2026-07-08T16:00,final,Synthetic demo result
+LAB-01008,MRN5085420,Platelets,PLT,519.6,10^9/L,150,400,2026-03-26T15:30,2026-03-26T16:00,final,Synthetic demo result
+LAB-01009,MRN2015738,Triglycerides,TG,0.7,mmol/L,0.0,1.5,2026-08-13T15:45,2026-08-13T16:00,final,Synthetic demo result
+LAB-01010,MRN2015738,Hemoglobin,HGB,12.2,g/dL,11.5,15.5,2026-09-13T14:45,2026-09-13T16:00,final,Synthetic demo result
+LAB-01011,MRN2015738,Platelets,PLT,396.6,10^9/L,150,400,2026-01-18T08:15,2026-01-18T16:00,final,Synthetic demo result
+LAB-01012,MRN2015738,Sodium,NA,147.2,mmol/L,135,145,2026-08-19T12:30,2026-08-19T16:00,final,Synthetic demo result
+LAB-01013,MRN2015738,TSH,TSH,0.7,mIU/L,0.4,4.0,2026-10-24T14:30,2026-10-24T16:00,final,Synthetic demo result
+LAB-01014,MRN2015738,White cell count,WBC,8.3,10^9/L,4.0,11.0,2026-09-06T09:00,2026-09-06T16:00,final,Synthetic demo result
+LAB-01015,MRN2015738,Creatinine,CRE,71.0,umol/L,45,90,2026-05-13T12:45,2026-05-13T16:00,final,Synthetic demo result
+LAB-01016,MRN2015738,LDL cholesterol,LDL,1.4,mmol/L,0.0,3.0,2026-07-21T09:15,2026-07-21T16:00,final,Synthetic demo result
+LAB-01017,MRN7107571,HDL cholesterol,HDL,1.2,mmol/L,1.0,2.0,2026-02-25T12:00,2026-02-25T16:00,final,Synthetic demo result
+LAB-01018,MRN7107571,Total cholesterol,CHOL,0.1,mmol/L,0.0,5.0,2026-12-08T15:30,2026-12-08T16:00,final,Synthetic demo result
+LAB-01019,MRN7107571,Triglycerides,TG,0.1,mmol/L,0.0,1.5,2026-05-24T12:30,2026-05-24T16:00,final,Synthetic demo result
+LAB-01020,MRN7107571,TSH,TSH,2.6,mIU/L,0.4,4.0,2026-01-11T08:15,2026-01-11T16:00,final,Synthetic demo result
+LAB-01021,MRN7107571,Creatinine,CRE,101.5,umol/L,45,90,2026-03-24T11:15,2026-03-24T16:00,final,Synthetic demo result
+LAB-01022,MRN7107571,Potassium,K,3.9,mmol/L,3.5,5.0,2026-04-05T12:15,2026-04-05T16:00,final,Synthetic demo result
+LAB-01023,MRN7107571,Sodium,NA,138.1,mmol/L,135,145,2026-02-28T13:15,2026-02-28T16:00,final,Synthetic demo result
+LAB-01024,MRN7107571,White cell count,WBC,7.3,10^9/L,4.0,11.0,2026-11-23T11:15,2026-11-23T16:00,final,Synthetic demo result
+LAB-01025,MRN4039087,White cell count,WBC,4.7,10^9/L,4.0,11.0,2026-08-05T08:15,2026-08-05T16:00,final,Synthetic demo result
+LAB-01026,MRN4039087,HDL cholesterol,HDL,1.6,mmol/L,1.0,2.0,2026-05-20T09:00,2026-05-20T16:00,final,Synthetic demo result
+LAB-01027,MRN4039087,LDL cholesterol,LDL,1.5,mmol/L,0.0,3.0,2026-03-23T15:00,2026-03-23T16:00,final,Synthetic demo result
+LAB-01028,MRN4039087,TSH,TSH,3.0,mIU/L,0.4,4.0,2026-11-01T13:00,2026-11-01T16:00,final,Synthetic demo result
+LAB-01029,MRN4039087,Creatinine,CRE,67.3,umol/L,45,90,2026-05-15T14:45,2026-05-15T16:00,final,Synthetic demo result
+LAB-01030,MRN4039087,Vitamin D,VITD,153.0,nmol/L,75,250,2026-01-11T13:00,2026-01-11T16:00,final,Synthetic demo result
+LAB-01031,MRN4039087,HbA1c,HBA1C,4.9,%,4.0,5.6,2026-11-28T15:00,2026-11-28T16:00,final,Synthetic demo result
+LAB-01032,MRN4039087,Platelets,PLT,395.1,10^9/L,150,400,2026-09-24T14:45,2026-09-24T16:00,final,Synthetic demo result
+LAB-01033,MRN9419025,HbA1c,HBA1C,4.0,%,4.0,5.6,2026-12-07T13:45,2026-12-07T16:00,final,Synthetic demo result
+LAB-01034,MRN9419025,LDL cholesterol,LDL,2.0,mmol/L,0.0,3.0,2026-02-10T13:00,2026-02-10T16:00,final,Synthetic demo result
+LAB-01035,MRN9419025,White cell count,WBC,8.3,10^9/L,4.0,11.0,2026-07-16T08:15,2026-07-16T16:00,final,Synthetic demo result
+LAB-01036,MRN9419025,Platelets,PLT,79.7,10^9/L,150,400,2026-12-27T11:45,2026-12-27T16:00,final,Synthetic demo result
+LAB-01037,MRN9419025,TSH,TSH,1.3,mIU/L,0.4,4.0,2026-11-19T15:45,2026-11-19T16:00,final,Synthetic demo result
+LAB-01038,MRN9419025,Vitamin D,VITD,205.1,nmol/L,75,250,2026-06-22T11:00,2026-06-22T16:00,final,Synthetic demo result
+LAB-01039,MRN9419025,HDL cholesterol,HDL,1.9,mmol/L,1.0,2.0,2026-04-22T13:15,2026-04-22T16:00,final,Synthetic demo result
+LAB-01040,MRN9419025,Total cholesterol,CHOL,4.5,mmol/L,0.0,5.0,2026-10-25T15:00,2026-10-25T16:00,final,Synthetic demo result
+LAB-01041,MRN1334642,White cell count,WBC,6.5,10^9/L,4.0,11.0,2026-04-05T12:45,2026-04-05T16:00,final,Synthetic demo result
+LAB-01042,MRN1334642,Creatinine,CRE,86.1,umol/L,45,90,2026-09-13T11:00,2026-09-13T16:00,final,Synthetic demo result
+LAB-01043,MRN1334642,Potassium,K,4.0,mmol/L,3.5,5.0,2026-06-24T11:30,2026-06-24T16:00,final,Synthetic demo result
+LAB-01044,MRN1334642,Hemoglobin,HGB,15.0,g/dL,11.5,15.5,2026-09-07T11:00,2026-09-07T16:00,final,Synthetic demo result
+LAB-01045,MRN1334642,Platelets,PLT,291.2,10^9/L,150,400,2026-01-27T13:45,2026-01-27T16:00,final,Synthetic demo result
+LAB-01046,MRN1334642,LDL cholesterol,LDL,2.0,mmol/L,0.0,3.0,2026-06-24T09:00,2026-06-24T16:00,final,Synthetic demo result
+LAB-01047,MRN1334642,Vitamin D,VITD,155.4,nmol/L,75,250,2026-08-04T11:45,2026-08-04T16:00,final,Synthetic demo result
+LAB-01048,MRN1334642,Total cholesterol,CHOL,0.5,mmol/L,0.0,5.0,2026-04-13T14:30,2026-04-13T16:00,final,Synthetic demo result
+LAB-01049,MRN5284661,Sodium,NA,131.7,mmol/L,135,145,2026-09-07T13:45,2026-09-07T16:00,final,Synthetic demo result
+LAB-01050,MRN5284661,Potassium,K,4.1,mmol/L,3.5,5.0,2026-01-25T08:45,2026-01-25T16:00,final,Synthetic demo result
+LAB-01051,MRN5284661,HbA1c,HBA1C,4.4,%,4.0,5.6,2026-02-26T09:00,2026-02-26T16:00,final,Synthetic demo result
+LAB-01052,MRN5284661,Total cholesterol,CHOL,2.9,mmol/L,0.0,5.0,2026-02-12T09:45,2026-02-12T16:00,final,Synthetic demo result
+LAB-01053,MRN5284661,HDL cholesterol,HDL,1.9,mmol/L,1.0,2.0,2026-01-03T10:15,2026-01-03T16:00,final,Synthetic demo result
+LAB-01054,MRN5284661,Vitamin D,VITD,182.0,nmol/L,75,250,2026-09-25T15:45,2026-09-25T16:00,final,Synthetic demo result
+LAB-01055,MRN5284661,Creatinine,CRE,94.7,umol/L,60,110,2026-08-27T08:30,2026-08-27T16:00,final,Synthetic demo result
+LAB-01056,MRN5284661,Triglycerides,TG,1.5,mmol/L,0.0,1.5,2026-05-22T11:00,2026-05-22T16:00,final,Synthetic demo result
+LAB-01057,MRN7302785,Vitamin D,VITD,114.6,nmol/L,75,250,2026-08-22T10:30,2026-08-22T16:00,final,Synthetic demo result
+LAB-01058,MRN7302785,Potassium,K,2.8,mmol/L,3.5,5.0,2026-04-18T09:45,2026-04-18T16:00,final,Synthetic demo result
+LAB-01059,MRN7302785,Total cholesterol,CHOL,3.4,mmol/L,0.0,5.0,2026-01-09T09:30,2026-01-09T16:00,final,Synthetic demo result
+LAB-01060,MRN7302785,Hemoglobin,HGB,15.1,g/dL,11.5,15.5,2026-05-09T08:30,2026-05-09T16:00,final,Synthetic demo result
+LAB-01061,MRN7302785,Sodium,NA,140.7,mmol/L,135,145,2026-07-16T09:00,2026-07-16T16:00,final,Synthetic demo result
+LAB-01062,MRN7302785,Platelets,PLT,153.3,10^9/L,150,400,2026-01-20T08:45,2026-01-20T16:00,final,Synthetic demo result
+LAB-01063,MRN7302785,HbA1c,HBA1C,5.9,%,4.0,5.6,2026-10-18T08:00,2026-10-18T16:00,final,Synthetic demo result
+LAB-01064,MRN7302785,TSH,TSH,1.2,mIU/L,0.4,4.0,2026-06-20T15:00,2026-06-20T16:00,final,Synthetic demo result
+LAB-01065,MRN8925896,White cell count,WBC,9.0,10^9/L,4.0,11.0,2026-03-15T14:00,2026-03-15T16:00,final,Synthetic demo result
+LAB-01066,MRN8925896,Total cholesterol,CHOL,2.0,mmol/L,0.0,5.0,2026-05-18T10:00,2026-05-18T16:00,final,Synthetic demo result
+LAB-01067,MRN8925896,Platelets,PLT,357.7,10^9/L,150,400,2026-05-19T14:45,2026-05-19T16:00,final,Synthetic demo result
+LAB-01068,MRN8925896,HbA1c,HBA1C,4.1,%,4.0,5.6,2026-05-11T12:45,2026-05-11T16:00,final,Synthetic demo result
+LAB-01069,MRN8925896,Sodium,NA,133.0,mmol/L,135,145,2026-08-04T08:00,2026-08-04T16:00,final,Synthetic demo result
+LAB-01070,MRN8925896,HDL cholesterol,HDL,2.5,mmol/L,1.0,2.0,2026-02-05T11:45,2026-02-05T16:00,final,Synthetic demo result
+LAB-01071,MRN8925896,Potassium,K,2.7,mmol/L,3.5,5.0,2026-08-16T14:00,2026-08-16T16:00,final,Synthetic demo result
+LAB-01072,MRN8925896,Vitamin D,VITD,327.9,nmol/L,75,250,2026-05-02T14:15,2026-05-02T16:00,final,Synthetic demo result
+LAB-01073,MRN5656972,TSH,TSH,1.2,mIU/L,0.4,4.0,2026-10-12T12:30,2026-10-12T16:00,final,Synthetic demo result
+LAB-01074,MRN5656972,Hemoglobin,HGB,14.4,g/dL,13.5,17.5,2026-09-16T10:15,2026-09-16T16:00,final,Synthetic demo result
+LAB-01075,MRN5656972,Creatinine,CRE,98.0,umol/L,60,110,2026-10-20T13:30,2026-10-20T16:00,final,Synthetic demo result
+LAB-01076,MRN5656972,HDL cholesterol,HDL,0.5,mmol/L,1.0,2.0,2026-04-09T10:15,2026-04-09T16:00,final,Synthetic demo result
+LAB-01077,MRN5656972,Potassium,K,4.5,mmol/L,3.5,5.0,2026-03-16T14:30,2026-03-16T16:00,final,Synthetic demo result
+LAB-01078,MRN5656972,Vitamin D,VITD,212.8,nmol/L,75,250,2026-01-23T15:00,2026-01-23T16:00,final,Synthetic demo result
+LAB-01079,MRN5656972,Total cholesterol,CHOL,4.1,mmol/L,0.0,5.0,2026-08-03T09:00,2026-08-03T16:00,final,Synthetic demo result
+LAB-01080,MRN5656972,Platelets,PLT,346.2,10^9/L,150,400,2026-06-18T12:30,2026-06-18T16:00,final,Synthetic demo result
+LAB-01081,MRN6774051,Creatinine,CRE,84.6,umol/L,60,110,2026-07-12T13:45,2026-07-12T16:00,final,Synthetic demo result
+LAB-01082,MRN6774051,Total cholesterol,CHOL,2.7,mmol/L,0.0,5.0,2026-09-25T11:30,2026-09-25T16:00,final,Synthetic demo result
+LAB-01083,MRN6774051,LDL cholesterol,LDL,0.3,mmol/L,0.0,3.0,2026-11-26T13:30,2026-11-26T16:00,final,Synthetic demo result
+LAB-01084,MRN6774051,Platelets,PLT,378.8,10^9/L,150,400,2026-10-02T14:30,2026-10-02T16:00,final,Synthetic demo result
+LAB-01085,MRN6774051,TSH,TSH,1.6,mIU/L,0.4,4.0,2026-01-26T15:45,2026-01-26T16:00,final,Synthetic demo result
+LAB-01086,MRN6774051,Triglycerides,TG,1.9,mmol/L,0.0,1.5,2026-03-04T11:00,2026-03-04T16:00,final,Synthetic demo result
+LAB-01087,MRN6774051,HbA1c,HBA1C,5.5,%,4.0,5.6,2026-01-28T10:15,2026-01-28T16:00,final,Synthetic demo result
+LAB-01088,MRN6774051,Potassium,K,4.6,mmol/L,3.5,5.0,2026-07-27T15:00,2026-07-27T16:00,final,Synthetic demo result
+LAB-01089,MRN5561962,Total cholesterol,CHOL,1.2,mmol/L,0.0,5.0,2026-09-09T10:30,2026-09-09T16:00,final,Synthetic demo result
+LAB-01090,MRN5561962,Hemoglobin,HGB,12.8,g/dL,11.5,15.5,2026-04-18T12:15,2026-04-18T16:00,final,Synthetic demo result
+LAB-01091,MRN5561962,HbA1c,HBA1C,4.5,%,4.0,5.6,2026-05-26T15:15,2026-05-26T16:00,final,Synthetic demo result
+LAB-01092,MRN5561962,Platelets,PLT,163.4,10^9/L,150,400,2026-03-17T12:45,2026-03-17T16:00,final,Synthetic demo result
+LAB-01093,MRN5561962,HDL cholesterol,HDL,1.5,mmol/L,1.0,2.0,2026-06-06T15:45,2026-06-06T16:00,final,Synthetic demo result
+LAB-01094,MRN5561962,Potassium,K,4.1,mmol/L,3.5,5.0,2026-01-01T12:00,2026-01-01T16:00,final,Synthetic demo result
+LAB-01095,MRN5561962,Triglycerides,TG,1.2,mmol/L,0.0,1.5,2026-05-02T10:45,2026-05-02T16:00,final,Synthetic demo result
+LAB-01096,MRN5561962,Creatinine,CRE,86.4,umol/L,45,90,2026-11-01T08:00,2026-11-01T16:00,final,Synthetic demo result
+LAB-01097,MRN9367689,Platelets,PLT,203.7,10^9/L,150,400,2026-09-13T15:45,2026-09-13T16:00,final,Synthetic demo result
+LAB-01098,MRN9367689,Creatinine,CRE,22.5,umol/L,45,90,2026-09-24T10:00,2026-09-24T16:00,final,Synthetic demo result
+LAB-01099,MRN9367689,White cell count,WBC,6.8,10^9/L,4.0,11.0,2026-09-19T14:45,2026-09-19T16:00,final,Synthetic demo result
+LAB-01100,MRN9367689,Hemoglobin,HGB,14.5,g/dL,11.5,15.5,2026-05-25T12:45,2026-05-25T16:00,final,Synthetic demo result
+LAB-01101,MRN9367689,LDL cholesterol,LDL,2.5,mmol/L,0.0,3.0,2026-09-22T12:15,2026-09-22T16:00,final,Synthetic demo result
+LAB-01102,MRN9367689,Sodium,NA,144.6,mmol/L,135,145,2026-01-24T13:30,2026-01-24T16:00,final,Synthetic demo result
+LAB-01103,MRN9367689,Triglycerides,TG,0.1,mmol/L,0.0,1.5,2026-12-02T12:15,2026-12-02T16:00,final,Synthetic demo result
+LAB-01104,MRN9367689,Total cholesterol,CHOL,2.6,mmol/L,0.0,5.0,2026-02-03T08:45,2026-02-03T16:00,final,Synthetic demo result
+LAB-01105,MRN2560985,Potassium,K,4.9,mmol/L,3.5,5.0,2026-10-19T13:00,2026-10-19T16:00,final,Synthetic demo result
+LAB-01106,MRN2560985,TSH,TSH,3.0,mIU/L,0.4,4.0,2026-06-02T10:30,2026-06-02T16:00,final,Synthetic demo result
+LAB-01107,MRN2560985,Platelets,PLT,376.0,10^9/L,150,400,2026-03-03T09:00,2026-03-03T16:00,final,Synthetic demo result
+LAB-01108,MRN2560985,Creatinine,CRE,86.0,umol/L,45,90,2026-03-03T14:00,2026-03-03T16:00,final,Synthetic demo result
+LAB-01109,MRN2560985,HDL cholesterol,HDL,2.2,mmol/L,1.0,2.0,2026-06-20T09:15,2026-06-20T16:00,final,Synthetic demo result
+LAB-01110,MRN2560985,Hemoglobin,HGB,13.7,g/dL,11.5,15.5,2026-05-11T12:15,2026-05-11T16:00,final,Synthetic demo result
+LAB-01111,MRN2560985,LDL cholesterol,LDL,0.3,mmol/L,0.0,3.0,2026-02-05T14:15,2026-02-05T16:00,final,Synthetic demo result
+LAB-01112,MRN2560985,HbA1c,HBA1C,4.9,%,4.0,5.6,2026-05-09T12:30,2026-05-09T16:00,final,Synthetic demo result
+LAB-01113,MRN7218295,HbA1c,HBA1C,4.4,%,4.0,5.6,2026-05-23T09:15,2026-05-23T16:00,final,Synthetic demo result
+LAB-01114,MRN7218295,White cell count,WBC,4.2,10^9/L,4.0,11.0,2026-07-22T15:15,2026-07-22T16:00,final,Synthetic demo result
+LAB-01115,MRN7218295,Creatinine,CRE,69.5,umol/L,60,110,2026-02-09T13:30,2026-02-09T16:00,final,Synthetic demo result
+LAB-01116,MRN7218295,Hemoglobin,HGB,14.1,g/dL,13.5,17.5,2026-01-16T12:45,2026-01-16T16:00,final,Synthetic demo result
+LAB-01117,MRN7218295,Platelets,PLT,183.2,10^9/L,150,400,2026-08-26T15:30,2026-08-26T16:00,final,Synthetic demo result
+LAB-01118,MRN7218295,Vitamin D,VITD,121.2,nmol/L,75,250,2026-03-20T10:30,2026-03-20T16:00,final,Synthetic demo result
+LAB-01119,MRN7218295,Total cholesterol,CHOL,0.0,mmol/L,0.0,5.0,2026-09-19T14:00,2026-09-19T16:00,final,Synthetic demo result
+LAB-01120,MRN7218295,LDL cholesterol,LDL,1.1,mmol/L,0.0,3.0,2026-03-27T12:45,2026-03-27T16:00,final,Synthetic demo result

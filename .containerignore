@@ -1,0 +1,10 @@
+.ven/
+.venv/
+data/
+tests/
+__pycache__/
+*.pyc
+*.pyo
+.git/
+.pytest_cache/
+nohup.out

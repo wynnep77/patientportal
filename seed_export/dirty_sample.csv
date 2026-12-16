@@ -1,0 +1,9 @@
+mrn,first_name,last_name,dob,sex,phone,email,address,blood_group,allergies
+,Missing,MRN,1980-05-04,M,+353 87 111 2233,missing.mrn@example.ie,"1 Test Lane, Dublin",,
+MRN-D002,Invalid,Date,2023-02-30,F,+353 87 222 3344,invalid.date@example.ie,,,
+MRN-D003,Future,Patient,2030-01-01,M,+353 87 333 4455,future@example.ie,,,
+MRN1657060,Duplicate,MRN,1970-01-01,F,+353 87 444 5566,dup@example.ie,,,
+MRN-D005,Bad,Email,1985-03-15,M,+353 87 555 6677,bad-email-at example.com,,,
+MRN-D006,,,,,,,,,
+MRN-D007,Xor,Terrence,1992-07-21,X,not-a-phone,xor.terrence@example.ie,,,
+MRN-D008,Valid,Example,1968-11-02,F,+353 87 777 8899,valid.example@example.ie,"7 Clean St, Cork",O+,None known

@@ -1,0 +1,36 @@
+# Runtime data — generated, never commit.
+# data/ holds the SQLite DB (password hashes + patient records), the session
+# signing key (.secret_key) and uploaded documents. It is rebuilt from
+# seed_export/ via scripts/seed.py (or baked into the container image).
+data/
+uploads/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Secrets / keys (defensive — the real ones live in data/, already ignored)
+*.pem
+*.key
+.secret_key
+*.p12
+*.pfx
+
+# Databases (defensive)
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs / OS / editors
+*.log
+nohup.out
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

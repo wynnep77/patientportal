@@ -1,0 +1,65 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: pms-nginx
+  namespace: pms
+  labels:
+    app: pms-nginx
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: pms-nginx
+  template:
+    metadata:
+      labels:
+        app: pms-nginx
+    spec:
+      securityContext:
+        runAsNonRoot: true
+        seccompProfile:
+          type: RuntimeDefault
+      containers:
+        - name: nginx
+          image: localhost/pms-nginx:latest
+          imagePullPolicy: IfNotPresent
+          ports:
+            - name: http
+              containerPort: 80
+          env:
+            # The Service in front of the 3+ app replicas does the pod-level
+            # load balancing (kube-proxy); nginx adds least_conn, retries and
+            # static-file serving. Point this at the Service DNS name.
+            - name: APP_UPSTREAM_SERVERS
+              value: "server pms-app:8000 max_fails=3 fail_timeout=10s;"
+          volumeMounts:
+            - name: nginx-conf
+              mountPath: /etc/nginx/templates
+              readOnly: true
+          readinessProbe:
+            httpGet:
+              path: /healthz
+              port: http
+            initialDelaySeconds: 3
+            periodSeconds: 5
+          livenessProbe:
+            httpGet:
+              path: /healthz
+              port: http
+            initialDelaySeconds: 10
+            periodSeconds: 15
+          resources:
+            requests:
+              cpu: 50m
+              memory: 64Mi
+            limits:
+              cpu: 500m
+              memory: 256Mi
+          securityContext:
+            allowPrivilegeEscalation: false
+            capabilities:
+              drop: ["ALL"]
+      volumes:
+        - name: nginx-conf
+          configMap:
+            name: nginx-conf

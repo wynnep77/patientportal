@@ -1,0 +1,19 @@
+FROM nginx:1.27-alpine
+
+# Static SPA served directly by nginx; /api is reverse-proxied to the app
+# upstream(s). The template is rendered by the official nginx entrypoint via
+# envsubst using $APP_UPSTREAM_SERVERS (see deploy/k8s and demo-podman.sh).
+#
+# Layout mirrors the uvicorn serving model:
+#   - index.html is copied to the html ROOT so that "/" serves the SPA
+#     (otherwise the base image's "Welcome to nginx!" page wins).
+#   - the rest of the SPA lives under html/static/ so the SPA's relative
+#     "static/..." asset URLs resolve exactly as they do against uvicorn's
+#     /static mount.
+COPY static/index.html /usr/share/nginx/html/index.html
+COPY static/ /usr/share/nginx/html/static/
+COPY deploy/nginx/default.conf.template /etc/nginx/templates/default.conf.template
+
+ENV APP_UPSTREAM_SERVERS="server app:8000 max_fails=3 fail_timeout=10s;"
+
+EXPOSE 80

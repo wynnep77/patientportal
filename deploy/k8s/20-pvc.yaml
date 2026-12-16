@@ -1,0 +1,20 @@
+# Shared state for the stateless API replicas: SQLite DB, uploads, session key.
+#
+# SQLite across replicas requires ReadWriteMany storage (NFS, CephFS, Longhorn,
+# EFS, ...). On a single-node cluster (kind/minikube/k3s) ReadWriteOnce also
+# works because all replicas land on the same node.
+#
+# For large production deployments prefer replacing SQLite with a managed
+# Postgres and dropping this PVC; the schema in app/migrations/ is portable.
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: pms-data
+  namespace: pms
+spec:
+  accessModes:
+    - ReadWriteMany
+  resources:
+    requests:
+      storage: 2Gi
+  # storageClassName: <your-rwx-storage-class>

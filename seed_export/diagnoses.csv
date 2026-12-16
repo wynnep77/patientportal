@@ -1,0 +1,601 @@
+encounter,patient,code,description,diagnosed_on,recorded_by
+ADM00001,P000794,J44.1,COPD with acute exacerbation,2026-12-12,Dr Orla Murphy
+ADM00002,P000898,E11.6,Type 2 diabetes with complications,2026-12-10,Dr Orla Murphy
+ADM00003,P000681,R07.4,Chest pain,2026-12-03,Dr Lorcan Nolan
+ADM00004,P001260,C50.9,Breast cancer,2026-12-08,Dr Siobhán O'Doherty
+ADM00005,P001039,I63.9,Cerebral infarction (stroke),2026-12-09,Dr Siobhán O'Doherty
+ADM00006,P000862,I50.9,Heart failure,2026-12-11,Dr Grace Collins
+ADM00007,P000461,R07.4,Chest pain,2026-12-05,Dr Mairéad Daly
+ADM00008,P001194,N39.0,Urinary tract infection,2026-12-07,Dr Gráinne Walsh
+ADM00009,P000218,N39.0,Urinary tract infection,2026-12-04,Dr Colm Ó Ceallaigh
+ADM00010,P000224,N39.0,Urinary tract infection,2026-12-06,Dr Colm Ó Ceallaigh
+ADM00011,P000302,O82,Delivery by caesarean section,2026-12-04,Dr Gráinne Walsh
+ADM00012,P001403,O82,Delivery by caesarean section,2026-12-08,Dr Colm Ó Ceallaigh
+ADM00013,P001126,M17.1,Knee osteoarthritis (elective knee replacement),2026-12-06,Dr Léa Lefèvre
+ADM00014,P000704,O80,Single spontaneous delivery,2026-12-09,Dr Ellen Smith
+ADM00015,P000464,A09,Gastroenteritis,2026-12-06,Dr Grace Collins
+ADM00016,P001080,N39.0,Urinary tract infection,2026-12-05,Dr Siobhán O'Doherty
+ADM00017,P000735,I21.9,Acute myocardial infarction,2026-12-04,Dr Emma Nolan
+ADM00018,P001251,L03.1,Cellulitis of limb,2026-12-05,Dr Sorcha Murray
+ADM00019,P001479,E11.6,Type 2 diabetes with complications,2026-12-11,Dr Léa Lefèvre
+ADM00020,P000635,J18.9,Pneumonia,2026-12-11,Dr Emma Nolan
+ADM00021,P000641,E11.6,Type 2 diabetes with complications,2026-12-03,Dr Mairéad Daly
+ADM00022,P001053,M16.1,Hip osteoarthritis (elective hip replacement),2026-12-11,Dr Brian Gallagher
+ADM00023,P001486,K80.2,Gallstones,2026-12-08,Dr Mairéad Daly
+ADM00024,P000552,O82,Delivery by caesarean section,2026-12-09,Dr Orla Murphy
+ADM00025,P001364,U07.1,COVID-19,2026-12-05,Dr Mairéad Daly
+ADM00026,P001374,M16.1,Hip osteoarthritis (elective hip replacement),2026-12-05,Dr Brian Gallagher
+ADM00027,P000536,J44.1,COPD with acute exacerbation,2026-12-11,Dr Lorcan Nolan
+ADM00028,P001331,R07.4,Chest pain,2026-12-06,Dr Gráinne Walsh
+ADM00029,P000781,O82,Delivery by caesarean section,2026-12-11,Dr Brian Gallagher
+ADM00030,P001146,R07.4,Chest pain,2026-12-08,Dr Orla Murphy
+ADM00031,P001032,L03.1,Cellulitis of limb,2026-12-04,Dr Ellen Smith
+ADM00032,P001262,S72.0,Fracture of neck of femur,2026-12-09,Dr Sorcha Murray
+ADM00033,P000397,L03.1,Cellulitis of limb,2026-12-09,Dr Lars Johansson
+ADM00034,P000052,O82,Delivery by caesarean section,2026-12-04,Dr Matteo Romano
+ADM00035,P000002,C18.9,Colon cancer,2026-12-09,Dr Léa Lefèvre
+ADM00036,P000954,K35.8,Acute appendicitis,2026-12-12,Dr Colm Ó Ceallaigh
+ADM00037,P000905,O82,Delivery by caesarean section,2026-12-04,Dr Gráinne Walsh
+ADM00038,P000933,M16.1,Hip osteoarthritis (elective hip replacement),2026-12-09,Dr Sorcha Murray
+ADM00039,P000225,I21.9,Acute myocardial infarction,2026-12-10,Dr Orla Murphy
+ADM00040,P000822,L03.1,Cellulitis of limb,2026-12-12,Dr Gráinne Walsh
+ADM00041,P001295,M17.1,Knee osteoarthritis (elective knee replacement),2026-12-08,Dr Ellen Smith
+ADM00042,P000403,J10.1,Influenza,2026-12-04,Dr Brian Gallagher
+ADM00043,P000223,O82,Delivery by caesarean section,2026-12-09,Dr Léa Lefèvre
+ADM00044,P000261,I50.9,Heart failure,2026-12-12,Dr Mairéad Daly
+ADM00045,P000402,O80,Single spontaneous delivery,2026-12-06,Dr Matteo Romano
+ADM00046,P000947,J18.9,Pneumonia,2026-12-08,Dr Mairéad Daly
+ADM00047,P000499,A09,Gastroenteritis,2026-12-09,Dr Grace Collins
+ADM00048,P000708,E11.6,Type 2 diabetes with complications,2026-12-08,Dr Emma Nolan
+ADM00049,P000242,O82,Delivery by caesarean section,2026-12-10,Dr Bram Jansen
+ADM00050,P000493,C18.9,Colon cancer,2026-12-06,Dr Bram Jansen
+ADM00051,P000843,O82,Delivery by caesarean section,2026-12-11,Dr Lorcan Nolan
+ADM00052,P000994,I21.9,Acute myocardial infarction,2026-12-03,Dr Orla Murphy
+ADM00053,P001241,I21.9,Acute myocardial infarction,2026-12-06,Dr Kevin Kavanagh
+ADM00054,P000004,K80.2,Gallstones,2026-12-11,Dr Emma Nolan
+ADM00055,P001315,O82,Delivery by caesarean section,2026-12-10,Dr Léa Lefèvre
+ADM00056,P000300,U07.1,COVID-19,2026-12-12,Dr Mairéad Daly
+ADM00057,P000837,S72.0,Fracture of neck of femur,2026-12-06,Dr Lars Johansson
+ADM00058,P001000,F32.2,Severe depressive episode,2026-12-11,Dr Colm Ó Ceallaigh
+ADM00059,P000806,U07.1,COVID-19,2026-12-08,Dr Ellen Smith
+ADM00060,P000358,J18.9,Pneumonia,2026-12-10,Dr Brian Gallagher
+ADM00061,P000671,S72.0,Fracture of neck of femur,2026-12-12,Dr Mark Ryan
+ADM00062,P000489,R07.4,Chest pain,2026-12-10,Dr Gráinne Walsh
+ADM00063,P000081,J18.9,Pneumonia,2026-07-19,Dr Lorcan Nolan
+ADM00064,P000871,K35.8,Acute appendicitis,2026-09-19,Dr Orla Murphy
+ADM00065,P000691,R07.4,Chest pain,2026-07-28,Dr Brian Gallagher
+ADM00066,P000921,K35.8,Acute appendicitis,2026-08-24,Dr Léa Lefèvre
+ADM00067,P000954,F32.2,Severe depressive episode,2026-09-22,Dr Sorcha Murray
+ADM00068,P000970,J18.9,Pneumonia,2026-09-09,Dr Kevin Kavanagh
+ADM00069,P000542,K35.8,Acute appendicitis,2026-07-13,Dr Bram Jansen
+ADM00070,P001112,F32.2,Severe depressive episode,2026-11-19,Dr David Walsh
+ADM00071,P000650,E11.6,Type 2 diabetes with complications,2026-10-17,Dr Emma Nolan
+ADM00072,P001157,J44.1,COPD with acute exacerbation,2026-10-28,Dr Gráinne Walsh
+ADM00073,P000850,K35.8,Acute appendicitis,2026-07-26,Dr Lorcan Nolan
+ADM00074,P000002,C18.9,Colon cancer,2026-10-05,Dr Lorcan Nolan
+ADM00075,P000559,C18.9,Colon cancer,2026-08-23,Dr Sorcha Murray
+ADM00076,P000047,M17.1,Knee osteoarthritis (elective knee replacement),2026-09-09,Dr Gráinne Walsh
+ADM00077,P001192,L03.1,Cellulitis of limb,2026-10-19,Dr Matteo Romano
+ADM00078,P000522,O80,Single spontaneous delivery,2026-09-29,Dr Kevin Kavanagh
+ADM00079,P000161,O82,Delivery by caesarean section,2026-08-19,Dr Kevin Kavanagh
+ADM00080,P001122,U07.1,COVID-19,2026-09-26,Dr Brian Gallagher
+ADM00081,P000310,J18.9,Pneumonia,2026-07-10,Dr Gráinne Walsh
+ADM00082,P001497,I21.9,Acute myocardial infarction,2026-07-23,Dr Mark Ryan
+ADM00083,P000065,O82,Delivery by caesarean section,2026-07-17,Dr Emma Nolan
+ADM00084,P000512,U07.1,COVID-19,2026-08-07,Dr Brian Gallagher
+ADM00085,P001305,O82,Delivery by caesarean section,2026-11-24,Dr Mark Ryan
+ADM00086,P001444,I50.9,Heart failure,2026-06-24,Dr Mairéad Daly
+ADM00087,P000722,M17.1,Knee osteoarthritis (elective knee replacement),2026-11-23,Dr Emma Nolan
+ADM00088,P000151,A09,Gastroenteritis,2026-10-08,Dr Orla Murphy
+ADM00089,P001338,C50.9,Breast cancer,2026-09-29,Dr Léa Lefèvre
+ADM00090,P001104,L03.1,Cellulitis of limb,2026-10-01,Dr Emma Nolan
+ADM00091,P001042,J10.1,Influenza,2026-10-23,Dr Mark Ryan
+ADM00092,P000510,K35.8,Acute appendicitis,2026-07-25,Dr Gráinne Walsh
+ADM00093,P000556,U07.1,COVID-19,2026-09-19,Dr Gráinne Walsh
+ADM00094,P000811,F32.2,Severe depressive episode,2026-07-02,Dr Lars Johansson
+ADM00095,P001399,K80.2,Gallstones,2026-07-23,Dr Mark Ryan
+ADM00096,P000480,S72.0,Fracture of neck of femur,2026-10-03,Dr Gráinne Walsh
+ADM00097,P001087,I50.9,Heart failure,2026-08-05,Dr Brian Gallagher
+ADM00098,P000270,F32.2,Severe depressive episode,2026-07-27,Dr David Walsh
+ADM00099,P000161,C18.9,Colon cancer,2026-08-09,Dr Emma Nolan
+ADM00100,P001332,I21.9,Acute myocardial infarction,2026-08-04,Dr Gráinne Walsh
+ADM00101,P000531,O82,Delivery by caesarean section,2026-10-04,Dr Gráinne Walsh
+ADM00102,P000288,C50.9,Breast cancer,2026-07-29,Dr Gráinne Walsh
+ADM00103,P000863,J18.9,Pneumonia,2026-07-27,Dr Matteo Romano
+ADM00104,P000258,M17.1,Knee osteoarthritis (elective knee replacement),2026-09-05,Dr Kevin Kavanagh
+ADM00105,P001155,J44.1,COPD with acute exacerbation,2026-08-17,Dr Orla Murphy
+ADM00106,P000884,C50.9,Breast cancer,2026-10-14,Dr Gráinne Walsh
+ADM00107,P001414,K35.8,Acute appendicitis,2026-09-25,Dr Mark Ryan
+ADM00108,P001202,N39.0,Urinary tract infection,2026-09-01,Dr Colm Ó Ceallaigh
+ADM00109,P000011,J44.1,COPD with acute exacerbation,2026-11-18,Dr Gráinne Walsh
+ADM00110,P000787,E11.6,Type 2 diabetes with complications,2026-07-14,Dr Ellen Smith
+ADM00111,P000575,C18.9,Colon cancer,2026-11-22,Dr Gráinne Walsh
+ADM00112,P001223,O82,Delivery by caesarean section,2026-10-25,Dr Lars Johansson
+ADM00113,P000317,I21.9,Acute myocardial infarction,2026-08-10,Dr Lars Johansson
+ADM00114,P000763,U07.1,COVID-19,2026-08-09,Dr David Walsh
+ADM00115,P000713,E11.6,Type 2 diabetes with complications,2026-10-24,Dr Brian Gallagher
+ADM00116,P000406,K35.8,Acute appendicitis,2026-11-23,Dr Orla Murphy
+ADM00117,P000248,C50.9,Breast cancer,2026-11-03,Dr Colm Ó Ceallaigh
+ADM00118,P000231,U07.1,COVID-19,2026-08-26,Dr Orla Murphy
+ADM00119,P001058,M16.1,Hip osteoarthritis (elective hip replacement),2026-08-28,Dr Emma Nolan
+ADM00120,P000359,I21.9,Acute myocardial infarction,2026-07-02,Dr Lorcan Nolan
+ADM00121,P000467,N39.0,Urinary tract infection,2026-10-20,Dr Orla Murphy
+ADM00122,P000526,J10.1,Influenza,2026-11-03,Dr Grace Collins
+ADM00123,P001032,J18.9,Pneumonia,2026-09-14,Dr Brian Gallagher
+ADM00124,P000314,S72.0,Fracture of neck of femur,2026-06-23,Dr Matteo Romano
+ADM00125,P000020,O80,Single spontaneous delivery,2026-07-13,Dr Lars Johansson
+ADM00126,P001129,O80,Single spontaneous delivery,2026-09-30,Dr Sorcha Murray
+ADM00127,P000968,K35.8,Acute appendicitis,2026-10-27,Dr Mairéad Daly
+ADM00128,P001417,J18.9,Pneumonia,2026-08-03,Dr Sorcha Murray
+ADM00129,P000444,N39.0,Urinary tract infection,2026-06-17,Dr Kevin Kavanagh
+ADM00130,P000703,F32.2,Severe depressive episode,2026-08-05,Dr Bram Jansen
+ADM00131,P000514,R07.4,Chest pain,2026-10-08,Dr Orla Murphy
+ADM00132,P000014,C50.9,Breast cancer,2026-07-02,Dr Kevin Kavanagh
+ADM00133,P000176,O80,Single spontaneous delivery,2026-11-09,Dr Lorcan Nolan
+ADM00134,P001027,J44.1,COPD with acute exacerbation,2026-07-08,Dr Bram Jansen
+ADM00135,P000073,N39.0,Urinary tract infection,2026-10-02,Dr Ellen Smith
+ADM00136,P000849,R07.4,Chest pain,2026-07-23,Dr Sorcha Murray
+ADM00137,P001255,M17.1,Knee osteoarthritis (elective knee replacement),2026-09-10,Dr Ellen Smith
+ADM00138,P000500,U07.1,COVID-19,2026-11-17,Dr Orla Murphy
+ADM00139,P001411,M17.1,Knee osteoarthritis (elective knee replacement),2026-09-01,Dr Mairéad Daly
+ADM00140,P000550,O80,Single spontaneous delivery,2026-07-28,Dr Mairéad Daly
+ADM00141,P001449,I21.9,Acute myocardial infarction,2026-10-01,Dr Kevin Kavanagh
+ADM00142,P000719,R07.4,Chest pain,2026-11-19,Dr Bram Jansen
+ADM00143,P001072,M17.1,Knee osteoarthritis (elective knee replacement),2026-11-19,Dr Colm Ó Ceallaigh
+ADM00144,P001078,R07.4,Chest pain,2026-08-13,Dr David Walsh
+ADM00145,P000886,N39.0,Urinary tract infection,2026-08-29,Dr Gráinne Walsh
+ADM00146,P000759,L03.1,Cellulitis of limb,2026-11-09,Dr Brian Gallagher
+ADM00147,P001237,O80,Single spontaneous delivery,2026-11-17,Dr Lars Johansson
+ADM00148,P001085,M16.1,Hip osteoarthritis (elective hip replacement),2026-11-13,Dr Emma Nolan
+ADM00149,P001172,C18.9,Colon cancer,2026-07-24,Dr Orla Murphy
+ADM00150,P000989,U07.1,COVID-19,2026-06-29,Dr Brian Gallagher
+ADM00151,P001242,N39.0,Urinary tract infection,2026-06-30,Dr Sorcha Murray
+ADM00152,P000442,A09,Gastroenteritis,2026-08-05,Dr Lars Johansson
+ADM00153,P000785,I21.9,Acute myocardial infarction,2026-06-22,Dr Grace Collins
+ADM00154,P000878,C50.9,Breast cancer,2026-07-29,Dr Brian Gallagher
+ADM00155,P000227,C50.9,Breast cancer,2026-08-25,Dr Orla Murphy
+ADM00156,P000413,R07.4,Chest pain,2026-10-14,Dr Grace Collins
+ADM00157,P000666,J44.1,COPD with acute exacerbation,2026-08-17,Dr Colm Ó Ceallaigh
+ADM00158,P000657,K80.2,Gallstones,2026-06-23,Dr Mark Ryan
+ADM00159,P001057,U07.1,COVID-19,2026-06-24,Dr Colm Ó Ceallaigh
+ADM00160,P001096,L03.1,Cellulitis of limb,2026-09-14,Dr Gráinne Walsh
+ADM00161,P000471,E11.6,Type 2 diabetes with complications,2026-06-18,Dr Ellen Smith
+ADM00162,P001365,L03.1,Cellulitis of limb,2026-07-02,Dr Mark Ryan
+ADM00163,P000041,C18.9,Colon cancer,2026-10-12,Dr Orla Murphy
+ADM00164,P000641,J44.1,COPD with acute exacerbation,2026-07-20,Dr Orla Murphy
+ADM00165,P001366,F32.2,Severe depressive episode,2026-10-25,Dr Léa Lefèvre
+ADM00166,P000731,A09,Gastroenteritis,2026-08-18,Dr Gráinne Walsh
+ADM00167,P000257,F32.2,Severe depressive episode,2026-11-08,Dr Lars Johansson
+ADM00168,P000207,J44.1,COPD with acute exacerbation,2026-11-26,Dr Brian Gallagher
+ADM00169,P001271,K35.8,Acute appendicitis,2026-10-30,Dr Matteo Romano
+ADM00170,P000618,N39.0,Urinary tract infection,2026-06-23,Dr Kevin Kavanagh
+ADM00171,P000822,L03.1,Cellulitis of limb,2026-09-09,Dr Bram Jansen
+ADM00172,P001428,J44.1,COPD with acute exacerbation,2026-09-09,Dr Mark Ryan
+ADM00173,P001407,I63.9,Cerebral infarction (stroke),2026-11-28,Dr Mark Ryan
+ADM00174,P001427,K80.2,Gallstones,2026-10-24,Dr David Walsh
+ADM00175,P000093,C50.9,Breast cancer,2026-08-25,Dr Léa Lefèvre
+ADM00176,P001085,I21.9,Acute myocardial infarction,2026-07-08,Dr Grace Collins
+ADM00177,P001370,R07.4,Chest pain,2026-11-30,Dr Orla Murphy
+ADM00178,P001497,J44.1,COPD with acute exacerbation,2026-09-25,Dr Ellen Smith
+ADM00179,P000912,I21.9,Acute myocardial infarction,2026-07-17,Dr Siobhán O'Doherty
+ADM00180,P000707,M16.1,Hip osteoarthritis (elective hip replacement),2026-11-17,Dr Grace Collins
+ADM00181,P000071,K35.8,Acute appendicitis,2026-08-03,Dr Léa Lefèvre
+ADM00182,P000841,I50.9,Heart failure,2026-10-26,Dr Matteo Romano
+ADM00183,P001165,M17.1,Knee osteoarthritis (elective knee replacement),2026-09-01,Dr Orla Murphy
+ADM00184,P000344,I63.9,Cerebral infarction (stroke),2026-08-24,Dr Lorcan Nolan
+ADM00185,P000627,L03.1,Cellulitis of limb,2026-09-25,Dr Léa Lefèvre
+ADM00186,P000958,L03.1,Cellulitis of limb,2026-08-15,Dr Emma Nolan
+ADM00187,P001154,U07.1,COVID-19,2026-11-09,Dr Siobhán O'Doherty
+ADM00188,P000140,S72.0,Fracture of neck of femur,2026-11-12,Dr Brian Gallagher
+ADM00189,P001172,I21.9,Acute myocardial infarction,2026-10-11,Dr Lars Johansson
+ADM00190,P001304,C18.9,Colon cancer,2026-08-14,Dr Mark Ryan
+ADM00191,P001380,S72.0,Fracture of neck of femur,2026-11-18,Dr Brian Gallagher
+ADM00192,P001436,I21.9,Acute myocardial infarction,2026-10-16,Dr Siobhán O'Doherty
+ADM00193,P000133,S72.0,Fracture of neck of femur,2026-09-01,Dr Mark Ryan
+ADM00194,P001352,J10.1,Influenza,2026-09-26,Dr Lorcan Nolan
+ADM00195,P000002,F32.2,Severe depressive episode,2026-11-02,Dr Orla Murphy
+ADM00196,P000709,F32.2,Severe depressive episode,2026-07-29,Dr Orla Murphy
+ADM00197,P001086,K35.8,Acute appendicitis,2026-07-21,Dr Mark Ryan
+ADM00198,P000334,O82,Delivery by caesarean section,2026-07-14,Dr Brian Gallagher
+ADM00199,P000673,F32.2,Severe depressive episode,2026-08-16,Dr Brian Gallagher
+ADM00200,P000078,E11.6,Type 2 diabetes with complications,2026-08-22,Dr Kevin Kavanagh
+ADM00201,P001233,I21.9,Acute myocardial infarction,2026-10-27,Dr Mairéad Daly
+ADM00202,P000849,R07.4,Chest pain,2026-10-10,Dr Léa Lefèvre
+ADM00203,P000106,J18.9,Pneumonia,2026-11-30,Dr Siobhán O'Doherty
+ADM00204,P000441,I50.9,Heart failure,2026-11-08,Dr Lars Johansson
+ADM00205,P001247,J44.1,COPD with acute exacerbation,2026-07-27,Dr Mark Ryan
+ADM00206,P000438,J18.9,Pneumonia,2026-07-09,Dr Léa Lefèvre
+ADM00207,P001331,O80,Single spontaneous delivery,2026-06-22,Dr Emma Nolan
+ADM00208,P000412,M17.1,Knee osteoarthritis (elective knee replacement),2026-06-26,Dr Orla Murphy
+ADM00209,P000641,I63.9,Cerebral infarction (stroke),2026-09-01,Dr Lars Johansson
+ADM00210,P000789,A09,Gastroenteritis,2026-09-11,Dr Mairéad Daly
+ADM00211,P000871,F32.2,Severe depressive episode,2026-09-03,Dr Brian Gallagher
+ADM00212,P000447,U07.1,COVID-19,2026-08-14,Dr Orla Murphy
+ADM00213,P000597,C50.9,Breast cancer,2026-08-08,Dr Mark Ryan
+ADM00214,P001331,O82,Delivery by caesarean section,2026-10-30,Dr Grace Collins
+ADM00215,P000813,J10.1,Influenza,2026-08-25,Dr Orla Murphy
+ADM00216,P001448,S72.0,Fracture of neck of femur,2026-08-24,Dr Emma Nolan
+ADM00217,P001098,K35.8,Acute appendicitis,2026-07-24,Dr Lorcan Nolan
+ADM00218,P001251,M17.1,Knee osteoarthritis (elective knee replacement),2026-08-03,Dr Mairéad Daly
+ADM00219,P000327,U07.1,COVID-19,2026-09-02,Dr Léa Lefèvre
+ADM00220,P000327,J10.1,Influenza,2026-11-01,Dr Lars Johansson
+ADM00221,P001061,J10.1,Influenza,2026-10-20,Dr Mark Ryan
+ADM00222,P001198,M16.1,Hip osteoarthritis (elective hip replacement),2026-10-06,Dr Mairéad Daly
+ADM00223,P001394,J10.1,Influenza,2026-09-18,Dr Mark Ryan
+ADM00224,P000331,I21.9,Acute myocardial infarction,2026-07-30,Dr Grace Collins
+ADM00225,P000806,I21.9,Acute myocardial infarction,2026-08-29,Dr Gráinne Walsh
+ADM00226,P001037,C18.9,Colon cancer,2026-09-28,Dr Kevin Kavanagh
+ADM00227,P000786,J44.1,COPD with acute exacerbation,2026-08-04,Dr Orla Murphy
+ADM00228,P000343,I50.9,Heart failure,2026-08-06,Dr Lorcan Nolan
+ADM00229,P001477,I63.9,Cerebral infarction (stroke),2026-11-21,Dr Sorcha Murray
+ADM00230,P000844,J10.1,Influenza,2026-09-19,Dr Brian Gallagher
+ADM00231,P000749,F32.2,Severe depressive episode,2026-10-06,Dr Brian Gallagher
+ADM00232,P000383,J44.1,COPD with acute exacerbation,2026-07-27,Dr Emma Nolan
+ADM00233,P000418,O80,Single spontaneous delivery,2026-08-29,Dr Gráinne Walsh
+ADM00234,P000071,I50.9,Heart failure,2026-07-08,Dr Orla Murphy
+ADM00235,P001180,J18.9,Pneumonia,2026-07-01,Dr Bram Jansen
+ADM00236,P001167,L03.1,Cellulitis of limb,2026-09-17,Dr Colm Ó Ceallaigh
+ADM00237,P001146,O82,Delivery by caesarean section,2026-07-28,Dr Kevin Kavanagh
+ADM00238,P000404,L03.1,Cellulitis of limb,2026-08-21,Dr Gráinne Walsh
+ADM00239,P000250,M16.1,Hip osteoarthritis (elective hip replacement),2026-11-01,Dr Bram Jansen
+ADM00240,P001423,J10.1,Influenza,2026-09-10,Dr Mairéad Daly
+ADM00241,P001427,O80,Single spontaneous delivery,2026-10-28,Dr Gráinne Walsh
+ADM00242,P000170,K35.8,Acute appendicitis,2026-06-20,Dr Kevin Kavanagh
+ADM00243,P001233,I21.9,Acute myocardial infarction,2026-10-27,Dr Bram Jansen
+ADM00244,P001365,I21.9,Acute myocardial infarction,2026-11-30,Dr Orla Murphy
+ADM00245,P000535,E11.6,Type 2 diabetes with complications,2026-09-15,Dr Lars Johansson
+ADM00246,P001166,M16.1,Hip osteoarthritis (elective hip replacement),2026-07-17,Dr Mark Ryan
+ADM00247,P001173,U07.1,COVID-19,2026-09-15,Dr Matteo Romano
+ADM00248,P001471,S72.0,Fracture of neck of femur,2026-10-15,Dr Grace Collins
+ADM00249,P000638,J18.9,Pneumonia,2026-11-03,Dr Mark Ryan
+ADM00250,P000849,M17.1,Knee osteoarthritis (elective knee replacement),2026-07-15,Dr Matteo Romano
+ADM00251,P000650,M17.1,Knee osteoarthritis (elective knee replacement),2026-11-29,Dr David Walsh
+ADM00252,P001403,E11.6,Type 2 diabetes with complications,2026-08-01,Dr Grace Collins
+ADM00253,P000805,L03.1,Cellulitis of limb,2026-11-14,Dr Mairéad Daly
+ADM00254,P001096,F32.2,Severe depressive episode,2026-08-02,Dr Lars Johansson
+ADM00255,P001204,S72.0,Fracture of neck of femur,2026-07-06,Dr Ellen Smith
+ADM00256,P000516,K35.8,Acute appendicitis,2026-11-30,Dr Léa Lefèvre
+ADM00257,P000827,K80.2,Gallstones,2026-07-01,Dr Lars Johansson
+ADM00258,P000177,I50.9,Heart failure,2026-10-19,Dr David Walsh
+ADM00259,P000668,A09,Gastroenteritis,2026-08-11,Dr Lorcan Nolan
+ADM00260,P001040,M16.1,Hip osteoarthritis (elective hip replacement),2026-10-22,Dr Mark Ryan
+ADM00261,P000439,J18.9,Pneumonia,2026-10-30,Dr Mairéad Daly
+ADM00262,P000010,F32.2,Severe depressive episode,2026-10-21,Dr Mairéad Daly
+ADM00263,P000161,M17.1,Knee osteoarthritis (elective knee replacement),2026-08-07,Dr Orla Murphy
+ADM00264,P001264,F32.2,Severe depressive episode,2026-07-21,Dr Emma Nolan
+ADM00265,P001379,I50.9,Heart failure,2026-08-30,Dr Lorcan Nolan
+ADM00266,P000363,A09,Gastroenteritis,2026-06-19,Dr Matteo Romano
+ADM00267,P000377,I63.9,Cerebral infarction (stroke),2026-09-16,Dr Brian Gallagher
+ADM00268,P000179,J10.1,Influenza,2026-11-10,Dr Brian Gallagher
+ADM00269,P001199,I50.9,Heart failure,2026-07-27,Dr Grace Collins
+ADM00270,P001397,M16.1,Hip osteoarthritis (elective hip replacement),2026-07-03,Dr Orla Murphy
+ADM00271,P001421,E11.6,Type 2 diabetes with complications,2026-11-19,Dr David Walsh
+ADM00272,P000320,J18.9,Pneumonia,2026-11-04,Dr Mairéad Daly
+ADM00273,P000023,O80,Single spontaneous delivery,2026-09-27,Dr Léa Lefèvre
+ADM00274,P001076,C50.9,Breast cancer,2026-06-28,Dr Brian Gallagher
+ADM00275,P001139,S72.0,Fracture of neck of femur,2026-06-22,Dr Grace Collins
+ADM00276,P000873,S72.0,Fracture of neck of femur,2026-07-26,Dr Colm Ó Ceallaigh
+ADM00277,P000233,R07.4,Chest pain,2026-07-18,Dr Léa Lefèvre
+ADM00278,P001146,U07.1,COVID-19,2026-06-22,Dr Lorcan Nolan
+ADM00279,P000583,I63.9,Cerebral infarction (stroke),2026-10-13,Dr Grace Collins
+ADM00280,P000449,J10.1,Influenza,2026-07-17,Dr Lars Johansson
+ADM00281,P000023,C18.9,Colon cancer,2026-08-29,Dr Brian Gallagher
+ADM00282,P000548,J18.9,Pneumonia,2026-09-30,Dr Gráinne Walsh
+ADM00283,P001128,O82,Delivery by caesarean section,2026-09-12,Dr Grace Collins
+ADM00284,P000292,J10.1,Influenza,2026-10-18,Dr Colm Ó Ceallaigh
+ADM00285,P000182,C50.9,Breast cancer,2026-10-05,Dr Mark Ryan
+ADM00286,P000970,J10.1,Influenza,2026-09-01,Dr Lars Johansson
+ADM00287,P000804,R07.4,Chest pain,2026-07-06,Dr Bram Jansen
+ADM00288,P001044,I21.9,Acute myocardial infarction,2026-10-04,Dr Ellen Smith
+ADM00289,P000628,F32.2,Severe depressive episode,2026-11-08,Dr Emma Nolan
+ADM00290,P000058,S72.0,Fracture of neck of femur,2026-11-26,Dr Ellen Smith
+ADM00291,P000152,C50.9,Breast cancer,2026-08-20,Dr Brian Gallagher
+ADM00292,P001306,O80,Single spontaneous delivery,2026-10-20,Dr Bram Jansen
+ADM00293,P000238,E11.6,Type 2 diabetes with complications,2026-10-31,Dr David Walsh
+ADM00294,P001092,L03.1,Cellulitis of limb,2026-10-06,Dr Gráinne Walsh
+ADM00295,P001154,C18.9,Colon cancer,2026-11-09,Dr Ellen Smith
+ADM00296,P001471,S72.0,Fracture of neck of femur,2026-11-19,Dr Orla Murphy
+ADM00297,P000184,J18.9,Pneumonia,2026-07-02,Dr Orla Murphy
+ADM00298,P000941,L03.1,Cellulitis of limb,2026-11-14,Dr Brian Gallagher
+ADM00299,P001329,J10.1,Influenza,2026-07-06,Dr Mark Ryan
+ADM00300,P001008,S72.0,Fracture of neck of femur,2026-09-07,Dr Ellen Smith
+ADM00301,P001410,J10.1,Influenza,2026-08-29,Dr Colm Ó Ceallaigh
+ADM00302,P000753,U07.1,COVID-19,2026-09-22,Dr Gráinne Walsh
+ADM00303,P000242,O82,Delivery by caesarean section,2026-09-20,Dr Mark Ryan
+ADM00304,P001215,R07.4,Chest pain,2026-09-08,Dr Mark Ryan
+ADM00305,P001373,E11.6,Type 2 diabetes with complications,2026-11-17,Dr Emma Nolan
+ADM00306,P000816,S72.0,Fracture of neck of femur,2026-06-28,Dr Mark Ryan
+ADM00307,P000351,O82,Delivery by caesarean section,2026-07-26,Dr Brian Gallagher
+ADM00308,P000083,C50.9,Breast cancer,2026-11-15,Dr Ellen Smith
+ADM00309,P000339,J10.1,Influenza,2026-11-05,Dr Mairéad Daly
+ADM00310,P001108,L03.1,Cellulitis of limb,2026-09-04,Dr Brian Gallagher
+ADM00311,P000396,C18.9,Colon cancer,2026-11-07,Dr Orla Murphy
+ADM00312,P000374,U07.1,COVID-19,2026-10-19,Dr Matteo Romano
+ADM00313,P000210,N39.0,Urinary tract infection,2026-07-05,Dr Grace Collins
+ADM00314,P000101,O80,Single spontaneous delivery,2026-06-19,Dr Grace Collins
+ADM00315,P001323,I50.9,Heart failure,2026-11-02,Dr Brian Gallagher
+ADM00316,P001414,J10.1,Influenza,2026-07-15,Dr Orla Murphy
+ADM00317,P000731,J10.1,Influenza,2026-08-29,Dr Mark Ryan
+ADM00318,P000549,E11.6,Type 2 diabetes with complications,2026-12-01,Dr Siobhán O'Doherty
+ADM00319,P000821,L03.1,Cellulitis of limb,2026-11-15,Dr Emma Nolan
+ADM00320,P000252,J44.1,COPD with acute exacerbation,2026-10-29,Dr Lorcan Nolan
+ADM00321,P001448,O80,Single spontaneous delivery,2026-09-25,Dr Orla Murphy
+ADM00322,P000824,A09,Gastroenteritis,2026-11-18,Dr Gráinne Walsh
+ADM00323,P000424,N39.0,Urinary tract infection,2026-07-30,Dr David Walsh
+ADM00324,P001015,J18.9,Pneumonia,2026-09-13,Dr Grace Collins
+ADM00325,P001029,J44.1,COPD with acute exacerbation,2026-09-27,Dr Mark Ryan
+ADM00326,P000160,K80.2,Gallstones,2026-07-22,Dr Lars Johansson
+ADM00327,P001023,I63.9,Cerebral infarction (stroke),2026-07-29,Dr Sorcha Murray
+ADM00328,P000868,L03.1,Cellulitis of limb,2026-06-17,Dr Mairéad Daly
+ADM00329,P000030,U07.1,COVID-19,2026-11-02,Dr Lorcan Nolan
+ADM00330,P001157,O80,Single spontaneous delivery,2026-11-08,Dr Mark Ryan
+ADM00331,P000432,O82,Delivery by caesarean section,2026-10-15,Dr Bram Jansen
+ADM00332,P000964,C50.9,Breast cancer,2026-09-18,Dr Ellen Smith
+ADM00333,P000614,I63.9,Cerebral infarction (stroke),2026-08-18,Dr Sorcha Murray
+ADM00334,P000252,M17.1,Knee osteoarthritis (elective knee replacement),2026-10-30,Dr David Walsh
+ADM00335,P000476,E11.6,Type 2 diabetes with complications,2026-07-16,Dr Brian Gallagher
+ADM00336,P000662,S72.0,Fracture of neck of femur,2026-09-26,Dr Emma Nolan
+ADM00337,P000052,E11.6,Type 2 diabetes with complications,2026-11-23,Dr David Walsh
+ADM00338,P000048,M17.1,Knee osteoarthritis (elective knee replacement),2026-10-18,Dr Emma Nolan
+ADM00339,P000858,R07.4,Chest pain,2026-09-08,Dr Gráinne Walsh
+ADM00340,P000997,C50.9,Breast cancer,2026-10-07,Dr Mark Ryan
+ADM00341,P000663,K35.8,Acute appendicitis,2026-11-22,Dr David Walsh
+ADM00342,P000981,F32.2,Severe depressive episode,2026-11-30,Dr Bram Jansen
+ADM00343,P001261,K35.8,Acute appendicitis,2026-07-11,Dr Emma Nolan
+ADM00344,P000131,I21.9,Acute myocardial infarction,2026-07-22,Dr Matteo Romano
+ADM00345,P000674,C50.9,Breast cancer,2026-10-21,Dr Ellen Smith
+ADM00346,P001208,M16.1,Hip osteoarthritis (elective hip replacement),2026-09-08,Dr Brian Gallagher
+ADM00347,P000353,M17.1,Knee osteoarthritis (elective knee replacement),2026-07-11,Dr Mairéad Daly
+ADM00348,P000395,N39.0,Urinary tract infection,2026-11-12,Dr Colm Ó Ceallaigh
+ADM00349,P000003,E11.6,Type 2 diabetes with complications,2026-11-27,Dr Ellen Smith
+ADM00350,P000085,C50.9,Breast cancer,2026-08-24,Dr Brian Gallagher
+ADM00351,P000145,U07.1,COVID-19,2026-09-19,Dr Emma Nolan
+ADM00352,P000960,N39.0,Urinary tract infection,2026-08-16,Dr Mairéad Daly
+ADM00353,P000068,A09,Gastroenteritis,2026-09-24,Dr Sorcha Murray
+ADM00354,P000842,A09,Gastroenteritis,2026-10-14,Dr Orla Murphy
+ADM00355,P000312,I21.9,Acute myocardial infarction,2026-07-25,Dr Orla Murphy
+ADM00356,P001101,A09,Gastroenteritis,2026-10-12,Dr Orla Murphy
+ADM00357,P001361,U07.1,COVID-19,2026-09-10,Dr Léa Lefèvre
+ADM00358,P000671,K80.2,Gallstones,2026-10-20,Dr Gráinne Walsh
+ADM00359,P000546,C50.9,Breast cancer,2026-09-02,Dr Kevin Kavanagh
+ADM00360,P000981,I21.9,Acute myocardial infarction,2026-11-24,Dr Ellen Smith
+ADM00361,P001242,J18.9,Pneumonia,2026-06-21,Dr Brian Gallagher
+ADM00362,P000338,I21.9,Acute myocardial infarction,2026-06-30,Dr Mark Ryan
+ADM00363,P000365,O80,Single spontaneous delivery,2026-08-15,Dr Brian Gallagher
+ADM00364,P000059,R07.4,Chest pain,2026-07-04,Dr Mairéad Daly
+ADM00365,P001275,F32.2,Severe depressive episode,2026-11-30,Dr Bram Jansen
+ADM00366,P000249,N39.0,Urinary tract infection,2026-08-14,Dr Lars Johansson
+ADM00367,P001143,O80,Single spontaneous delivery,2026-08-12,Dr Lorcan Nolan
+ADM00368,P000753,C50.9,Breast cancer,2026-11-09,Dr Brian Gallagher
+ADM00369,P001271,F32.2,Severe depressive episode,2026-09-02,Dr Gráinne Walsh
+ADM00370,P000397,I50.9,Heart failure,2026-09-12,Dr Brian Gallagher
+ADM00371,P000686,C50.9,Breast cancer,2026-07-17,Dr Gráinne Walsh
+ADM00372,P001215,N39.0,Urinary tract infection,2026-11-23,Dr Siobhán O'Doherty
+ADM00373,P000761,J44.1,COPD with acute exacerbation,2026-10-25,Dr Mark Ryan
+ADM00374,P000540,N39.0,Urinary tract infection,2026-06-19,Dr Orla Murphy
+ADM00375,P000034,J10.1,Influenza,2026-10-29,Dr Léa Lefèvre
+ADM00376,P000628,J10.1,Influenza,2026-11-23,Dr Siobhán O'Doherty
+ADM00377,P000031,K35.8,Acute appendicitis,2026-10-20,Dr Gráinne Walsh
+ADM00378,P000979,C50.9,Breast cancer,2026-07-28,Dr Siobhán O'Doherty
+ADM00379,P001395,J18.9,Pneumonia,2026-09-15,Dr David Walsh
+ADM00380,P001169,O82,Delivery by caesarean section,2026-07-06,Dr Emma Nolan
+ADM00381,P001374,C50.9,Breast cancer,2026-06-17,Dr Lorcan Nolan
+ADM00382,P001170,I63.9,Cerebral infarction (stroke),2026-11-28,Dr Léa Lefèvre
+ADM00383,P001098,L03.1,Cellulitis of limb,2026-09-28,Dr Brian Gallagher
+ADM00384,P000692,I63.9,Cerebral infarction (stroke),2026-10-21,Dr Mairéad Daly
+ADM00385,P001127,R07.4,Chest pain,2026-11-16,Dr Grace Collins
+ADM00386,P000217,O80,Single spontaneous delivery,2026-10-10,Dr Ellen Smith
+ADM00387,P000184,I63.9,Cerebral infarction (stroke),2026-07-03,Dr Emma Nolan
+ADM00388,P001442,O82,Delivery by caesarean section,2026-08-22,Dr Mark Ryan
+ADM00389,P001090,U07.1,COVID-19,2026-09-25,Dr Mark Ryan
+ADM00390,P001465,M16.1,Hip osteoarthritis (elective hip replacement),2026-06-22,Dr Mairéad Daly
+ADM00391,P001388,M16.1,Hip osteoarthritis (elective hip replacement),2026-09-03,Dr Ellen Smith
+ADM00392,P001159,I21.9,Acute myocardial infarction,2026-10-18,Dr Ellen Smith
+ADM00393,P000353,F32.2,Severe depressive episode,2026-09-13,Dr Kevin Kavanagh
+ADM00394,P001499,C18.9,Colon cancer,2026-06-18,Dr Matteo Romano
+ADM00395,P000219,J44.1,COPD with acute exacerbation,2026-06-15,Dr Grace Collins
+ADM00396,P001349,N39.0,Urinary tract infection,2026-07-19,Dr Kevin Kavanagh
+ADM00397,P000054,E11.6,Type 2 diabetes with complications,2026-09-09,Dr Mairéad Daly
+ADM00398,P001051,J10.1,Influenza,2026-09-25,Dr Orla Murphy
+ADM00399,P001092,M17.1,Knee osteoarthritis (elective knee replacement),2026-10-20,Dr Grace Collins
+ADM00400,P001031,F32.2,Severe depressive episode,2026-08-12,Dr Mark Ryan
+ADM00401,P000155,R07.4,Chest pain,2026-08-13,Dr Ellen Smith
+ADM00402,P000585,E11.6,Type 2 diabetes with complications,2026-09-20,Dr Brian Gallagher
+ADM00403,P001434,K35.8,Acute appendicitis,2026-10-31,Dr Siobhán O'Doherty
+ADM00404,P000162,J10.1,Influenza,2026-07-14,Dr Sorcha Murray
+ADM00405,P000520,E11.6,Type 2 diabetes with complications,2026-08-10,Dr Lars Johansson
+ADM00406,P000729,O80,Single spontaneous delivery,2026-09-05,Dr Léa Lefèvre
+ADM00407,P000080,J10.1,Influenza,2026-09-20,Dr Sorcha Murray
+ADM00408,P000960,K35.8,Acute appendicitis,2026-07-28,Dr Brian Gallagher
+ADM00409,P000990,C18.9,Colon cancer,2026-11-22,Dr Siobhán O'Doherty
+ADM00410,P001108,O82,Delivery by caesarean section,2026-09-15,Dr Siobhán O'Doherty
+ADM00411,P000389,M16.1,Hip osteoarthritis (elective hip replacement),2026-10-28,Dr Lars Johansson
+ADM00412,P001151,L03.1,Cellulitis of limb,2026-08-07,Dr Lars Johansson
+ADM00413,P000675,E11.6,Type 2 diabetes with complications,2026-09-10,Dr Emma Nolan
+ADM00414,P000302,O80,Single spontaneous delivery,2026-10-15,Dr Brian Gallagher
+ADM00415,P000627,A09,Gastroenteritis,2026-10-18,Dr Orla Murphy
+ADM00416,P001206,A09,Gastroenteritis,2026-07-29,Dr Brian Gallagher
+ADM00417,P000752,J18.9,Pneumonia,2026-07-23,Dr Lars Johansson
+ADM00418,P001050,C18.9,Colon cancer,2026-07-17,Dr Gráinne Walsh
+ADM00419,P001294,C18.9,Colon cancer,2026-09-29,Dr Siobhán O'Doherty
+ADM00420,P001354,N39.0,Urinary tract infection,2026-07-19,Dr Léa Lefèvre
+ADM00421,P000276,J44.1,COPD with acute exacerbation,2026-09-27,Dr Gráinne Walsh
+ADM00422,P000450,J18.9,Pneumonia,2026-10-15,Dr Brian Gallagher
+ADM00423,P001498,A09,Gastroenteritis,2026-11-13,Dr Mairéad Daly
+ADM00424,P001245,I63.9,Cerebral infarction (stroke),2026-07-15,Dr Kevin Kavanagh
+ADM00425,P000899,S72.0,Fracture of neck of femur,2026-09-19,Dr Bram Jansen
+ADM00426,P000614,K35.8,Acute appendicitis,2026-07-16,Dr Emma Nolan
+ADM00427,P000684,M17.1,Knee osteoarthritis (elective knee replacement),2026-08-14,Dr Emma Nolan
+ADM00428,P001480,C50.9,Breast cancer,2026-08-05,Dr Mairéad Daly
+ADM00429,P000423,N39.0,Urinary tract infection,2026-11-28,Dr Grace Collins
+ADM00430,P000195,S72.0,Fracture of neck of femur,2026-08-06,Dr Gráinne Walsh
+ADM00431,P001406,I21.9,Acute myocardial infarction,2026-07-11,Dr Mairéad Daly
+ADM00432,P000508,M17.1,Knee osteoarthritis (elective knee replacement),2026-08-02,Dr Grace Collins
+ADM00433,P001085,F32.2,Severe depressive episode,2026-11-17,Dr Grace Collins
+ADM00434,P000992,K80.2,Gallstones,2026-10-12,Dr David Walsh
+ADM00435,P001055,C18.9,Colon cancer,2026-08-24,Dr Matteo Romano
+ADM00436,P000410,J10.1,Influenza,2026-07-04,Dr Emma Nolan
+ADM00437,P000715,S72.0,Fracture of neck of femur,2026-11-05,Dr Mark Ryan
+ADM00438,P000009,F32.2,Severe depressive episode,2026-11-07,Dr Mairéad Daly
+ADM00439,P000863,J18.9,Pneumonia,2026-07-15,Dr Mairéad Daly
+ADM00440,P000926,I21.9,Acute myocardial infarction,2026-08-05,Dr Mairéad Daly
+ADM00441,P001130,E11.6,Type 2 diabetes with complications,2026-11-15,Dr Emma Nolan
+ADM00442,P000440,I50.9,Heart failure,2026-06-30,Dr Sorcha Murray
+ADM00443,P000310,F32.2,Severe depressive episode,2026-11-24,Dr Colm Ó Ceallaigh
+ADM00444,P000323,A09,Gastroenteritis,2026-10-29,Dr Orla Murphy
+ADM00445,P001360,C50.9,Breast cancer,2026-11-13,Dr Orla Murphy
+ADM00446,P001104,M17.1,Knee osteoarthritis (elective knee replacement),2026-06-27,Dr Gráinne Walsh
+ADM00447,P001391,J18.9,Pneumonia,2026-09-30,Dr Ellen Smith
+ADM00448,P000774,E11.6,Type 2 diabetes with complications,2026-08-13,Dr Lorcan Nolan
+ADM00449,P000743,K35.8,Acute appendicitis,2026-07-09,Dr David Walsh
+ADM00450,P000552,C50.9,Breast cancer,2026-10-06,Dr Gráinne Walsh
+ADM00451,P000373,I21.9,Acute myocardial infarction,2026-08-09,Dr Mark Ryan
+ADM00452,P000424,I50.9,Heart failure,2026-09-20,Dr Colm Ó Ceallaigh
+ADM00453,P000986,U07.1,COVID-19,2026-08-18,Dr Sorcha Murray
+ADM00454,P000234,I50.9,Heart failure,2026-06-26,Dr Mairéad Daly
+ADM00455,P000798,A09,Gastroenteritis,2026-09-23,Dr Matteo Romano
+ADM00456,P000323,I21.9,Acute myocardial infarction,2026-10-26,Dr Orla Murphy
+ADM00457,P000208,C18.9,Colon cancer,2026-09-22,Dr Brian Gallagher
+ADM00458,P000264,E11.6,Type 2 diabetes with complications,2026-08-25,Dr Sorcha Murray
+ADM00459,P000461,I63.9,Cerebral infarction (stroke),2026-08-21,Dr Bram Jansen
+ADM00460,P000846,R07.4,Chest pain,2026-11-25,Dr Ellen Smith
+ADM00461,P000048,J10.1,Influenza,2026-08-08,Dr Lorcan Nolan
+ADM00462,P001276,C50.9,Breast cancer,2026-07-18,Dr Grace Collins
+ADM00463,P000147,K35.8,Acute appendicitis,2026-08-13,Dr Emma Nolan
+ADM00464,P000729,I21.9,Acute myocardial infarction,2026-10-07,Dr Colm Ó Ceallaigh
+ADM00465,P001077,I21.9,Acute myocardial infarction,2026-08-03,Dr Sorcha Murray
+ADM00466,P000757,M16.1,Hip osteoarthritis (elective hip replacement),2026-10-03,Dr Gráinne Walsh
+ADM00467,P000426,J44.1,COPD with acute exacerbation,2026-06-29,Dr Grace Collins
+ADM00468,P000057,E11.6,Type 2 diabetes with complications,2026-08-25,Dr David Walsh
+ADM00469,P000463,M16.1,Hip osteoarthritis (elective hip replacement),2026-11-30,Dr Bram Jansen
+ADM00470,P001296,J10.1,Influenza,2026-07-17,Dr Colm Ó Ceallaigh
+ADM00471,P000995,O80,Single spontaneous delivery,2026-09-25,Dr Mairéad Daly
+ADM00472,P000122,S72.0,Fracture of neck of femur,2026-07-10,Dr Gráinne Walsh
+ADM00473,P001140,C18.9,Colon cancer,2026-07-05,Dr Ellen Smith
+ADM00474,P000312,N39.0,Urinary tract infection,2026-07-16,Dr Kevin Kavanagh
+ADM00475,P001080,O82,Delivery by caesarean section,2026-08-09,Dr Brian Gallagher
+ADM00476,P000064,C50.9,Breast cancer,2026-10-20,Dr Léa Lefèvre
+ADM00477,P000754,S72.0,Fracture of neck of femur,2026-07-30,Dr Colm Ó Ceallaigh
+ADM00478,P001442,L03.1,Cellulitis of limb,2026-07-03,Dr Kevin Kavanagh
+ADM00479,P000544,J18.9,Pneumonia,2026-11-04,Dr Ellen Smith
+ADM00480,P000841,O80,Single spontaneous delivery,2026-12-02,Dr Lorcan Nolan
+ADM00481,P001409,I50.9,Heart failure,2026-10-30,Dr Lars Johansson
+ADM00482,P000042,F32.2,Severe depressive episode,2026-06-23,Dr Grace Collins
+ADM00483,P000035,I50.9,Heart failure,2026-06-25,Dr Gráinne Walsh
+ADM00484,P001319,F32.2,Severe depressive episode,2026-07-06,Dr Lorcan Nolan
+ADM00485,P000818,C50.9,Breast cancer,2026-06-27,Dr Kevin Kavanagh
+ADM00486,P001499,C18.9,Colon cancer,2026-07-16,Dr Brian Gallagher
+ADM00487,P000609,I21.9,Acute myocardial infarction,2026-09-11,Dr Brian Gallagher
+ADM00488,P000191,I50.9,Heart failure,2026-10-30,Dr Lars Johansson
+ADM00489,P001248,I63.9,Cerebral infarction (stroke),2026-09-21,Dr Mairéad Daly
+ADM00490,P000592,K35.8,Acute appendicitis,2026-07-19,Dr Brian Gallagher
+ADM00491,P000580,J18.9,Pneumonia,2026-07-14,Dr Siobhán O'Doherty
+ADM00492,P000540,K80.2,Gallstones,2026-09-07,Dr Siobhán O'Doherty
+ADM00493,P001440,A09,Gastroenteritis,2026-09-19,Dr Orla Murphy
+ADM00494,P001431,A09,Gastroenteritis,2026-07-27,Dr Emma Nolan
+ADM00495,P000173,O80,Single spontaneous delivery,2026-10-27,Dr Bram Jansen
+ADM00496,P000375,R07.4,Chest pain,2026-10-12,Dr Mairéad Daly
+ADM00497,P001256,J44.1,COPD with acute exacerbation,2026-07-07,Dr Emma Nolan
+ADM00498,P001099,U07.1,COVID-19,2026-10-20,Dr David Walsh
+ADM00499,P001259,L03.1,Cellulitis of limb,2026-09-15,Dr Mairéad Daly
+ADM00500,P000119,I63.9,Cerebral infarction (stroke),2026-09-05,Dr Orla Murphy
+ADM00501,P000147,J44.1,COPD with acute exacerbation,2026-07-17,Dr Lorcan Nolan
+ADM00502,P000440,N39.0,Urinary tract infection,2026-09-26,Dr Brian Gallagher
+ADM00503,P000187,I63.9,Cerebral infarction (stroke),2026-06-28,Dr Mark Ryan
+ADM00504,P000826,R07.4,Chest pain,2026-07-31,Dr Lars Johansson
+ADM00505,P000172,A09,Gastroenteritis,2026-07-23,Dr Mairéad Daly
+ADM00506,P001256,J18.9,Pneumonia,2026-11-03,Dr Ellen Smith
+ADM00507,P000764,J10.1,Influenza,2026-10-01,Dr Siobhán O'Doherty
+ADM00508,P000206,F32.2,Severe depressive episode,2026-09-01,Dr Colm Ó Ceallaigh
+ADM00509,P001109,O82,Delivery by caesarean section,2026-06-25,Dr Matteo Romano
+ADM00510,P000879,M16.1,Hip osteoarthritis (elective hip replacement),2026-09-29,Dr Mairéad Daly
+ADM00511,P001405,K80.2,Gallstones,2026-08-26,Dr Mark Ryan
+ADM00512,P001362,I50.9,Heart failure,2026-06-25,Dr Gráinne Walsh
+ADM00513,P001429,F32.2,Severe depressive episode,2026-06-16,Dr Emma Nolan
+ADM00514,P001446,K80.2,Gallstones,2026-07-25,Dr Léa Lefèvre
+ADM00515,P000342,C50.9,Breast cancer,2026-09-19,Dr Brian Gallagher
+ADM00516,P000558,U07.1,COVID-19,2026-06-19,Dr Mark Ryan
+ADM00517,P001335,O82,Delivery by caesarean section,2026-11-07,Dr Léa Lefèvre
+ADM00518,P001164,C18.9,Colon cancer,2026-08-30,Dr Siobhán O'Doherty
+ADM00519,P000704,J18.9,Pneumonia,2026-09-28,Dr Kevin Kavanagh
+ADM00520,P000631,I63.9,Cerebral infarction (stroke),2026-08-28,Dr Grace Collins
+ADM00521,P000132,M16.1,Hip osteoarthritis (elective hip replacement),2026-07-08,Dr Lars Johansson
+ADM00522,P001263,I21.9,Acute myocardial infarction,2026-10-05,Dr Gráinne Walsh
+ADM00523,P000312,J10.1,Influenza,2026-11-22,Dr Lars Johansson
+ADM00524,P000399,O80,Single spontaneous delivery,2026-08-07,Dr Bram Jansen
+ADM00525,P001331,I50.9,Heart failure,2026-08-24,Dr Kevin Kavanagh
+ADM00526,P001225,M17.1,Knee osteoarthritis (elective knee replacement),2026-10-19,Dr Orla Murphy
+ADM00527,P000546,I21.9,Acute myocardial infarction,2026-11-23,Dr Bram Jansen
+ADM00528,P000251,M17.1,Knee osteoarthritis (elective knee replacement),2026-10-30,Dr Lorcan Nolan
+ADM00529,P001314,M17.1,Knee osteoarthritis (elective knee replacement),2026-08-01,Dr Grace Collins
+ADM00530,P000682,K80.2,Gallstones,2026-06-20,Dr Brian Gallagher
+ADM00531,P001411,F32.2,Severe depressive episode,2026-09-20,Dr Emma Nolan
+ADM00532,P001258,K35.8,Acute appendicitis,2026-06-28,Dr Orla Murphy
+ADM00533,P000183,F32.2,Severe depressive episode,2026-07-30,Dr Sorcha Murray
+ADM00534,P000198,I50.9,Heart failure,2026-07-09,Dr Kevin Kavanagh
+ADM00535,P000567,O80,Single spontaneous delivery,2026-11-29,Dr Orla Murphy
+ADM00536,P000398,A09,Gastroenteritis,2026-09-30,Dr Kevin Kavanagh
+ADM00537,P000346,N39.0,Urinary tract infection,2026-08-30,Dr Brian Gallagher
+ADM00538,P001206,O80,Single spontaneous delivery,2026-07-18,Dr Siobhán O'Doherty
+ADM00539,P001466,I50.9,Heart failure,2026-07-07,Dr Lars Johansson
+ADM00540,P000062,K80.2,Gallstones,2026-09-25,Dr Ellen Smith
+ADM00541,P001480,K80.2,Gallstones,2026-06-25,Dr Emma Nolan
+ADM00542,P001218,I63.9,Cerebral infarction (stroke),2026-06-20,Dr Mark Ryan
+ADM00543,P000893,J44.1,COPD with acute exacerbation,2026-08-26,Dr Kevin Kavanagh
+ADM00544,P001043,O82,Delivery by caesarean section,2026-07-27,Dr Mark Ryan
+ADM00545,P001110,O82,Delivery by caesarean section,2026-11-30,Dr Ellen Smith
+ADM00546,P000515,C18.9,Colon cancer,2026-09-12,Dr Emma Nolan
+ADM00547,P001019,A09,Gastroenteritis,2026-07-15,Dr David Walsh
+ADM00548,P000654,N39.0,Urinary tract infection,2026-07-26,Dr Mark Ryan
+ADM00549,P000337,I50.9,Heart failure,2026-11-24,Dr Gráinne Walsh
+ADM00550,P001479,M16.1,Hip osteoarthritis (elective hip replacement),2026-10-23,Dr Mark Ryan
+ADM00551,P001234,E11.6,Type 2 diabetes with complications,2026-06-26,Dr Lars Johansson
+ADM00552,P001462,L03.1,Cellulitis of limb,2026-09-13,Dr Mark Ryan
+ADM00553,P001326,E11.6,Type 2 diabetes with complications,2026-11-24,Dr Orla Murphy
+ADM00554,P000258,E11.6,Type 2 diabetes with complications,2026-11-19,Dr David Walsh
+ADM00555,P000640,C50.9,Breast cancer,2026-08-10,Dr Mark Ryan
+ADM00556,P000027,J10.1,Influenza,2026-08-15,Dr Gráinne Walsh
+ADM00557,P001289,S72.0,Fracture of neck of femur,2026-10-28,Dr Sorcha Murray
+ADM00558,P000204,M17.1,Knee osteoarthritis (elective knee replacement),2026-09-24,Dr Mark Ryan
+ADM00559,P000656,M17.1,Knee osteoarthritis (elective knee replacement),2026-11-23,Dr Emma Nolan
+ADM00560,P001131,M17.1,Knee osteoarthritis (elective knee replacement),2026-06-19,Dr Ellen Smith
+ADM00561,P001128,I21.9,Acute myocardial infarction,2026-11-24,Dr Mairéad Daly
+ADM00562,P000679,C18.9,Colon cancer,2026-08-24,Dr Orla Murphy
+ADM00563,P001063,J10.1,Influenza,2026-07-08,Dr Orla Murphy
+ADM00564,P001186,A09,Gastroenteritis,2026-06-18,Dr Mark Ryan
+ADM00565,P001175,I50.9,Heart failure,2026-08-10,Dr Brian Gallagher
+ADM00566,P000995,I21.9,Acute myocardial infarction,2026-07-02,Dr Matteo Romano
+ADM00567,P001111,C18.9,Colon cancer,2026-07-02,Dr Emma Nolan
+ADM00568,P000505,J10.1,Influenza,2026-11-11,Dr Grace Collins
+ADM00569,P001080,C50.9,Breast cancer,2026-11-10,Dr Matteo Romano
+ADM00570,P001428,A09,Gastroenteritis,2026-08-27,Dr Emma Nolan
+ADM00571,P001490,M17.1,Knee osteoarthritis (elective knee replacement),2026-10-04,Dr Mark Ryan
+ADM00572,P000273,I21.9,Acute myocardial infarction,2026-07-19,Dr Ellen Smith
+ADM00573,P001492,J18.9,Pneumonia,2026-08-20,Dr Bram Jansen
+ADM00574,P000267,N39.0,Urinary tract infection,2026-10-24,Dr Lars Johansson
+ADM00575,P000288,N39.0,Urinary tract infection,2026-10-12,Dr Mark Ryan
+ADM00576,P000445,C50.9,Breast cancer,2026-09-27,Dr Brian Gallagher
+ADM00577,P000216,I50.9,Heart failure,2026-08-29,Dr Gráinne Walsh
+ADM00578,P000795,C18.9,Colon cancer,2026-09-09,Dr Orla Murphy
+ADM00579,P001293,U07.1,COVID-19,2026-09-27,Dr Lorcan Nolan
+ADM00580,P001340,U07.1,COVID-19,2026-11-16,Dr Orla Murphy
+ADM00581,P000521,M17.1,Knee osteoarthritis (elective knee replacement),2026-08-18,Dr Léa Lefèvre
+ADM00582,P000586,I63.9,Cerebral infarction (stroke),2026-06-25,Dr Lorcan Nolan
+ADM00583,P000729,I63.9,Cerebral infarction (stroke),2026-07-01,Dr Ellen Smith
+ADM00584,P000014,J18.9,Pneumonia,2026-11-14,Dr Gráinne Walsh
+ADM00585,P000301,S72.0,Fracture of neck of femur,2026-10-13,Dr Orla Murphy
+ADM00586,P000971,J18.9,Pneumonia,2026-09-21,Dr Léa Lefèvre
+ADM00587,P001300,U07.1,COVID-19,2026-10-31,Dr Brian Gallagher
+ADM00588,P001122,C50.9,Breast cancer,2026-11-21,Dr Siobhán O'Doherty
+ADM00589,P001042,K35.8,Acute appendicitis,2026-09-17,Dr Mairéad Daly
+ADM00590,P000955,U07.1,COVID-19,2026-10-08,Dr Orla Murphy
+ADM00591,P000120,U07.1,COVID-19,2026-11-30,Dr Siobhán O'Doherty
+ADM00592,P000060,S72.0,Fracture of neck of femur,2026-09-27,Dr Matteo Romano
+ADM00593,P001498,I21.9,Acute myocardial infarction,2026-11-16,Dr Lars Johansson
+ADM00594,P000315,M16.1,Hip osteoarthritis (elective hip replacement),2026-08-25,Dr Mark Ryan
+ADM00595,P001482,M17.1,Knee osteoarthritis (elective knee replacement),2026-09-30,Dr Mairéad Daly
+ADM00596,P001087,J18.9,Pneumonia,2026-07-14,Dr Emma Nolan
+ADM00597,P000120,M17.1,Knee osteoarthritis (elective knee replacement),2026-09-07,Dr Mark Ryan
+ADM00598,P000758,A09,Gastroenteritis,2026-08-05,Dr Mairéad Daly
+ADM00599,P000299,M16.1,Hip osteoarthritis (elective hip replacement),2026-09-05,Dr Grace Collins
+ADM00600,P000458,K80.2,Gallstones,2026-08-17,Dr Ellen Smith

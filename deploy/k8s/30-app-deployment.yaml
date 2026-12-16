@@ -1,0 +1,84 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: pms-app
+  namespace: pms
+  labels:
+    app: pms-app
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: pms-app
+  strategy:
+    type: RollingUpdate
+    rollingUpdate:
+      maxSurge: 1
+      maxUnavailable: 0
+  template:
+    metadata:
+      labels:
+        app: pms-app
+    spec:
+      securityContext:
+        runAsUser: 10001
+        runAsGroup: 10001
+        fsGroup: 10001
+        runAsNonRoot: true
+        seccompProfile:
+          type: RuntimeDefault
+      containers:
+        - name: pms-app
+          # Build & push this image to your registry, e.g.:
+          #   podman build -f deploy/Containerfile.app -t registry.example.com/pms-app:v1 .
+          #   podman push registry.example.com/pms-app:v1
+          image: localhost/pms-app:latest
+          imagePullPolicy: IfNotPresent
+          ports:
+            - name: http
+              containerPort: 8000
+          env:
+            - name: PMS_DATA_DIR
+              value: /data
+            - name: PMS_LLM_BASE_URL
+              value: https://model.delllabs.local/api/qwen36/v1
+            - name: PMS_LLM_MODEL
+              value: Qwen/Qwen3.6-35B-A3B
+            - name: MODEL_API_KEY
+              valueFrom:
+                secretKeyRef:
+                  name: pms-secrets
+                  key: MODEL_API_KEY
+                  optional: true
+          volumeMounts:
+            - name: data
+              mountPath: /data
+          readinessProbe:
+            httpGet:
+              path: /api/readyz
+              port: http
+            initialDelaySeconds: 5
+            periodSeconds: 5
+            failureThreshold: 30
+          livenessProbe:
+            httpGet:
+              path: /api/healthz
+              port: http
+            initialDelaySeconds: 10
+            periodSeconds: 15
+          resources:
+            requests:
+              cpu: 100m
+              memory: 128Mi
+            limits:
+              cpu: "1"
+              memory: 512Mi
+          securityContext:
+            allowPrivilegeEscalation: false
+            readOnlyRootFilesystem: false
+            capabilities:
+              drop: ["ALL"]
+      volumes:
+        - name: data
+          persistentVolumeClaim:
+            claimName: pms-data
