@@ -163,8 +163,9 @@ function switchView(route) {
   $$("#nav a").forEach((a) => a.classList.toggle("active", a.dataset.route === route));
   const views = {
     dashboard: renderDashboard, patients: renderPatients, appointments: renderAppointments,
-    requests: renderRequests, imports: renderImports, quarantine: renderQuarantine,
-    audit: renderAudit, users: renderUsers, settings: renderSettings,
+    requests: renderRequests, billing: renderBilling, imports: renderImports,
+    quarantine: renderQuarantine, audit: renderAudit, users: renderUsers,
+    settings: renderSettings,
   };
   (views[route] || renderDashboard)();
 }
@@ -256,6 +257,7 @@ function statusPill(status) {
     finished: "green", in_progress: "amber", active: "green", stopped: "gray", preliminary: "amber",
     final: "green", amended: "blue",
     pending: "amber", accepted: "blue", fulfilled: "green", rejected: "red",
+    paid: "green", unpaid: "amber", partial: "blue", overdue: "red",
   };
   return `<span class="pill ${map[status] || "gray"}">${esc(String(status || "").replace(/_/g, " "))}</span>`;
 }
@@ -1135,6 +1137,74 @@ async function refreshRequestsBadge() {
     badge.textContent = d.total;
     badge.classList.toggle("hidden", !d.total);
   } catch (e) { /* noop */ }
+}
+
+/* ---------------- billing ---------------- */
+
+async function renderBilling() {
+  const view = el("view");
+  view.innerHTML = `
+    <div class="page-head">
+      <div><h2>Billing</h2><div class="sub">Patient invoices and outstanding balances</div></div>
+      <div class="toolbar" style="margin:0">
+        <select id="inv-status">
+          <option value="">All statuses</option>
+          <option value="unpaid">Unpaid</option>
+          <option value="overdue">Overdue</option>
+          <option value="partial">Partially paid</option>
+          <option value="paid">Paid</option>
+        </select>
+        <input type="search" id="inv-q" placeholder="Search invoice, patient, MRN…">
+      </div>
+    </div>
+    <div class="kpi-grid" id="inv-kpis"></div>
+    <div class="card"><div class="table-wrap" id="inv-table"><div class="loading">Loading…</div></div></div>`;
+  $("#inv-status").addEventListener("change", loadInvoices);
+  let deb = null;
+  $("#inv-q").addEventListener("input", () => { clearTimeout(deb); deb = setTimeout(loadInvoices, 250); });
+  await loadInvoices();
+}
+
+async function loadInvoices() {
+  const box = el("inv-table");
+  if (!box) return;
+  const params = new URLSearchParams({ limit: 200 });
+  if ($("#inv-status").value) params.set("status", $("#inv-status").value);
+  const q = $("#inv-q").value.trim();
+  if (q) params.set("q", q);
+  let d;
+  try { d = await api("api/invoices?" + params); }
+  catch (e) { box.innerHTML = `<div class="loading">${esc(e.message)}</div>`; return; }
+  const s = d.summary || {};
+  el("inv-kpis").innerHTML = `
+    <div class="kpi"><div class="value">€${Number(s.outstanding_eur || 0).toFixed(2)}</div><div class="label">outstanding total</div></div>
+    <div class="kpi"><div class="value">${s.overdue_count || 0}</div><div class="label">overdue invoices</div></div>
+    <div class="kpi"><div class="value">${s.paid_count || 0}</div><div class="label">paid invoices</div></div>
+    <div class="kpi"><div class="value">${d.total}</div><div class="label">matching invoices</div></div>`;
+  box.innerHTML = d.items.length ? `<table class="data">
+    <thead><tr><th>Invoice</th><th>Patient</th><th>Description</th><th>Issued</th><th>Due</th>
+      <th style="text-align:right">Amount</th><th style="text-align:right">Outstanding</th><th>Status</th><th>Actions</th></tr></thead>
+    <tbody>${d.items.map((r) => `
+      <tr>
+        <td><strong>${esc(r.invoice_number)}</strong></td>
+        <td><a href="#" onclick="event.preventDefault(); openDrawer(${r.patient_id})">${esc(r.patient_name || "")}</a><div class="muted small">${esc(r.patient_mrn || "")}</div></td>
+        <td>${esc(r.description || "—")}</td>
+        <td>${fmtDate(r.issued_at)}</td>
+        <td>${fmtDate(r.due_at)}</td>
+        <td style="text-align:right">€${Number(r.amount_eur).toFixed(2)}</td>
+        <td style="text-align:right">${r.status === "paid" ? "—" : `<strong>€${Number(r.outstanding_eur).toFixed(2)}</strong>`}</td>
+        <td>${r.is_overdue ? '<span class="pill red">overdue</span>' : statusPill(r.status)}</td>
+        <td style="white-space:nowrap">${can(["admin", "reception"]) && r.status !== "paid"
+          ? `<button class="btn small primary" onclick="payInvoice(${r.id})">Mark as paid</button>` : ""}</td>
+      </tr>`).join("")}</tbody></table>` : '<div class="loading">No invoices match.</div>';
+}
+
+async function payInvoice(id) {
+  try {
+    await api(`api/invoices/${id}/pay`, { method: "POST" });
+    toast("Invoice marked as paid", "success");
+    await loadInvoices();
+  } catch (e) { toast(e.message, "error"); }
 }
 
 /* ---------------- imports ---------------- */

@@ -49,6 +49,13 @@ deployment (manifests included).
   assistant it is LLM-driven with a rule-based fallback, but every tool is
   scoped to the signed-in patient — the model never sees or acts on another
   patient's records (`app/portal_chat.py`, `POST /api/portal/chat`).
+- **Billing** — sample invoices per patient with varying states: no bill at
+  all (~30% of patients), paid, unpaid, partially paid, and overdue (derived
+  from the due date, never stored). Staff manage the queue from the
+  **Billing** tab (filters, search, KPI chips, mark-as-paid for admin +
+  reception, audited); patients see their own invoices and outstanding
+  balance in the portal (`app/migrations/003_invoices.sql`, seeding in
+  `scripts/seed.py`).
 - **Audit log** — every create/update/delete/import/settings/chat action is
   recorded with actor, field-level old/new values.
 - **Exports** — CSV/JSON per entity; patient exports are masked in
@@ -123,7 +130,7 @@ in `scripts/seed.py` (keep its MRN/DOB in sync with `DEMO_PATIENT` in
 ## Tests
 
 ```bash
-.venv/bin/python -m pytest          # 120 tests, ~5s, fully offline
+.venv/bin/python -m pytest          # 127 tests, ~5s, fully offline
 ```
 
 The suite runs against a throwaway `PMS_DATA_DIR` (set in `tests/conftest.py`
@@ -271,10 +278,14 @@ Patient portal (patient session via `POST /api/portal/verify` with MRN + DOB;
 separate cookie from staff): `/api/portal/me`, `/api/portal/logout`,
 `/api/portal/requests` (list/create), `/api/portal/requests/{id}/cancel`,
 `/api/portal/appointments/{id}/cancel` (patient cancels a scheduled appointment),
+`/api/portal/invoices` (patient's own invoices + outstanding summary),
 `/api/portal/chat` (Care Assist — patient-scoped service/request helper).
 Staff request queue: `/api/requests` (list/filter),
 `/api/requests/{id}/review` (accept/reject/fulfil),
-`/api/requests/{id}/schedule` (books an appointment). Portal page: `GET /portal`.
+`/api/requests/{id}/schedule` (books an appointment).
+Staff billing: `/api/invoices` (list/filter by status incl. derived
+`overdue`, search, global summary), `/api/invoices/{id}/pay` (full or
+partial payment; admin + reception only). Portal page: `GET /portal`.
 
 ## Project layout
 
@@ -282,13 +293,14 @@ Staff request queue: `/api/requests` (list/filter),
 app/            FastAPI app: main.py (routes), ingest.py, filesource.py,
                 kpis.py, chat.py (staff Care Assist), portal_chat.py (patient
                 Care Assist), deidentify.py, auth.py, sanitize.py, db.py,
-                migrations/001_init.sql · 002_service_requests.sql
+                migrations/001_init.sql · 002_service_requests.sql ·
+                003_invoices.sql
 static/         vanilla-JS SPA (dashboard, patients, appointments, imports,
                 quarantine, audit, users, settings, chat popup) + patient
                 portal (portal.html / portal.js)
 scripts/        export_health.py · seed.py · migrate.py · entrypoint.py
 seed_export/    CSVs exported from the lab `health` sample (source data)
-tests/          pytest suite (120 tests, offline)
+tests/          pytest suite (127 tests, offline)
 deploy/         Containerfile.app · Containerfile.nginx · nginx/ · k8s/ ·
                 lab-ca.crt (lab CA so containers can reach the model service) ·
                 demo-podman.sh

@@ -13,6 +13,7 @@ const TYPE_LABELS = {
 const STATUS_PILLS = {
   pending: "amber", accepted: "blue", scheduled: "blue",
   fulfilled: "green", rejected: "red", cancelled: "gray",
+  paid: "green", unpaid: "amber", partial: "blue", overdue: "red",
 };
 
 // Sample patient for the "Patient" demo login (portal?demo=1).
@@ -147,6 +148,22 @@ async function refresh() {
         await refreshSafe();
       } catch (e) { toast(e.message, "error"); }
     }));
+
+  const inv = await api("api/portal/invoices");
+  el("inv-summary").textContent = inv.items.length ? `(${inv.items.length})` : "";
+  el("my-invoices").innerHTML = inv.items.length ? `
+    ${inv.outstanding_eur > 0
+      ? `<div class="row2" style="margin-bottom:10px"><strong style="color:var(--red)">€${Number(inv.outstanding_eur).toFixed(2)} outstanding</strong>${inv.overdue_count ? ` · ${inv.overdue_count} overdue` : ""} — contact reception to arrange payment.</div>`
+      : '<div class="row2" style="margin-bottom:10px">All invoices paid — nothing outstanding.</div>'}
+    ${inv.items.map((i) => `
+      <div class="req-item">
+        <div class="row1">
+          <strong>${esc(i.description || "Invoice")}</strong>
+          <span class="pill ${STATUS_PILLS[i.is_overdue ? "overdue" : i.status] || "gray"}">${i.is_overdue ? "overdue" : esc(i.status === "partial" ? "partially paid" : i.status)}</span>
+        </div>
+        <div class="row2">${esc(i.invoice_number)} · issued ${fmtDate(i.issued_at)} · due ${fmtDate(i.due_at)}</div>
+        <div class="row2">€${Number(i.amount_eur).toFixed(2)}${i.status !== "paid" ? ` · <strong>€${Number(i.outstanding_eur).toFixed(2)} outstanding</strong>` : " · paid"}${i.is_overdue ? " · <em>past the due date</em>" : ""}</div>
+      </div>`).join("")}` : '<p class="muted">No invoices on file.</p>';
 }
 
 async function refreshSafe() {

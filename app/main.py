@@ -1346,6 +1346,31 @@ def portal_cancel_appointment(aid: int, request: Request):
         conn.close()
 
 
+@app.get("/api/portal/invoices")
+def portal_list_invoices(request: Request, limit: int = 50):
+    patient = get_current_patient(request)
+    conn = get_conn()
+    try:
+        pid = patient["id"]
+        today = date.today().isoformat()
+        rows = conn.execute(
+            "SELECT * FROM invoices WHERE patient_id = ? AND deleted_at IS NULL "
+            "ORDER BY issued_at DESC, id DESC LIMIT ?",
+            (pid, min(200, max(1, limit)))).fetchall()
+        items = []
+        for r in rows:
+            d = dict(r)
+            d["outstanding_eur"] = round(max(0.0, d["amount_eur"] - d["amount_paid_eur"]), 2)
+            d["is_overdue"] = d["status"] in ("unpaid", "partial") and (d["due_at"] or "") < today
+            items.append(d)
+        outstanding = round(sum(i["outstanding_eur"] for i in items), 2)
+        overdue_count = sum(1 for i in items if i["is_overdue"])
+        return {"items": items, "total": len(items),
+                "outstanding_eur": outstanding, "overdue_count": overdue_count}
+    finally:
+        conn.close()
+
+
 @app.post("/api/portal/chat")
 def portal_chat(body: ChatIn, request: Request):
     patient = get_current_patient(request)
@@ -1497,6 +1522,106 @@ def schedule_service_request(rid: int, body: RequestScheduleIn, request: Request
         conn.commit()
         return {"ok": True, "id": rid, "status": "scheduled", "appointment_id": aid,
                 "scheduled_at": when}
+    finally:
+        conn.close()
+
+
+# ---------------- Billing / invoices ----------------
+
+BILLING_ROLES = ("admin", "reception")
+
+
+def _invoice_out(d: dict, today: str) -> dict:
+    d["outstanding_eur"] = round(max(0.0, d["amount_eur"] - d["amount_paid_eur"]), 2)
+    d["is_overdue"] = d["status"] in ("unpaid", "partial") and (d["due_at"] or "") < today
+    return d
+
+
+@app.get("/api/invoices")
+def list_invoices(request: Request, status: str = "", q: str = "", patient_id: int = 0,
+                  limit: int = 100, offset: int = 0):
+    get_current_user(request)
+    conn = get_conn()
+    try:
+        deid = _deid(conn)
+        today = date.today().isoformat()
+        where = ["t.deleted_at IS NULL"]
+        args: list = []
+        if status == "overdue":
+            where.append("t.status IN ('unpaid','partial') AND t.due_at < ?")
+            args.append(today)
+        elif status in ("unpaid", "partial", "paid"):
+            where.append("t.status = ?")
+            args.append(status)
+        if patient_id:
+            where.append("t.patient_id = ?")
+            args.append(patient_id)
+        if q:
+            like = f"%{q}%"
+            where.append("(t.invoice_number LIKE ? OR IFNULL(t.description, '') LIKE ? "
+                         "OR p.first_name LIKE ? OR p.last_name LIKE ? OR p.mrn LIKE ?)")
+            args += [like] * 5
+        clause = " AND ".join(where)
+        total = conn.execute(
+            f"SELECT COUNT(*) FROM invoices t JOIN patients p ON p.id = t.patient_id "
+            f"WHERE {clause}", args).fetchone()[0]
+        rows = conn.execute(
+            f"SELECT t.* FROM invoices t JOIN patients p ON p.id = t.patient_id WHERE {clause} "
+            f"ORDER BY (t.status != 'paid') DESC, t.due_at DESC, t.id DESC "
+            f"LIMIT ? OFFSET ?",
+            args + [min(500, max(1, limit)), max(0, offset)]).fetchall()
+        items = []
+        for r in rows:
+            d = _invoice_out(dict(r), today)
+            p = conn.execute("SELECT * FROM patients WHERE id = ?", (d["patient_id"],)).fetchone()
+            if p:
+                pd = patient_out(p, deid)
+                d["patient_name"] = f"{pd['first_name']} {pd['last_name']}"
+                d["patient_mrn"] = pd["mrn"]
+            items.append(d)
+        s = conn.execute(
+            "SELECT COALESCE(SUM(amount_eur - amount_paid_eur), 0) AS outstanding, "
+            "SUM(CASE WHEN status IN ('unpaid','partial') AND due_at < ? THEN 1 ELSE 0 END) AS overdue_count, "
+            "SUM(CASE WHEN status = 'paid' THEN 1 ELSE 0 END) AS paid_count "
+            "FROM invoices WHERE deleted_at IS NULL", (today,)).fetchone()
+        summary = {"outstanding_eur": round(float(s["outstanding"] or 0), 2),
+                   "overdue_count": int(s["overdue_count"] or 0),
+                   "paid_count": int(s["paid_count"] or 0)}
+        return {"items": items, "total": total, "summary": summary}
+    finally:
+        conn.close()
+
+
+@app.post("/api/invoices/{iid}/pay")
+def pay_invoice(iid: int, request: Request, amount: float | None = None):
+    user = require_roles(*BILLING_ROLES)(request)
+    conn = get_conn()
+    try:
+        row = conn.execute("SELECT * FROM invoices WHERE id = ? AND deleted_at IS NULL",
+                           (iid,)).fetchone()
+        if row is None:
+            raise HTTPException(status_code=404, detail="Invoice not found")
+        if row["status"] == "paid":
+            raise HTTPException(status_code=409, detail="Invoice is already paid")
+        outstanding = round(row["amount_eur"] - row["amount_paid_eur"], 2)
+        if amount is None or amount >= outstanding:
+            pay, new_status = outstanding, "paid"
+        else:
+            pay, new_status = round(amount, 2), "partial"
+        if pay <= 0:
+            raise HTTPException(status_code=422, detail="Payment amount must be positive")
+        new_paid = round(row["amount_paid_eur"] + pay, 2)
+        paid_at = _now() if new_status == "paid" else row["paid_at"]
+        conn.execute(
+            "UPDATE invoices SET amount_paid_eur = ?, status = ?, paid_at = ?, updated_at = ? "
+            "WHERE id = ?", (new_paid, new_status, paid_at, _now(), iid))
+        audit(conn, user["username"], "pay", "invoice", iid,
+              changes={"status": (row["status"], new_status)},
+              detail=f"paid EUR {pay:.2f} of invoice {row['invoice_number']}")
+        conn.commit()
+        return {"ok": True, "id": iid, "status": new_status,
+                "amount_paid_eur": new_paid,
+                "outstanding_eur": round(row["amount_eur"] - new_paid, 2)}
     finally:
         conn.close()
 
