@@ -13,6 +13,7 @@ output can't be parsed.
 """
 import json
 import re
+from datetime import date
 
 from .chat import call_llm, extract_json
 from .db import audit, get_conn
@@ -35,7 +36,7 @@ You are talking to ONE signed-in patient. You help them with:
 - the services they can request (appointments, prescription refills, lab tests, documents, transport, other)
 - submitting a new service request
 - checking the status of their existing requests, and cancelling a pending one
-- seeing their upcoming appointments
+- seeing their upcoming appointments, and cancelling one they can no longer attend
 - general questions about using the portal and about the clinic's services
 
 Respond ONLY with one JSON object, no markdown fences, shaped exactly like:
@@ -47,12 +48,17 @@ Available actions (call them in order; you will receive their results):
 {"tool": "list_my_requests"}
 {"tool": "cancel_request", "request_id": <int>}
 {"tool": "my_appointments"}
+{"tool": "cancel_appointment", "appointment_id": <int>}
 
 Rules:
 - Every action applies to THIS patient only. You never see, discuss, or act on anyone else's records.
 - Never invent request IDs, appointment times, prices, or clinic policies. Only rely on tool results.
 - To submit a request you need a request_type and a short title. If the intent is clear, call create_request; if the type is genuinely ambiguous, ask one short clarifying question first.
+- Dates: the current date is given in the context — resolve relative dates ("next Tuesday", "tomorrow") against it and pass the resolved YYYY-MM-DD as preferred_date. Never guess a date. If the patient asks for a date in the past, ask for a future date instead.
 - A request is a request, not a confirmed booking — do not promise a specific appointment slot; say the team will confirm.
+- Cancelling: patients often say "appointment" when they mean a pending service request. The context lists this patient's open requests and upcoming appointments with their ids — it is current, so you can usually act on it directly. If exactly ONE record matches what the patient named (e.g. they say "physio" and only one open request is physio-related, or they say "appointment" but have no upcoming appointments), call cancel_request / cancel_appointment with that id in the SAME turn — do NOT ask for confirmation when the match is unique. Call list_my_requests / my_appointments first only if the conversation may have changed the data or nothing in the context matches. Only ask which one when TWO OR MORE records match equally well. Never cancel a record the patient did not name.
+  Example — patient: "cancel my physio appointment"; context shows open requests #2 "Physio appointment for back pain" (pending) and #1 "Annual check-up" (pending), no upcoming appointments → call {"tool": "cancel_request", "request_id": 2} now and reply: "Done — I've cancelled your physiotherapy request #2. Your Annual check-up request is still open."
+- You cannot book or confirm appointment slots yourself. If the patient wants to schedule or reschedule something, say the care team confirms slots, offer to submit an appointment request, and call create_request once they agree (or immediately if their intent is already explicit).
 - Medical/general questions: give safe, general information only. Never diagnose or advise treatment. For anything clinical, tell them to contact their clinic or GP. For clinic specifics you don't have (opening hours, costs, wait times), say you don't know and point them to reception.
 - Keep replies under 110 words. Warm, concise, professional. You may use the patient's first name.
 """
@@ -60,20 +66,36 @@ Rules:
 
 def build_context(conn, patient: dict) -> str:
     pid = patient["id"]
-    open_req = conn.execute(
-        "SELECT COUNT(*) FROM service_requests WHERE patient_id=? AND deleted_at IS NULL "
-        "AND status IN ('pending','accepted')", (pid,)).fetchone()[0]
-    upcoming = conn.execute(
-        "SELECT COUNT(*) FROM appointments WHERE patient_id=? AND deleted_at IS NULL "
-        "AND status IN ('scheduled','checked_in') AND scheduled_at >= datetime('now')",
-        (pid,)).fetchone()[0]
+    open_rows = conn.execute(
+        "SELECT id, request_type, title, status, preferred_date FROM service_requests "
+        "WHERE patient_id=? AND deleted_at IS NULL AND status IN ('pending','accepted') "
+        "ORDER BY id DESC LIMIT 10", (pid,)).fetchall()
+    appt_rows = conn.execute(
+        "SELECT id, scheduled_at, provider, status FROM appointments "
+        "WHERE patient_id=? AND deleted_at IS NULL AND status IN ('scheduled','checked_in') "
+        "ORDER BY scheduled_at LIMIT 10", (pid,)).fetchall()
     lines = [
+        f"Today is {date.today():%A, %B %d, %Y}. Resolve relative dates ('next Tuesday', 'tomorrow') "
+        "against this date — never invent dates.",
         f"You are speaking with {patient.get('first_name', '')} {patient.get('last_name', '')} "
         f"(MRN {patient.get('mrn', '')}).".strip(),
-        f"They have {open_req} open request(s) and {upcoming} upcoming appointment(s).",
-        "Services they can request: " + "; ".join(f"{k} = {v}" for k, v in SERVICES.items()),
-        "Act only on this patient's own account. Use tools to read real data; never guess.",
+        f"They have {len(open_rows)} open request(s) and {len(appt_rows)} upcoming appointment(s).",
     ]
+    if open_rows:
+        lines.append("Open requests (#id · type · title · status · preferred date):")
+        lines.extend(
+            f"  #{r['id']} · {r['request_type']} · {r['title']} · {r['status']}"
+            + (f" · {r['preferred_date']}" if r["preferred_date"] else "")
+            for r in open_rows)
+    if appt_rows:
+        lines.append("Upcoming appointments (#id · when · provider · status):")
+        lines.extend(
+            f"  #{r['id']} · {r['scheduled_at']} · {r['provider'] or 'TBC'} · {r['status']}"
+            for r in appt_rows)
+    lines.append("Services they can request: " + "; ".join(f"{k} = {v}" for k, v in SERVICES.items()))
+    lines.append("Act only on this patient's own account. Use tools to read real data; never guess. "
+                 "The lists above are current as of this message — you may act on them directly "
+                 "(e.g. cancel by id); re-list with tools only if the conversation may have changed things.")
     if is_deidentified(conn):
         lines.append("De-identified mode is ON; refer to the patient generically and never try to reveal real identities.")
     return "\n".join(lines)
@@ -95,6 +117,8 @@ def _validate_request(params: dict):
         pref_date = parse_date(str(params["preferred_date"]))
         if not pref_date:
             errors["preferred_date"] = "Invalid date (use YYYY-MM-DD)"
+        elif pref_date < date.today().isoformat():
+            errors["preferred_date"] = "Preferred date is in the past — choose today or a later date"
     pref_time = None
     if params.get("preferred_time"):
         m = re.match(r"^([01]?\d|2[0-3]):([0-5]\d)$", str(params["preferred_time"]).strip())
@@ -158,6 +182,30 @@ def act_cancel_request(conn, patient, params):
     return {"ok": True, "request_id": row["id"], "status": "cancelled"}
 
 
+def act_cancel_appointment(conn, patient, params):
+    aid = params.get("appointment_id")
+    if aid is None:
+        return {"ok": False, "error": "appointment_id is required"}
+    try:
+        aid = int(aid)
+    except (TypeError, ValueError):
+        return {"ok": False, "error": "appointment_id must be a number"}
+    row = conn.execute(
+        "SELECT id, scheduled_at, status FROM appointments WHERE id=? AND patient_id=? AND deleted_at IS NULL",
+        (aid, patient["id"])).fetchone()
+    if row is None:
+        return {"ok": False, "error": "You don't have an appointment with that number"}
+    if row["status"] != "scheduled":
+        return {"ok": False, "error": f"That appointment is {row['status']} and can't be cancelled"}
+    conn.execute("UPDATE appointments SET status='cancelled', updated_at=datetime('now') WHERE id=?",
+                 (row["id"],))
+    audit(conn, f"patient:{patient['id']}", "cancel", "appointment", row["id"],
+          detail="cancelled via portal chat")
+    conn.commit()
+    return {"ok": True, "appointment_id": row["id"], "scheduled_at": row["scheduled_at"],
+            "status": "cancelled"}
+
+
 def act_my_appointments(conn, patient, params):
     rows = conn.execute(
         "SELECT id, scheduled_at, provider, department, reason, status FROM appointments "
@@ -172,6 +220,7 @@ ACTIONS = {
     "list_my_requests": act_list_my_requests,
     "cancel_request": act_cancel_request,
     "my_appointments": act_my_appointments,
+    "cancel_appointment": act_cancel_appointment,
 }
 
 
@@ -252,6 +301,16 @@ def fallback_turn(conn, patient, message: str) -> dict:
     receipts: list[dict] = []
     first = (patient.get("first_name") or "").strip()
     hi = f"Hi {first}" if first else "Hi"
+
+    # Cancel a specific appointment by number.
+    m = re.search(r"(?:cancel|call off)\b[^.;!?]*\bappointment[^.;!?]*?#?\s*(\d{1,7})", msg)
+    if m:
+        receipts = execute_actions(conn, patient, [{"tool": "cancel_appointment",
+                                                     "appointment_id": int(m.group(1))}])
+        r0 = receipts[0]
+        reply = (f"Done — I've cancelled your appointment of {r0['scheduled_at']}." if r0.get("ok")
+                 else f"I couldn't cancel that: {r0.get('error')}")
+        return {"reply": reply, "receipts": receipts, "engine": "fallback"}
 
     # Cancel a specific request by number.
     m = re.search(r"(?:cancel|call off)\b.*?#?\s*(\d{1,7})", msg)
@@ -342,45 +401,50 @@ def portal_chat_turn(patient: dict, message: str, history: list | None = None) -
         # static prompt and the live patient context into one.
         system_content = PATIENT_SYSTEM_PROMPT + "\n\n--- Current context ---\n" + build_context(conn, patient)
 
-        raw = call_llm([
+        messages = [
             {"role": "system", "content": system_content},
             *clean_history,
             {"role": "user", "content": message},
-        ])
-        parsed = extract_json(raw) if raw else None
-        if parsed is None:
-            result = fallback_turn(conn, patient, message)
-            result["llm_error"] = bool(raw)
-            return result
-
-        actions = parsed.get("actions") or []
-        receipts = execute_actions(conn, patient, actions) if actions else []
-        reply = clean_text(parsed.get("reply"), 4000) or ""
-        problems = [r for r in receipts if not r.get("ok")]
-        if not problems:
-            # No failed actions: use the model's reply (or summarise the receipts).
-            if not reply:
-                reply = _summarize(receipts) if receipts else ""
-            if not reply:
-                reply = ("I'm here to help — ask me to request a service, check your requests "
-                         "or appointments, or cancel a pending request.")
-            return {"reply": reply, "receipts": receipts, "engine": "llm"}
-
-        # Some actions failed: give the model a chance to explain in a final reply.
-        followup_messages = [
-            {"role": "system", "content": system_content},
-            *clean_history,
-            {"role": "user", "content": message},
-            {"role": "assistant", "content": json.dumps({"reply": reply, "actions": actions})},
-            {"role": "user", "content": "Tool results: " + json.dumps(receipts, default=str) +
-             "\nWrite the final short reply to the patient now (JSON with reply and empty actions)."},
         ]
-        raw2 = call_llm(followup_messages, timeout=45)
-        parsed2 = extract_json(raw2) if raw2 else None
-        if parsed2 and parsed2.get("reply"):
-            return {"reply": clean_text(parsed2["reply"], 4000), "receipts": receipts, "engine": "llm"}
-        err_texts = [r.get("error", "failed") for r in problems]
-        return {"reply": "I couldn't complete that: " + "; ".join(err_texts)[:400],
-                "receipts": receipts, "engine": "llm-error"}
+
+        # Multi-round tool loop: after each round the model sees the tool results
+        # and may call more tools or write the final reply (max 3 rounds).
+        all_receipts: list[dict] = []
+        final_reply = ""
+        for round_no in range(3):
+            raw = call_llm(messages, timeout=75 if round_no == 0 else 45)
+            parsed = extract_json(raw) if raw else None
+            if parsed is None:
+                if round_no == 0 and not all_receipts:
+                    result = fallback_turn(conn, patient, message)
+                    result["llm_error"] = bool(raw)
+                    return result
+                break
+            actions = [a for a in (parsed.get("actions") or []) if isinstance(a, dict)]
+            receipts = execute_actions(conn, patient, actions) if actions else []
+            all_receipts.extend(receipts)
+            reply = clean_text(parsed.get("reply"), 4000) or ""
+            if not actions:
+                final_reply = reply or final_reply
+                break
+            problems = [r for r in receipts if not r.get("ok")]
+            hint = ("\nSome actions failed — explain briefly what went wrong." if problems else
+                    "\nContinue if more actions are needed, otherwise write the final short reply "
+                    "to the patient now (JSON with reply and empty actions).")
+            messages = [*messages,
+                        {"role": "assistant", "content": json.dumps({"reply": reply, "actions": actions})},
+                        {"role": "user", "content": "Tool results: " + json.dumps(receipts, default=str) + hint}]
+
+        problems = [r for r in all_receipts if not r.get("ok")]
+        if not final_reply:
+            if all_receipts and not problems:
+                final_reply = _summarize(all_receipts)
+            elif problems:
+                err_texts = [r.get("error", "failed") for r in problems]
+                final_reply = "I couldn't complete that: " + "; ".join(err_texts)[:400]
+            else:
+                final_reply = ("I'm here to help — ask me to request a service, check your requests "
+                               "or appointments, or cancel a pending request.")
+        return {"reply": final_reply, "receipts": all_receipts, "engine": "llm"}
     finally:
         conn.close()

@@ -106,6 +106,9 @@ async function refresh() {
         <span class="pill ${a.status === "checked_in" ? "amber" : "blue"}">${esc(String(a.status).replace(/_/g, " "))}</span>
       </div>
       <div class="row2">${esc(a.provider || "Any provider")}${a.department ? " · " + esc(a.department) : ""}${a.reason ? " — " + esc(a.reason) : ""}</div>
+      ${a.status === "scheduled"
+        ? `<div style="margin-top:8px"><button class="btn small danger" data-cancel-appt="${a.id}">Cancel appointment</button></div>`
+        : ""}
     </div>`).join("") : '<p class="muted">No upcoming appointments.</p>';
 
   const reqs = await api("api/portal/requests");
@@ -132,6 +135,15 @@ async function refresh() {
       try {
         await api(`api/portal/requests/${b.dataset.cancel}/cancel`, { method: "POST" });
         toast("Request cancelled", "success");
+        await refreshSafe();
+      } catch (e) { toast(e.message, "error"); }
+    }));
+
+  $$("[data-cancel-appt]", el("my-appointments")).forEach((b) =>
+    b.addEventListener("click", async () => {
+      try {
+        await api(`api/portal/appointments/${b.dataset.cancelAppt}/cancel`, { method: "POST" });
+        toast("Appointment cancelled", "success");
         await refreshSafe();
       } catch (e) { toast(e.message, "error"); }
     }));
@@ -216,6 +228,7 @@ function portalReceiptChip(r) {
   let txt;
   if (r.tool === "create_request") txt = r.ok ? `✓ Request submitted: ${r.title} (${r.status})` : `✗ Could not submit: ${r.error}`;
   else if (r.tool === "cancel_request") txt = r.ok ? `✓ Cancelled request #${r.request_id}` : `✗ ${r.error}`;
+  else if (r.tool === "cancel_appointment") txt = r.ok ? `✓ Cancelled appointment of ${r.scheduled_at}` : `✗ ${r.error}`;
   else if (r.tool === "list_my_requests") txt = r.ok ? `${(r.requests || []).length} request(s) on file` : `✗ ${r.error}`;
   else if (r.tool === "my_appointments") txt = r.ok ? `${(r.appointments || []).length} upcoming appointment(s)` : `✗ ${r.error}`;
   else if (r.tool === "list_services") txt = r.ok ? `${(r.services || []).length} services available` : `✗ ${r.error}`;
@@ -263,7 +276,7 @@ el("chat-form").addEventListener("submit", async (e) => {
     typing.remove();
     pushChat("assistant", r.reply || "(no reply)");
     (r.receipts || []).forEach(portalReceiptChip);
-    if ((r.receipts || []).some((x) => (x.tool === "create_request" || x.tool === "cancel_request") && x.ok)) {
+    if ((r.receipts || []).some((x) => (x.tool === "create_request" || x.tool === "cancel_request" || x.tool === "cancel_appointment") && x.ok)) {
       await refreshSafe();
     }
   } catch (e2) {

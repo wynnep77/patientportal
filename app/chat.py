@@ -353,6 +353,8 @@ def build_context(conn, user) -> str:
         "AND scheduled_at >= datetime('now')").fetchone()[0]
     abnormal = conn.execute("SELECT COUNT(*) FROM lab_results WHERE deleted_at IS NULL AND abnormal=1").fetchone()[0]
     lines = [
+        f"Today is {datetime.now():%A, %B %d, %Y}. Resolve relative dates ('next Tuesday', 'tomorrow') "
+        "against this date — never invent dates.",
         f"Staff member: {user['full_name']} (role: {user['role']}).",
         f"Database: {total} patients, {upcoming} upcoming appointments, {abnormal} abnormal lab results on file.",
     ]
@@ -449,46 +451,51 @@ def chat_turn(user: dict, message: str, history: list | None = None) -> dict:
         # static prompt and the live user context into one.
         system_content = SYSTEM_PROMPT + "\n\n--- Current context ---\n" + build_context(conn, user)
 
-        raw = call_llm([
+        messages = [
             {"role": "system", "content": system_content},
             *clean_history,
             {"role": "user", "content": message},
-        ])
-        parsed = extract_json(raw) if raw else None
-        if parsed is None:
-            result = fallback_turn(conn, user, message, deid)
-            result["llm_error"] = bool(raw)
-            return result
-
-        actions = parsed.get("actions") or []
-        receipts = execute_actions(conn, user, actions, deid) if actions else []
-        reply = clean_text(parsed.get("reply"), 4000) or ""
-        problems = [r for r in receipts if not r.get("ok")]
-        if not problems:
-            # No failed actions: use the model's reply (or summarise the receipts).
-            if not reply:
-                reply = _summarize_receipts(receipts) if receipts else ""
-            if not reply:
-                reply = ("I can help with appointments, lab results and finding patients. "
-                         "What do you need?")
-            return {"reply": reply, "receipts": receipts, "engine": "llm"}
-
-        # Some actions failed: give the model a chance to explain in a final reply.
-        followup_messages = [
-            {"role": "system", "content": system_content},
-            *clean_history,
-            {"role": "user", "content": message},
-            {"role": "assistant", "content": json.dumps({"reply": reply, "actions": actions})},
-            {"role": "user", "content": "Tool results: " + json.dumps(receipts, default=str) +
-             "\nWrite the final short reply to the user now (JSON with reply and empty actions)."},
         ]
-        raw2 = call_llm(followup_messages, timeout=45)
-        parsed2 = extract_json(raw2) if raw2 else None
-        if parsed2 and parsed2.get("reply"):
-            return {"reply": clean_text(parsed2["reply"], 4000), "receipts": receipts, "engine": "llm"}
-        err_texts = [r.get("error", "failed") for r in problems]
-        return {"reply": "I couldn't complete that: " + "; ".join(err_texts)[:400],
-                "receipts": receipts, "engine": "llm-error"}
+
+        # Multi-round tool loop: after each round the model sees the tool results
+        # and may call more tools or write the final reply (max 3 rounds).
+        all_receipts: list[dict] = []
+        final_reply = ""
+        for round_no in range(3):
+            raw = call_llm(messages, timeout=75 if round_no == 0 else 45)
+            parsed = extract_json(raw) if raw else None
+            if parsed is None:
+                if round_no == 0 and not all_receipts:
+                    result = fallback_turn(conn, user, message, deid)
+                    result["llm_error"] = bool(raw)
+                    return result
+                break
+            actions = [a for a in (parsed.get("actions") or []) if isinstance(a, dict)]
+            receipts = execute_actions(conn, user, actions, deid) if actions else []
+            all_receipts.extend(receipts)
+            reply = clean_text(parsed.get("reply"), 4000) or ""
+            if not actions:
+                final_reply = reply or final_reply
+                break
+            problems = [r for r in receipts if not r.get("ok")]
+            hint = ("\nSome actions failed — explain briefly what went wrong." if problems else
+                    "\nContinue if more actions are needed, otherwise write the final short reply "
+                    "to the user now (JSON with reply and empty actions).")
+            messages = [*messages,
+                        {"role": "assistant", "content": json.dumps({"reply": reply, "actions": actions})},
+                        {"role": "user", "content": "Tool results: " + json.dumps(receipts, default=str) + hint}]
+
+        problems = [r for r in all_receipts if not r.get("ok")]
+        if not final_reply:
+            if all_receipts and not problems:
+                final_reply = _summarize_receipts(all_receipts)
+            elif problems:
+                err_texts = [r.get("error", "failed") for r in problems]
+                final_reply = "I couldn't complete that: " + "; ".join(err_texts)[:400]
+            else:
+                final_reply = ("I can help with appointments, lab results and finding patients. "
+                               "What do you need?")
+        return {"reply": final_reply, "receipts": all_receipts, "engine": "llm"}
     finally:
         conn.close()
 

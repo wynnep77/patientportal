@@ -44,7 +44,8 @@ deployment (manifests included).
   sessions (`app/migrations/002_service_requests.sql`, `static/portal.*`).
 - **Care Assist for patients** — a chat popup in the portal that helps with
   every service (lists them, submits a request, checks/cancels it, shows
-  upcoming appointments) and answers general portal questions. Like the staff
+  upcoming appointments and cancels one) and answers general portal
+  questions. Like the staff
   assistant it is LLM-driven with a rule-based fallback, but every tool is
   scoped to the signed-in patient — the model never sees or acts on another
   patient's records (`app/portal_chat.py`, `POST /api/portal/chat`).
@@ -122,7 +123,7 @@ in `scripts/seed.py` (keep its MRN/DOB in sync with `DEMO_PATIENT` in
 ## Tests
 
 ```bash
-.venv/bin/python -m pytest          # 114 tests, ~5s, fully offline
+.venv/bin/python -m pytest          # 120 tests, ~5s, fully offline
 ```
 
 The suite runs against a throwaway `PMS_DATA_DIR` (set in `tests/conftest.py`
@@ -180,6 +181,12 @@ a built-in rule-based engine, so the UI always works offline.
   returning a null reply. Set `PMS_LLM_THINKING=true` to re-enable reasoning.
   Other knobs: `PMS_LLM_BASE_URL`, `PMS_LLM_MODEL`, `PMS_LLM_MAX_TOKENS`,
   `PMS_LLM_TIMEOUT`.
+- Each turn runs a **multi-round tool loop** (up to 3 model calls): after tools
+  execute, the model sees the results and can call more tools (e.g. list
+  requests → cancel by id) or write its final reply. The patient context also
+  lists open requests and upcoming appointments **with their ids**, so a
+  uniquely-matching cancel ("cancel my physio appointment") happens in the
+  same turn instead of bouncing back a clarifying question.
 
 ## Kubernetes
 
@@ -263,6 +270,7 @@ Resources (list/get/create/update/delete as roles allow): `/api/patients`,
 Patient portal (patient session via `POST /api/portal/verify` with MRN + DOB;
 separate cookie from staff): `/api/portal/me`, `/api/portal/logout`,
 `/api/portal/requests` (list/create), `/api/portal/requests/{id}/cancel`,
+`/api/portal/appointments/{id}/cancel` (patient cancels a scheduled appointment),
 `/api/portal/chat` (Care Assist — patient-scoped service/request helper).
 Staff request queue: `/api/requests` (list/filter),
 `/api/requests/{id}/review` (accept/reject/fulfil),
@@ -280,7 +288,7 @@ static/         vanilla-JS SPA (dashboard, patients, appointments, imports,
                 portal (portal.html / portal.js)
 scripts/        export_health.py · seed.py · migrate.py · entrypoint.py
 seed_export/    CSVs exported from the lab `health` sample (source data)
-tests/          pytest suite (114 tests, offline)
+tests/          pytest suite (120 tests, offline)
 deploy/         Containerfile.app · Containerfile.nginx · nginx/ · k8s/ ·
                 lab-ca.crt (lab CA so containers can reach the model service) ·
                 demo-podman.sh

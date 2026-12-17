@@ -5,7 +5,7 @@ import re
 import time
 import uuid
 from contextlib import asynccontextmanager
-from datetime import datetime, timezone
+from datetime import datetime, date, timezone
 from pathlib import Path
 
 from fastapi import (Body, Depends, FastAPI, File, Form, HTTPException, Query, Request, Response,
@@ -1261,6 +1261,8 @@ def portal_create_request(body: PortalRequestIn, request: Request):
     pref_date = parse_date(body.preferred_date) if body.preferred_date else None
     if body.preferred_date and not pref_date:
         errors["preferred_date"] = "Invalid date (use YYYY-MM-DD)"
+    elif pref_date and pref_date < date.today().isoformat():
+        errors["preferred_date"] = "Preferred date must be today or later"
     pref_time = None
     if body.preferred_time:
         m = re.match(r"^([01]?\d|2[0-3]):([0-5]\d)$", str(body.preferred_time).strip())
@@ -1318,6 +1320,28 @@ def portal_cancel_request(rid: int, request: Request):
         audit(conn, f"patient:{patient['id']}", "cancel", "service_request", rid)
         conn.commit()
         return {"ok": True, "id": rid, "status": "cancelled"}
+    finally:
+        conn.close()
+
+
+@app.post("/api/portal/appointments/{aid}/cancel")
+def portal_cancel_appointment(aid: int, request: Request):
+    patient = get_current_patient(request)
+    conn = get_conn()
+    try:
+        row = conn.execute(
+            "SELECT * FROM appointments WHERE id = ? AND patient_id = ? AND deleted_at IS NULL",
+            (aid, patient["id"])).fetchone()
+        if row is None:
+            raise HTTPException(status_code=404, detail="Appointment not found")
+        if row["status"] != "scheduled":
+            raise HTTPException(status_code=409,
+                                detail=f"A {row['status']} appointment can no longer be cancelled")
+        conn.execute("UPDATE appointments SET status = 'cancelled', updated_at = ? WHERE id = ?",
+                     (_now(), aid))
+        audit(conn, f"patient:{patient['id']}", "cancel", "appointment", aid)
+        conn.commit()
+        return {"ok": True, "id": aid, "status": "cancelled"}
     finally:
         conn.close()
 

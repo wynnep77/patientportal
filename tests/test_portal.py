@@ -1,6 +1,8 @@
 import pytest
 from fastapi.testclient import TestClient
 
+from datetime import date, timedelta
+
 import app.main as main_mod
 from app.main import app
 from conftest import db_conn, future_dt, login, make_patient
@@ -92,6 +94,9 @@ def test_request_validation(client):
     assert client.post("/api/portal/requests",
                        json={"request_type": "other", "title": "x",
                              "preferred_date": "not-a-date"}).status_code == 422
+    assert client.post("/api/portal/requests",
+                       json={"request_type": "other", "title": "x",
+                             "preferred_date": "2020-01-01"}).status_code == 422
 
 
 def test_staff_review_flow(client):
@@ -282,3 +287,70 @@ def test_portal_chat_cannot_cancel_other_patients_request(client):
     # A's request is untouched
     items = client.get("/api/portal/requests").json()["items"]
     assert next(it for it in items if it["id"] == a_rid)["status"] == "pending"
+
+
+def test_chat_validator_rejects_past_date():
+    from app import portal_chat as pc
+    _, _, _, _, _, errors = pc._validate_request(
+        {"request_type": "appointment", "title": "Physio", "preferred_date": "2020-01-01"})
+    assert "preferred_date" in errors
+    future = (date.today() + timedelta(days=7)).isoformat()
+    _, _, _, pref, _, errors2 = pc._validate_request(
+        {"request_type": "appointment", "title": "Physio", "preferred_date": future})
+    assert not errors2 and pref == future
+    with db_conn() as c:
+        r = pc.act_create_request(c, {"id": 1, "mrn": "X", "first_name": "a", "last_name": "b"},
+                                  {"request_type": "appointment", "title": "Past",
+                                   "preferred_date": "2020-01-01"})
+    assert r["ok"] is False and "preferred_date" in r["fields"]
+
+
+def _book_appt(client, pid, days=5):
+    r = client.post("/api/appointments", json={"patient_id": pid, "scheduled_at": future_dt(days=days)})
+    assert r.status_code == 201, r.text
+    return r.json()["id"]
+
+
+def test_portal_cancel_appointment(client):
+    p = make_patient(client)
+    aid = _book_appt(client, p["id"])
+    assert _verify(client, p["mrn"]).status_code == 200
+    c = client.post(f"/api/portal/appointments/{aid}/cancel")
+    assert c.status_code == 200 and c.json() == {"ok": True, "id": aid, "status": "cancelled"}
+    me = client.get("/api/portal/me").json()
+    assert all(a["id"] != aid for a in me["upcoming_appointments"])
+    assert client.post(f"/api/portal/appointments/{aid}/cancel").status_code == 409
+
+
+def test_portal_cancel_appointment_requires_auth(client):
+    assert client.post("/api/portal/appointments/1/cancel").status_code == 401
+
+
+def test_portal_cancel_appointment_other_patient_gets_404(client):
+    a = _portal_patient(client, mrn="MRN-AAAA-7")
+    aid = _book_appt(client, a["id"])
+    with TestClient(app) as c2:
+        b = make_patient(c2, mrn="MRN-BBBB-8")
+        assert _verify(c2, b["mrn"]).status_code == 200
+        assert c2.post(f"/api/portal/appointments/{aid}/cancel").status_code == 404
+
+
+def test_portal_chat_cancels_appointment(client):
+    p = make_patient(client)
+    aid = _book_appt(client, p["id"])
+    assert _verify(client, p["mrn"]).status_code == 200
+    body = _chat(client, f"cancel appointment #{aid}").json()
+    rc = next(x for x in body["receipts"] if x.get("tool") == "cancel_appointment")
+    assert rc["ok"] is True
+    me = client.get("/api/portal/me").json()
+    assert all(a["id"] != aid for a in me["upcoming_appointments"])
+
+
+def test_chat_cancel_appointment_wrong_patient(client):
+    from app import portal_chat as pc
+    p = make_patient(client)
+    aid = _book_appt(client, p["id"])
+    with db_conn() as c:
+        res = pc.act_cancel_appointment(c, {"id": 999999, "mrn": "X", "first_name": "y", "last_name": "z"},
+                                        {"appointment_id": aid})
+    assert res["ok"] is False and "don't have" in res["error"]
